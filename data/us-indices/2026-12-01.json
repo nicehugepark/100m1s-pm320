@@ -6274,13 +6274,6 @@
   ],
   "news_chips": [
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed",
-      "published_ts": 1796087640.0,
-      "impact_high": true
-    },
-    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
@@ -6288,17 +6281,24 @@
       "impact_high": true
     },
     {
-      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "published_ts": 1796087545.0,
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_socialeconomyfeed",
+      "published_ts": 1796090400.0,
       "impact_high": false
     },
     {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612011074i",
-      "published_ts": 1796087267.0,
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/africa/doctor-dadaab-refugee-camp-kenya-93ca2d23?mod=rss_worldnews",
+      "published_ts": 1796090400.0,
+      "impact_high": false
+    },
+    {
+      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "published_ts": 1796087545.0,
       "impact_high": false
     },
     {
@@ -6337,21 +6337,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "9d9b54de6e06bdb9f8f4381b9544c75c9852aa755c1cd090c54f901d898361aa",
+  "_article_sig": "f6f34034d30f1e10da18ae3a95e76b3b52816533cbe91b6da1d8d321bbc4e5b8",
   "built_at_kst": "2026-12-01T07:00:50.257351+09:00",
   "futures": {
-    "as_of_kst": "2026-12-01T11:00:26.581444+09:00",
+    "as_of_kst": "2026-12-01T11:10:26.244239+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7363.25,
-        "change_pct": 0.17,
+        "point": 7362.5,
+        "change_pct": 0.16,
         "spark": [
           7355.75,
-          7354.75,
-          7354.75,
           7358.5,
           7358.0,
           7364.75,
@@ -6388,22 +6386,24 @@
           7359.75,
           7362.75,
           7363.25,
-          7361.0,
-          7363.25
+          7362.25,
+          7362.5,
+          7365.0,
+          7362.5
         ],
         "candle": {
           "o": 7355.75,
           "h": 7378.25,
           "l": 7342.25,
-          "c": 7361.25
+          "c": 7362.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.23,
-          "high_change_pct": -6.51
+          "low_change_pct": 15.25,
+          "high_change_pct": -6.5
         },
         "daily_expanded": [
           {
@@ -8404,15 +8404,23 @@
             "h": 7343.0,
             "l": 7187.0,
             "c": 7308.25,
-            "v": 2129845
+            "v": 1218953
+          },
+          {
+            "date": "2026-11-30",
+            "o": 7318.0,
+            "h": 7383.75,
+            "l": 7309.25,
+            "c": 7351.0,
+            "v": 1218953
           },
           {
             "date": "2026-11-30",
             "o": 7355.75,
             "h": 7378.25,
             "l": 7342.25,
-            "c": 7361.25,
-            "v": 34891
+            "c": 7362.25,
+            "v": 36348
           }
         ],
         "rollover_gaps": [],
@@ -8437,12 +8445,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27095.75,
+        "point": 27094.5,
         "change_pct": -0.02,
         "spark": [
           27081.5,
-          27066.75,
-          27060.5,
           27076.0,
           27085.25,
           27157.5,
@@ -8479,22 +8485,24 @@
           27095.25,
           27110.75,
           27112.5,
-          27095.0,
-          27095.75
+          27104.5,
+          27098.5,
+          27117.75,
+          27094.5
         ],
         "candle": {
           "o": 27081.5,
           "h": 27229.75,
           "l": 27036.75,
-          "c": 27097.0
+          "c": 27102.75
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.1,
-          "high_change_pct": -13.93
+          "low_change_pct": 17.13,
+          "high_change_pct": -13.91
         },
         "daily_expanded": [
           {
@@ -10495,15 +10503,23 @@
             "h": 26868.75,
             "l": 25997.5,
             "c": 26765.0,
-            "v": 1124020
+            "v": 635907
+          },
+          {
+            "date": "2026-11-30",
+            "o": 26824.75,
+            "h": 27239.5,
+            "l": 26768.25,
+            "c": 27100.5,
+            "v": 635907
           },
           {
             "date": "2026-11-30",
             "o": 27081.5,
             "h": 27229.75,
             "l": 27036.75,
-            "c": 27097.0,
-            "v": 32528
+            "c": 27102.75,
+            "v": 34387
           }
         ],
         "rollover_gaps": [
@@ -10531,15 +10547,15 @@
           "sources": [
             {
               "name": "WSJ경제",
+              "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed"
             },
             {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612011073i"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews"
             }
           ]
         }
@@ -10547,12 +10563,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50926.0,
-        "change_pct": 0.15,
+        "point": 50931.0,
+        "change_pct": 0.16,
         "spark": [
           50904.0,
-          50893.0,
-          50889.0,
           50909.0,
           50896.0,
           50924.0,
@@ -10589,22 +10603,24 @@
           50912.0,
           50925.0,
           50934.0,
-          50927.0,
-          50926.0
+          50939.0,
+          50936.0,
+          50943.0,
+          50931.0
         ],
         "candle": {
           "o": 50904.0,
           "h": 50976.0,
           "l": 50814.0,
-          "c": 50926.0
+          "c": 50931.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.11,
-          "high_change_pct": -6.55
+          "low_change_pct": 12.12,
+          "high_change_pct": -6.54
         },
         "daily_expanded": [
           {
@@ -12605,15 +12621,23 @@
             "h": 50979.0,
             "l": 50223.0,
             "c": 50821.0,
-            "v": 106726
+            "v": 64001
+          },
+          {
+            "date": "2026-11-30",
+            "o": 50790.0,
+            "h": 51103.0,
+            "l": 50730.0,
+            "c": 50851.0,
+            "v": 64001
           },
           {
             "date": "2026-11-30",
             "o": 50904.0,
             "h": 50976.0,
             "l": 50814.0,
-            "c": 50926.0,
-            "v": 2309
+            "c": 50931.0,
+            "v": 2367
           }
         ],
         "rollover_gaps": [],
@@ -12638,11 +12662,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-01T11:00:44.799299+09:00",
+  "intraday_refreshed_kst": "2026-12-01T11:10:50.559174+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_socialeconomyfeed"
+        },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed"
@@ -12650,10 +12678,6 @@
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612011073i"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews"
         }
       ]
     },
