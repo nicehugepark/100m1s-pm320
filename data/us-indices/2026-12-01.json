@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4?mod=rss_socialeconomyfeed",
+      "published_ts": 1796120160.0,
+      "impact_high": true
+    },
+    {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
@@ -6281,17 +6288,10 @@
       "impact_high": true
     },
     {
-      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
-      "published_ts": 1796045700.0,
-      "impact_high": true
-    },
-    {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026120127071",
-      "published_ts": 1796115442.0,
+      "url": "https://www.hankyung.com/article/2026120128217",
+      "published_ts": 1796116337.0,
       "impact_high": false
     },
     {
@@ -6344,21 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "2a0c7927736a5a654012b160dbd37667867ea590676194af745ea0d082aa9df0",
+  "_article_sig": "44341ba60c2255331f65dcd5f403d4a9503548e340faeea9d9f20b7323087acb",
   "built_at_kst": "2026-12-01T07:00:50.257351+09:00",
   "futures": {
-    "as_of_kst": "2026-12-01T19:10:19.209015+09:00",
+    "as_of_kst": "2026-12-01T19:20:18.797795+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7368.25,
-        "change_pct": 0.23,
+        "point": 7375.5,
+        "change_pct": 0.33,
         "spark": [
           7355.75,
-          7359.5,
-          7365.0,
           7363.75,
           7362.0,
           7362.25,
@@ -6396,21 +6394,23 @@
           7367.25,
           7366.75,
           7377.25,
-          7368.25
+          7376.0,
+          7374.75,
+          7375.5
         ],
         "candle": {
           "o": 7355.75,
           "h": 7384.25,
           "l": 7342.25,
-          "c": 7368.25
+          "c": 7376.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.34,
-          "high_change_pct": -6.42
+          "low_change_pct": 15.46,
+          "high_change_pct": -6.32
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7355.75,
             "h": 7384.25,
             "l": 7342.25,
-            "c": 7368.25,
-            "v": 123639
+            "c": 7376.0,
+            "v": 129348
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27163.75,
-        "change_pct": 0.23,
+        "point": 27216.0,
+        "change_pct": 0.43,
         "spark": [
           27081.5,
-          27085.5,
-          27112.0,
           27105.75,
           27092.25,
           27088.5,
@@ -8495,21 +8493,23 @@
           27152.25,
           27152.0,
           27219.5,
-          27163.75
+          27210.75,
+          27202.75,
+          27216.0
         ],
         "candle": {
           "o": 27081.5,
           "h": 27317.5,
           "l": 27036.75,
-          "c": 27165.0
+          "c": 27219.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.4,
-          "high_change_pct": -13.72
+          "low_change_pct": 17.63,
+          "high_change_pct": -13.54
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27081.5,
             "h": 27317.5,
             "l": 27036.75,
-            "c": 27165.0,
-            "v": 114353
+            "c": 27219.5,
+            "v": 119209
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/2026120127081"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50907.0,
-        "change_pct": 0.11,
+        "point": 50927.0,
+        "change_pct": 0.15,
         "spark": [
           50904.0,
-          50906.0,
-          50931.0,
           50923.0,
           50917.0,
           50925.0,
@@ -10613,21 +10611,23 @@
           50905.0,
           50897.0,
           50926.0,
-          50907.0
+          50921.0,
+          50925.0,
+          50927.0
         ],
         "candle": {
           "o": 50904.0,
           "h": 51026.0,
           "l": 50814.0,
-          "c": 50907.0
+          "c": 50931.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.07,
-          "high_change_pct": -6.58
+          "low_change_pct": 12.12,
+          "high_change_pct": -6.54
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50904.0,
             "h": 51026.0,
             "l": 50814.0,
-            "c": 50907.0,
-            "v": 9108
+            "c": 50931.0,
+            "v": 9418
           }
         ],
         "rollover_gaps": [],
@@ -12652,12 +12652,12 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
             },
             {
               "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed"
+              "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ세계",
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-01T19:10:37.424553+09:00",
+  "intraday_refreshed_kst": "2026-12-01T19:20:42.752719+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        },
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/2026120127081"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
         }
       ]
     },
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/global/eurozone-inflation-cools-quicker-than-expected-852956f4?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12709,12 +12709,12 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
         },
         {
           "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed"
+          "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ세계",
