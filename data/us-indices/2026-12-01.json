@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "published_ts": 1796113652.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/ai-boom-continues-to-drive-asias-factory-activity-but-confidence-weakens-d1dba6f2?mod=rss_socialeconomyfeed",
@@ -6286,6 +6293,13 @@
       "url": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
       "published_ts": 1796045700.0,
       "impact_high": true
+    },
+    {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+      "published_ts": 1796114778.0,
+      "impact_high": false
     },
     {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
@@ -6306,13 +6320,6 @@
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026120121977",
       "published_ts": 1796108507.0,
-      "impact_high": false
-    },
-    {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612011933i",
-      "published_ts": 1796104320.0,
       "impact_high": false
     },
     {
@@ -6337,22 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "4f1fe502fc64104e7227aeb32ed8c12b7d82a25c3b584e6cccf0bfb26c76b451",
+  "_article_sig": "9af7b6a242105dc50d41edadc3f6205c9b479334e39aa6c0579a3e86d1cf607e",
   "built_at_kst": "2026-12-01T07:00:50.257351+09:00",
   "futures": {
-    "as_of_kst": "2026-12-01T17:40:14.237649+09:00",
+    "as_of_kst": "2026-12-01T17:50:21.444894+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7371.5,
-        "change_pct": 0.28,
+        "point": 7373.5,
+        "change_pct": 0.31,
         "spark": [
           7355.75,
-          7364.25,
-          7361.5,
-          7363.25,
           7363.5,
           7363.75,
           7366.75,
@@ -6389,21 +6393,24 @@
           7375.0,
           7372.5,
           7371.5,
-          7371.5
+          7373.25,
+          7374.5,
+          7377.0,
+          7373.5
         ],
         "candle": {
           "o": 7355.75,
           "h": 7384.25,
           "l": 7342.25,
-          "c": 7371.5
+          "c": 7374.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.39,
-          "high_change_pct": -6.38
+          "low_change_pct": 15.43,
+          "high_change_pct": -6.35
         },
         "daily_expanded": [
           {
@@ -8419,8 +8426,8 @@
             "o": 7355.75,
             "h": 7384.25,
             "l": 7342.25,
-            "c": 7371.5,
-            "v": 101018
+            "c": 7374.0,
+            "v": 102990
           }
         ],
         "rollover_gaps": [],
@@ -8428,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_worldnews"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -8445,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27133.0,
-        "change_pct": 0.12,
+        "point": 27166.5,
+        "change_pct": 0.24,
         "spark": [
           27081.5,
-          27149.0,
-          27152.5,
           27146.0,
           27138.25,
           27153.25,
@@ -8488,21 +8493,23 @@
           27146.25,
           27136.25,
           27150.5,
-          27133.0
+          27165.5,
+          27176.5,
+          27166.5
         ],
         "candle": {
           "o": 27081.5,
           "h": 27317.5,
           "l": 27036.75,
-          "c": 27132.0
+          "c": 27167.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.25,
-          "high_change_pct": -13.82
+          "low_change_pct": 17.4,
+          "high_change_pct": -13.71
         },
         "daily_expanded": [
           {
@@ -10518,8 +10525,8 @@
             "o": 27081.5,
             "h": 27317.5,
             "l": 27036.75,
-            "c": 27132.0,
-            "v": 101234
+            "c": 27167.0,
+            "v": 102476
           }
         ],
         "rollover_gaps": [
@@ -10546,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612011933i"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/202612011286i"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/ai-boom-continues-to-drive-asias-factory-activity-but-confidence-weakens-d1dba6f2?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10563,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50947.0,
-        "change_pct": 0.19,
+        "point": 50952.0,
+        "change_pct": 0.2,
         "spark": [
           50904.0,
-          50876.0,
-          50886.0,
           50891.0,
           50899.0,
           50923.0,
@@ -10606,21 +10611,23 @@
           50969.0,
           50959.0,
           50952.0,
-          50947.0
+          50947.0,
+          50980.0,
+          50952.0
         ],
         "candle": {
           "o": 50904.0,
           "h": 51018.0,
           "l": 50814.0,
-          "c": 50947.0
+          "c": 50952.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.16,
-          "high_change_pct": -6.51
+          "low_change_pct": 12.17,
+          "high_change_pct": -6.5
         },
         "daily_expanded": [
           {
@@ -12636,8 +12643,8 @@
             "o": 50904.0,
             "h": 51018.0,
             "l": 50814.0,
-            "c": 50947.0,
-            "v": 7295
+            "c": 50952.0,
+            "v": 7602
           }
         ],
         "rollover_gaps": [],
@@ -12662,22 +12669,22 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-01T17:40:29.644156+09:00",
+  "intraday_refreshed_kst": "2026-12-01T17:50:46.927095+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+        },
+        {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612011933i"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/202612011286i"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/ai-boom-continues-to-drive-asias-factory-activity-but-confidence-weakens-d1dba6f2?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12685,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_worldnews"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed"
         }
       ]
     },
