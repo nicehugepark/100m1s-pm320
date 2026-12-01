@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main",
+      "published_ts": 1796167140.0,
+      "impact_high": true
+    },
+    {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/202612023191i",
@@ -6285,13 +6292,6 @@
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026120231907",
       "published_ts": 1796162125.0,
-      "impact_high": true
-    },
-    {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/europe/the-relationship-at-the-heart-of-europe-is-being-tested-like-never-before-9c281fe8?mod=rss_worldnews",
-      "published_ts": 1796143380.0,
       "impact_high": true
     },
     {
@@ -6344,20 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "39a3da3ad8d3307a3e99788c809037a248fba458054b858ba5077d5afe01a7b0",
+  "_article_sig": "373de063a2df8e2a0f86f2d22d37fadfeb22a1d960648bfc1de68fc72ff2459b",
   "built_at_kst": "2026-12-02T07:00:53.921029+09:00",
   "futures": {
-    "as_of_kst": "2026-12-02T08:10:22.208197+09:00",
+    "as_of_kst": "2026-12-02T08:20:16.992964+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7408.0,
-        "change_pct": -0.1,
+        "point": 7409.75,
+        "change_pct": -0.07,
         "spark": [
           7410.25,
-          7415.25,
           7412.75,
           7420.25,
           7416.0,
@@ -6396,21 +6395,22 @@
           7415.75,
           7416.5,
           7411.25,
-          7408.0
+          7405.0,
+          7409.75
         ],
         "candle": {
           "o": 7410.25,
-          "h": 7410.5,
-          "l": 7407.0,
-          "c": 7407.25
+          "h": 7413.5,
+          "l": 7403.75,
+          "c": 7405.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.95,
-          "high_change_pct": -5.93
+          "low_change_pct": 15.92,
+          "high_change_pct": -5.95
         },
         "daily_expanded": [
           {
@@ -8424,10 +8424,10 @@
           {
             "date": "2026-12-01",
             "o": 7410.25,
-            "h": 7410.5,
-            "l": 7407.0,
-            "c": 7407.25,
-            "v": 368
+            "h": 7413.5,
+            "l": 7403.75,
+            "c": 7405.25,
+            "v": 2687
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
             }
           ]
         }
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27462.5,
-        "change_pct": -0.37,
+        "point": 27465.5,
+        "change_pct": -0.35,
         "spark": [
           27481.0,
-          27502.5,
-          27491.25,
           27535.0,
           27516.25,
           27516.0,
@@ -8495,21 +8493,23 @@
           27531.0,
           27545.0,
           27503.5,
-          27462.5
+          27464.75,
+          27488.25,
+          27465.5
         ],
         "candle": {
           "o": 27481.0,
-          "h": 27481.0,
+          "h": 27512.0,
           "l": 27457.5,
-          "c": 27480.5
+          "c": 27464.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 18.76,
-          "high_change_pct": -12.71
+          "low_change_pct": 18.69,
+          "high_change_pct": -12.76
         },
         "daily_expanded": [
           {
@@ -10523,10 +10523,10 @@
           {
             "date": "2026-12-01",
             "o": 27481.0,
-            "h": 27481.0,
+            "h": 27512.0,
             "l": 27457.5,
-            "c": 27480.5,
-            "v": 316
+            "c": 27464.5,
+            "v": 2978
           }
         ],
         "rollover_gaps": [
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51014.0,
-        "change_pct": 0.07,
+        "point": 50994.0,
+        "change_pct": 0.03,
         "spark": [
           50995.0,
-          51057.0,
-          51037.0,
           51075.0,
           51045.0,
           51042.0,
@@ -10613,21 +10611,23 @@
           51034.0,
           51040.0,
           51023.0,
-          51014.0
+          50990.0,
+          51021.0,
+          50994.0
         ],
         "candle": {
           "o": 50995.0,
-          "h": 51030.0,
-          "l": 50993.0,
-          "c": 51014.0
+          "h": 51038.0,
+          "l": 50989.0,
+          "c": 50994.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.31,
-          "high_change_pct": -6.39
+          "low_change_pct": 12.26,
+          "high_change_pct": -6.42
         },
         "daily_expanded": [
           {
@@ -12641,10 +12641,10 @@
           {
             "date": "2026-12-01",
             "o": 50995.0,
-            "h": 51030.0,
-            "l": 50993.0,
-            "c": 51014.0,
-            "v": 77
+            "h": 51038.0,
+            "l": 50989.0,
+            "c": 50994.0,
+            "v": 234
           }
         ],
         "rollover_gaps": [],
@@ -12669,7 +12669,7 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-02T08:10:46.926596+09:00",
+  "intraday_refreshed_kst": "2026-12-02T08:20:40.361407+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
         }
       ]
     },
