@@ -6344,10 +6344,10 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "cd127a873e6339bf420dffb3c0f792b0667a261331e5268ac38dbb8f325c23db",
+  "_article_sig": "6956878363d8557fa046b841e7a95c6ba5d139ecb0779bc06ce47441e1ed7d95",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "futures": {
-    "as_of_kst": "2026-12-03T07:10:09.493816+09:00",
+    "as_of_kst": "2026-12-03T07:20:14.774126+09:00",
     "session_open": false,
     "futures": [
       {
@@ -6395,7 +6395,7 @@
           7405.0,
           7405.0,
           7405.75,
-          7404.75,
+          7405.0,
           7405.0
         ],
         "candle": {
@@ -8430,12 +8430,29 @@
             "v": 1248720
           }
         ],
-        "rollover_gaps": []
+        "rollover_gaps": [],
+        "news": {
+          "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main"
+            }
+          ]
+        }
       },
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27376.5,
+        "point": 27377.0,
         "change_pct": -0.68,
         "spark": [
           27481.0,
@@ -8477,8 +8494,8 @@
           27359.75,
           27359.5,
           27372.25,
-          27373.25,
-          27376.5
+          27377.0,
+          27377.0
         ],
         "candle": {
           "o": 27481.0,
@@ -10531,7 +10548,24 @@
             "to": 26808.0,
             "gap_pct": 6.69
           }
-        ]
+        ],
+        "news": {
+          "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
+            }
+          ]
+        }
       },
       {
         "name": "다우 선물",
@@ -12613,10 +12647,80 @@
             "v": 58116
           }
         ],
-        "rollover_gaps": []
+        "rollover_gaps": [],
+        "news": {
+          "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
+          "sources": [
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
+            }
+          ]
+        }
       }
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-03T07:10:21.332836+09:00"
+  "intraday_refreshed_kst": "2026-12-03T07:20:35.557127+09:00",
+  "_futures_news": {
+    "NASDAQ": {
+      "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
+      "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
+        }
+      ]
+    },
+    "S&P500": {
+      "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
+      "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main"
+        }
+      ]
+    },
+    "DOW": {
+      "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
+      "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
+        }
+      ]
+    }
+  }
 }
