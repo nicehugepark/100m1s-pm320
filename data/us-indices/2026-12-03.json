@@ -6274,13 +6274,6 @@
   ],
   "news_chips": [
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
-      "published_ts": 1796296380.0,
-      "impact_high": true
-    },
-    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews",
@@ -6307,6 +6300,13 @@
       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
       "published_ts": 1796225152.0,
       "impact_high": true
+    },
+    {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main",
+      "published_ts": 1796302020.0,
+      "impact_high": false
     },
     {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "868aabe6b706252506400a08f07bdc4a3d6310f6ac60919ec66e7b1e1d8b4b9c",
+  "_article_sig": "0da7bcc49b2667776b1c63f7f1cb1f725fd66954598a7f84923b7ced25852cf8",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "futures": {
-    "as_of_kst": "2026-12-03T21:40:11.411212+09:00",
+    "as_of_kst": "2026-12-03T21:50:12.986459+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7328.5,
-        "change_pct": -1.16,
+        "point": 7325.5,
+        "change_pct": -1.2,
         "spark": [
           7405.75,
-          7387.0,
-          7383.75,
           7389.75,
           7392.0,
           7383.75,
@@ -6396,21 +6394,23 @@
           7325.0,
           7327.0,
           7322.75,
-          7328.5
+          7328.5,
+          7326.0,
+          7325.5
         ],
         "candle": {
           "o": 7405.75,
           "h": 7424.75,
           "l": 7317.75,
-          "c": 7322.5
+          "c": 7324.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.62,
-          "high_change_pct": -7.0
+          "low_change_pct": 14.65,
+          "high_change_pct": -6.98
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7405.75,
             "h": 7424.75,
             "l": 7317.75,
-            "c": 7322.5,
-            "v": 211478
+            "c": 7324.25,
+            "v": 218944
           }
         ],
         "rollover_gaps": [],
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27043.5,
-        "change_pct": -1.36,
+        "point": 27064.0,
+        "change_pct": -1.28,
         "spark": [
           27373.5,
-          27361.25,
-          27394.75,
           27412.25,
           27360.75,
           27355.25,
@@ -8495,21 +8493,23 @@
           27074.75,
           27046.5,
           27075.0,
-          27043.5
+          27059.0,
+          27065.75,
+          27064.0
         ],
         "candle": {
           "o": 27373.5,
           "h": 27610.75,
           "l": 27027.75,
-          "c": 27045.5
+          "c": 27055.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.88,
-          "high_change_pct": -14.1
+          "low_change_pct": 16.92,
+          "high_change_pct": -14.06
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27373.5,
             "h": 27610.75,
             "l": 27027.75,
-            "c": 27045.5,
-            "v": 199834
+            "c": 27055.5,
+            "v": 203964
           }
         ],
         "rollover_gaps": [
@@ -10554,15 +10554,15 @@
           "sources": [
             {
               "name": "WSJ",
+              "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
               "url": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50713.0,
-        "change_pct": -1.2,
+        "point": 50769.0,
+        "change_pct": -1.09,
         "spark": [
           51190.0,
-          51022.0,
-          51064.0,
           51065.0,
           51047.0,
           51044.0,
@@ -10613,21 +10611,23 @@
           50721.0,
           50717.0,
           50757.0,
-          50713.0
+          50780.0,
+          50784.0,
+          50769.0
         ],
         "candle": {
           "o": 51190.0,
           "h": 51203.0,
           "l": 50680.0,
-          "c": 50713.0
+          "c": 50769.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.64,
-          "high_change_pct": -6.94
+          "low_change_pct": 11.77,
+          "high_change_pct": -6.84
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 51190.0,
             "h": 51203.0,
             "l": 50680.0,
-            "c": 50713.0,
-            "v": 21224
+            "c": 50769.0,
+            "v": 21787
           }
         ],
         "rollover_gaps": [],
@@ -12653,15 +12653,15 @@
           "sources": [
             {
               "name": "WSJ",
+              "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
               "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
             }
           ]
         }
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-03T21:40:31.443716+09:00",
+  "intraday_refreshed_kst": "2026-12-03T21:50:32.680438+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+        },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main"
         }
       ]
     },
@@ -12710,15 +12710,15 @@
       "sources": [
         {
           "name": "WSJ",
+          "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ",
           "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
         }
       ]
     }
