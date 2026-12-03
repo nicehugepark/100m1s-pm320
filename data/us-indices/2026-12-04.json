@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24807.19,
-      "change_pct": 0.48,
+      "point": 24849.25,
+      "change_pct": 0.65,
       "candle": {
         "o": 24573.95,
-        "h": 24845.13,
+        "h": 24849.25,
         "l": 24510.34,
-        "c": 24807.19
+        "c": 24849.25
       },
       "range_240d": {
         "low": 20794.64,
@@ -2031,14 +2031,13 @@
         {
           "date": "2026-12-03",
           "o": 24573.95,
-          "h": 24845.13,
+          "h": 24849.25,
           "l": 24510.34,
-          "c": 24807.19
+          "c": 24849.25
         }
       ],
       "spark": [
         24573.95,
-        24560.46,
         24604.92,
         24596.02,
         24564.41,
@@ -2076,7 +2075,9 @@
         24807.18,
         24817.94,
         24811.68,
-        24807.19
+        24829.81,
+        24834.63,
+        24849.25
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2100,13 +2101,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7410.17,
-      "change_pct": 0.12,
+      "point": 7419.68,
+      "change_pct": 0.25,
       "candle": {
         "o": 7356.76,
-        "h": 7414.31,
+        "h": 7419.68,
         "l": 7345.47,
-        "c": 7410.17
+        "c": 7419.68
       },
       "range_240d": {
         "low": 6343.72,
@@ -4128,14 +4129,13 @@
         {
           "date": "2026-12-03",
           "o": 7356.76,
-          "h": 7414.31,
+          "h": 7419.68,
           "l": 7345.47,
-          "c": 7410.17
+          "c": 7419.68
         }
       ],
       "spark": [
         7356.76,
-        7353.29,
         7362.21,
         7358.61,
         7357.72,
@@ -4173,7 +4173,9 @@
         7410.15,
         7411.39,
         7410.17,
-        7410.17
+        7414.53,
+        7418.6,
+        7419.68
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4197,13 +4199,13 @@
     },
     {
       "name": "DOW",
-      "point": 51095.85,
-      "change_pct": -0.32,
+      "point": 51137.35,
+      "change_pct": -0.23,
       "candle": {
         "o": 50853.1,
         "h": 51139.43,
         "l": 50736.04,
-        "c": 51095.85
+        "c": 51137.35
       },
       "range_240d": {
         "low": 45166.64,
@@ -6227,12 +6229,11 @@
           "o": 50853.1,
           "h": 51139.43,
           "l": 50736.04,
-          "c": 51095.85
+          "c": 51137.35
         }
       ],
       "spark": [
         50853.1,
-        50794.85,
         50833.99,
         50818.04,
         50877.31,
@@ -6270,7 +6271,9 @@
         51100.77,
         51108.57,
         51098.28,
-        51095.85
+        51108.51,
+        51128.57,
+        51137.35
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6309,6 +6312,13 @@
       "impact_high": false
     },
     {
+      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/202612048567i",
+      "published_ts": 1796319282.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36?mod=rss_socialeconomyfeed",
@@ -6337,20 +6347,6 @@
       "impact_high": false
     },
     {
-      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026120382221",
-      "published_ts": 1796288146.0,
-      "impact_high": false
-    },
-    {
-      "summary": "전력·유틸리티 투자와 인프라 수요가 방어주와 산업재 관심을 확대하는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612037645i",
-      "published_ts": 1796278988.0,
-      "impact_high": false
-    },
-    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed",
@@ -6363,9 +6359,16 @@
       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
       "published_ts": 1796225152.0,
       "impact_high": true
+    },
+    {
+      "summary": "전력·유틸리티 투자와 인프라 수요가 방어주와 산업재 관심을 확대하는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
+      "published_ts": 1796207400.0,
+      "impact_high": false
     }
   ],
-  "_article_sig": "5b46bc3227e27e69ff515fd90df05d8a37bf5face7e42cefc89755797d3cbf11",
+  "_article_sig": "d6d0297c5728b71b0b39530c06d9da224d387dd91fe7c1e24c04143a05b61b95",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6377,12 +6380,12 @@
           "url": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews"
         },
         {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
+          "name": "한경국제",
+          "url": "https://www.hankyung.com/article/202612048567i"
         },
         {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02?mod=rss_socialeconomyfeed"
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
         }
       ]
     },
@@ -6422,18 +6425,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-04T02:40:10.528420+09:00",
+    "as_of_kst": "2026-12-04T02:50:10.296600+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7420.5,
-        "change_pct": 0.08,
+        "point": 7419.75,
+        "change_pct": 0.07,
         "spark": [
           7405.75,
-          7361.0,
-          7360.25,
           7355.0,
           7361.0,
           7371.0,
@@ -6471,21 +6472,23 @@
           7416.25,
           7422.5,
           7420.5,
-          7420.5
+          7421.5,
+          7420.0,
+          7419.75
         ],
         "candle": {
           "o": 7405.75,
           "h": 7424.75,
           "l": 7315.5,
-          "c": 7420.25
+          "c": 7418.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.15,
-          "high_change_pct": -5.76
+          "low_change_pct": 16.13,
+          "high_change_pct": -5.78
         },
         "daily_expanded": [
           {
@@ -8501,8 +8504,8 @@
             "o": 7405.75,
             "h": 7424.75,
             "l": 7315.5,
-            "c": 7420.25,
-            "v": 944370
+            "c": 7418.75,
+            "v": 957944
           }
         ],
         "rollover_gaps": [],
@@ -8527,11 +8530,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27713.5,
-        "change_pct": 1.09,
+        "point": 27721.5,
+        "change_pct": 1.12,
         "spark": [
           27373.5,
-          27289.0,
           27300.5,
           27373.0,
           27431.0,
@@ -8570,21 +8572,22 @@
           27717.5,
           27712.25,
           27730.75,
-          27713.5
+          27721.25,
+          27721.5
         ],
         "candle": {
           "o": 27373.5,
           "h": 27768.75,
           "l": 27012.0,
-          "c": 27711.25
+          "c": 27713.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 19.76,
-          "high_change_pct": -11.98
+          "low_change_pct": 19.77,
+          "high_change_pct": -11.97
         },
         "daily_expanded": [
           {
@@ -10600,8 +10603,8 @@
             "o": 27373.5,
             "h": 27768.75,
             "l": 27012.0,
-            "c": 27711.25,
-            "v": 616725
+            "c": 27713.5,
+            "v": 622674
           }
         ],
         "rollover_gaps": [
@@ -10632,12 +10635,12 @@
               "url": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews"
             },
             {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
+              "name": "한경국제",
+              "url": "https://www.hankyung.com/article/202612048567i"
             },
             {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02?mod=rss_socialeconomyfeed"
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
             }
           ]
         }
@@ -10645,12 +10648,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51168.0,
-        "change_pct": -0.32,
+        "point": 51177.0,
+        "change_pct": -0.3,
         "spark": [
           51190.0,
-          50926.0,
-          50915.0,
           50828.0,
           50845.0,
           50894.0,
@@ -10688,21 +10689,23 @@
           51161.0,
           51187.0,
           51167.0,
-          51168.0
+          51177.0,
+          51162.0,
+          51177.0
         ],
         "candle": {
           "o": 51190.0,
           "h": 51210.0,
           "l": 50680.0,
-          "c": 51169.0
+          "c": 51162.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.65,
-          "high_change_pct": -6.1
+          "low_change_pct": 12.63,
+          "high_change_pct": -6.11
         },
         "daily_expanded": [
           {
@@ -12718,8 +12721,8 @@
             "o": 51190.0,
             "h": 51210.0,
             "l": 50680.0,
-            "c": 51169.0,
-            "v": 53643
+            "c": 51162.0,
+            "v": 53911
           }
         ],
         "rollover_gaps": [],
@@ -12743,5 +12746,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-04T02:40:29.980888+09:00"
+  "intraday_refreshed_kst": "2026-12-04T02:50:29.204420+09:00"
 }
