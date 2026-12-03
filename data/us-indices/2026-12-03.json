@@ -6274,13 +6274,6 @@
   ],
   "news_chips": [
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main",
-      "published_ts": 1796292205.0,
-      "impact_high": true
-    },
-    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews",
@@ -6307,6 +6300,13 @@
       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
       "published_ts": 1796225152.0,
       "impact_high": true
+    },
+    {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews",
+      "published_ts": 1796294820.0,
+      "impact_high": false
     },
     {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "1b7f78422ea6b9a2a086dab98a2bbdd95ef42c606fe36bb716bf0ce04b40c510",
+  "_article_sig": "64092785d326f3ac6712b0f3d7c569df1f4bed7f258954a3eccfa8d9dbda2782",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "futures": {
-    "as_of_kst": "2026-12-03T19:40:16.915753+09:00",
+    "as_of_kst": "2026-12-03T19:50:16.295423+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7376.75,
-        "change_pct": -0.51,
+        "point": 7366.5,
+        "change_pct": -0.65,
         "spark": [
           7405.75,
-          7397.5,
-          7398.0,
           7399.0,
           7404.25,
           7400.0,
@@ -6396,21 +6394,23 @@
           7374.25,
           7374.25,
           7376.5,
-          7376.75
+          7369.0,
+          7366.5,
+          7366.5
         ],
         "candle": {
           "o": 7405.75,
           "h": 7424.75,
           "l": 7353.0,
-          "c": 7377.0
+          "c": 7366.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.48,
-          "high_change_pct": -6.31
+          "low_change_pct": 15.31,
+          "high_change_pct": -6.45
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7405.75,
             "h": 7424.75,
             "l": 7353.0,
-            "c": 7377.0,
-            "v": 145894
+            "c": 7366.25,
+            "v": 148539
           }
         ],
         "rollover_gaps": [],
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27321.25,
-        "change_pct": -0.34,
+        "point": 27262.75,
+        "change_pct": -0.56,
         "spark": [
           27373.5,
-          27460.25,
-          27461.75,
           27495.0,
           27475.0,
           27473.0,
@@ -8495,21 +8493,23 @@
           27306.5,
           27316.0,
           27275.0,
-          27321.25
+          27263.5,
+          27287.25,
+          27262.75
         ],
         "candle": {
           "o": 27373.5,
           "h": 27610.75,
           "l": 27177.0,
-          "c": 27321.75
+          "c": 27275.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 18.07,
-          "high_change_pct": -13.22
+          "low_change_pct": 17.87,
+          "high_change_pct": -13.37
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27373.5,
             "h": 27610.75,
             "l": 27177.0,
-            "c": 27321.75,
-            "v": 155804
+            "c": 27275.0,
+            "v": 158287
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main"
             },
             {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/2026120382221"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/2026120381781"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51049.0,
-        "change_pct": -0.55,
+        "point": 51008.0,
+        "change_pct": -0.63,
         "spark": [
           51190.0,
-          51025.0,
-          51042.0,
           51056.0,
           51034.0,
           51046.0,
@@ -10613,21 +10611,23 @@
           51013.0,
           51047.0,
           51017.0,
-          51049.0
+          51010.0,
+          51003.0,
+          51008.0
         ],
         "candle": {
           "o": 51190.0,
           "h": 51203.0,
           "l": 50911.0,
-          "c": 51049.0
+          "c": 51008.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.38,
-          "high_change_pct": -6.32
+          "low_change_pct": 12.29,
+          "high_change_pct": -6.4
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 51190.0,
             "h": 51203.0,
             "l": 50911.0,
-            "c": 51049.0,
-            "v": 14665
+            "c": 51008.0,
+            "v": 14937
           }
         ],
         "rollover_gaps": [],
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-03T19:40:41.080647+09:00",
+  "intraday_refreshed_kst": "2026-12-03T19:50:41.857723+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/trump-administration-calls-for-probe-of-contractor-behind-air-traffic-outage-f0704c25?mod=rss_worldnews"
+        },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main"
@@ -12681,10 +12685,6 @@
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/2026120382221"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/2026120381781"
         }
       ]
     },
