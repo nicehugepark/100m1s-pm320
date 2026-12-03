@@ -6274,13 +6274,6 @@
   ],
   "news_chips": [
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612037078i",
-      "published_ts": 1796267589.0,
-      "impact_high": true
-    },
-    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
@@ -6300,6 +6293,13 @@
       "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
       "published_ts": 1796225152.0,
       "impact_high": true
+    },
+    {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/202612036540i",
+      "published_ts": 1796274832.0,
+      "impact_high": false
     },
     {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
@@ -6344,38 +6344,39 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "eace5e05e09b765cda5c9c05de9b0c143de653f82b08df7744af470dfe431b3b",
+  "_article_sig": "603d8fd6241569f74e417185f7dbc66ed4287038ae0150a3cfab38e484b93857",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "futures": {
-    "as_of_kst": "2026-12-03T14:30:33.205359+09:00",
+    "as_of_kst": "2026-12-03T14:40:20.992567+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7422.0,
-        "change_pct": 0.1,
+        "point": 7419.25,
+        "change_pct": 0.06,
         "spark": [
           7405.75,
           7421.75,
           7422.5,
           7422.0,
           7420.75,
-          7422.0
+          7419.25,
+          7419.25
         ],
         "candle": {
           "o": 7405.75,
           "h": 7424.75,
           "l": 7375.5,
-          "c": 7422.5
+          "c": 7419.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.19,
-          "high_change_pct": -5.73
+          "low_change_pct": 16.14,
+          "high_change_pct": -5.78
         },
         "daily_expanded": [
           {
@@ -8391,8 +8392,8 @@
             "o": 7405.75,
             "h": 7424.75,
             "l": 7375.5,
-            "c": 7422.5,
-            "v": 65936
+            "c": 7419.25,
+            "v": 66878
           }
         ],
         "rollover_gaps": [],
@@ -8417,29 +8418,31 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27581.0,
-        "change_pct": 0.61,
+        "point": 27537.0,
+        "change_pct": 0.45,
         "spark": [
           27373.5,
           27577.0,
           27590.75,
           27577.75,
           27561.0,
-          27581.0
+          27540.25,
+          27536.5,
+          27537.0
         ],
         "candle": {
           "o": 27373.5,
           "h": 27610.75,
           "l": 27193.0,
-          "c": 27579.0
+          "c": 27535.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 19.18,
-          "high_change_pct": -12.4
+          "low_change_pct": 19.0,
+          "high_change_pct": -12.54
         },
         "daily_expanded": [
           {
@@ -10455,8 +10458,8 @@
             "o": 27373.5,
             "h": 27610.75,
             "l": 27193.0,
-            "c": 27579.0,
-            "v": 83883
+            "c": 27535.25,
+            "v": 85851
           }
         ],
         "rollover_gaps": [
@@ -10484,7 +10487,7 @@
           "sources": [
             {
               "name": "한경국제",
-              "url": "https://www.hankyung.com/article/202612037078i"
+              "url": "https://www.hankyung.com/article/202612036540i"
             },
             {
               "name": "WSJ세계",
@@ -10500,8 +10503,8 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51145.0,
-        "change_pct": -0.36,
+        "point": 51165.0,
+        "change_pct": -0.32,
         "spark": [
           51190.0,
           51122.0,
@@ -10509,21 +10512,23 @@
           51146.0,
           51147.0,
           51155.0,
-          51145.0
+          51163.0,
+          51164.0,
+          51165.0
         ],
         "candle": {
           "o": 51190.0,
           "h": 51203.0,
           "l": 51059.0,
-          "c": 51145.0
+          "c": 51167.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.59,
-          "high_change_pct": -6.15
+          "low_change_pct": 12.64,
+          "high_change_pct": -6.11
         },
         "daily_expanded": [
           {
@@ -12539,8 +12544,8 @@
             "o": 51190.0,
             "h": 51203.0,
             "l": 51059.0,
-            "c": 51145.0,
-            "v": 5316
+            "c": 51167.0,
+            "v": 5385
           }
         ],
         "rollover_gaps": [],
@@ -12565,14 +12570,14 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-03T14:30:49.384579+09:00",
+  "intraday_refreshed_kst": "2026-12-03T14:40:47.250376+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
           "name": "한경국제",
-          "url": "https://www.hankyung.com/article/202612037078i"
+          "url": "https://www.hankyung.com/article/202612036540i"
         },
         {
           "name": "WSJ세계",
