@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24633.39,
-      "change_pct": -0.23,
+      "point": 24607.75,
+      "change_pct": -0.33,
       "candle": {
         "o": 24573.95,
         "h": 24652.04,
         "l": 24510.34,
-        "c": 24633.39
+        "c": 24607.75
       },
       "range_240d": {
         "low": 20794.64,
@@ -2033,7 +2033,7 @@
           "o": 24573.95,
           "h": 24652.04,
           "l": 24510.34,
-          "c": 24633.39
+          "c": 24607.75
         }
       ],
       "spark": [
@@ -2044,7 +2044,9 @@
         24564.41,
         24604.35,
         24632.44,
-        24633.39
+        24604.37,
+        24624.34,
+        24607.75
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2068,13 +2070,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7372.85,
-      "change_pct": -0.38,
+      "point": 7369.05,
+      "change_pct": -0.44,
       "candle": {
         "o": 7356.76,
         "h": 7378.2,
         "l": 7345.47,
-        "c": 7372.85
+        "c": 7369.05
       },
       "range_240d": {
         "low": 6343.72,
@@ -4098,7 +4100,7 @@
           "o": 7356.76,
           "h": 7378.2,
           "l": 7345.47,
-          "c": 7372.85
+          "c": 7369.05
         }
       ],
       "spark": [
@@ -4109,7 +4111,9 @@
         7357.72,
         7367.95,
         7371.21,
-        7372.85
+        7371.3,
+        7373.51,
+        7369.05
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4133,13 +4137,13 @@
     },
     {
       "name": "DOW",
-      "point": 50945.18,
-      "change_pct": -0.61,
+      "point": 50982.61,
+      "change_pct": -0.54,
       "candle": {
         "o": 50853.1,
-        "h": 50989.59,
+        "h": 51011.93,
         "l": 50736.04,
-        "c": 50945.18
+        "c": 50982.61
       },
       "range_240d": {
         "low": 45166.64,
@@ -6161,9 +6165,9 @@
         {
           "date": "2026-12-03",
           "o": 50853.1,
-          "h": 50989.59,
+          "h": 51011.93,
           "l": 50736.04,
-          "c": 50945.18
+          "c": 50982.61
         }
       ],
       "spark": [
@@ -6174,7 +6178,9 @@
         50877.31,
         50946.71,
         50928.01,
-        50945.18
+        50971.88,
+        50988.31,
+        50982.61
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6220,6 +6226,13 @@
       "impact_high": true
     },
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
+      "published_ts": 1796310420.0,
+      "impact_high": false
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews",
@@ -6238,13 +6251,6 @@
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main",
       "published_ts": 1796305620.0,
-      "impact_high": false
-    },
-    {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "published_ts": 1796304120.0,
       "impact_high": false
     },
     {
@@ -6269,7 +6275,7 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "3fd4ad702b310d418707b15fc7a01b6976f48cac00c2f4a6fbc3f60063d48ed7",
+  "_article_sig": "c1a710840dd381e4365c0b0cf96e0c296a339c8e0130e7c72baae7029805f89e",
   "built_at_kst": "2026-12-03T07:00:48.361566+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6278,15 +6284,15 @@
       "sources": [
         {
           "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main"
         }
       ]
     },
@@ -6326,18 +6332,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-04T00:00:17.364639+09:00",
+    "as_of_kst": "2026-12-04T00:10:16.079377+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7366.25,
-        "change_pct": -0.65,
+        "point": 7385.25,
+        "change_pct": -0.4,
         "spark": [
           7405.75,
-          7349.5,
-          7350.75,
           7353.5,
           7342.5,
           7336.0,
@@ -6375,21 +6379,23 @@
           7368.0,
           7367.0,
           7377.0,
-          7366.25
+          7380.75,
+          7382.5,
+          7385.25
         ],
         "candle": {
           "o": 7405.75,
           "h": 7424.75,
           "l": 7315.5,
-          "c": 7367.25
+          "c": 7384.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.33,
-          "high_change_pct": -6.44
+          "low_change_pct": 15.59,
+          "high_change_pct": -6.22
         },
         "daily_expanded": [
           {
@@ -8405,8 +8411,8 @@
             "o": 7405.75,
             "h": 7424.75,
             "l": 7315.5,
-            "c": 7367.25,
-            "v": 427724
+            "c": 7384.25,
+            "v": 468835
           }
         ],
         "rollover_gaps": [],
@@ -8431,13 +8437,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27382.0,
-        "change_pct": -0.12,
+        "point": 27502.75,
+        "change_pct": 0.32,
         "spark": [
           27373.5,
-          27141.0,
-          27179.0,
-          27190.25,
           27214.0,
           27151.0,
           27128.0,
@@ -8474,21 +8477,24 @@
           27431.0,
           27444.0,
           27383.25,
-          27382.0
+          27445.75,
+          27491.75,
+          27466.75,
+          27502.75
         ],
         "candle": {
           "o": 27373.5,
           "h": 27610.75,
           "l": 27012.0,
-          "c": 27400.5
+          "c": 27499.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 18.41,
-          "high_change_pct": -12.97
+          "low_change_pct": 18.84,
+          "high_change_pct": -12.66
         },
         "daily_expanded": [
           {
@@ -10504,8 +10510,8 @@
             "o": 27373.5,
             "h": 27610.75,
             "l": 27012.0,
-            "c": 27400.5,
-            "v": 334784
+            "c": 27499.0,
+            "v": 360905
           }
         ],
         "rollover_gaps": [
@@ -10533,15 +10539,15 @@
           "sources": [
             {
               "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main"
             }
           ]
         }
@@ -10549,12 +10555,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50923.0,
-        "change_pct": -0.79,
+        "point": 51013.0,
+        "change_pct": -0.62,
         "spark": [
           51190.0,
-          50911.0,
-          50902.0,
           50925.0,
           50868.0,
           50809.0,
@@ -10592,21 +10596,23 @@
           50876.0,
           50949.0,
           51009.0,
-          50923.0
+          51007.0,
+          51048.0,
+          51013.0
         ],
         "candle": {
           "o": 51190.0,
           "h": 51203.0,
           "l": 50680.0,
-          "c": 50923.0
+          "c": 51013.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.11,
-          "high_change_pct": -6.55
+          "low_change_pct": 12.3,
+          "high_change_pct": -6.39
         },
         "daily_expanded": [
           {
@@ -12622,8 +12628,8 @@
             "o": 51190.0,
             "h": 51203.0,
             "l": 50680.0,
-            "c": 50923.0,
-            "v": 35963
+            "c": 51013.0,
+            "v": 37637
           }
         ],
         "rollover_gaps": [],
@@ -12647,5 +12653,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-04T00:00:41.012775+09:00"
+  "intraday_refreshed_kst": "2026-12-04T00:10:37.310393+09:00"
 }
