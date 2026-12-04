@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24169.44,
-      "change_pct": -2.44,
+      "point": 24136.73,
+      "change_pct": -2.57,
       "candle": {
         "o": 24384.95,
         "h": 24531.22,
-        "l": 24119.1,
-        "c": 24169.44
+        "l": 24085.73,
+        "c": 24136.73
       },
       "range_240d": {
         "low": 20794.64,
@@ -2032,14 +2032,12 @@
           "date": "2026-12-04",
           "o": 24384.95,
           "h": 24531.22,
-          "l": 24119.1,
-          "c": 24169.44
+          "l": 24085.73,
+          "c": 24136.73
         }
       ],
       "spark": [
         24384.95,
-        24283.0,
-        24299.71,
         24323.98,
         24314.72,
         24283.36,
@@ -2077,7 +2075,9 @@
         24209.7,
         24203.56,
         24164.28,
-        24169.44
+        24119.98,
+        24136.73,
+        24136.73
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2101,13 +2101,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7297.86,
-      "change_pct": -1.46,
+      "point": 7288.48,
+      "change_pct": -1.59,
       "candle": {
         "o": 7351.69,
         "h": 7372.14,
-        "l": 7287.5,
-        "c": 7297.86
+        "l": 7277.19,
+        "c": 7288.48
       },
       "range_240d": {
         "low": 6343.72,
@@ -4130,14 +4130,12 @@
           "date": "2026-12-04",
           "o": 7351.69,
           "h": 7372.14,
-          "l": 7287.5,
-          "c": 7297.86
+          "l": 7277.19,
+          "c": 7288.48
         }
       ],
       "spark": [
         7351.69,
-        7327.92,
-        7329.89,
         7334.65,
         7331.65,
         7326.18,
@@ -4175,7 +4173,9 @@
         7303.67,
         7303.86,
         7296.39,
-        7297.86
+        7286.81,
+        7288.66,
+        7288.48
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4199,13 +4199,13 @@
     },
     {
       "name": "DOW",
-      "point": 50821.73,
-      "change_pct": -0.66,
+      "point": 50757.73,
+      "change_pct": -0.78,
       "candle": {
         "o": 51143.43,
         "h": 51372.54,
-        "l": 50817.11,
-        "c": 50821.73
+        "l": 50705.59,
+        "c": 50757.73
       },
       "range_240d": {
         "low": 45166.64,
@@ -6228,14 +6228,12 @@
           "date": "2026-12-04",
           "o": 51143.43,
           "h": 51372.54,
-          "l": 50817.11,
-          "c": 50821.73
+          "l": 50705.59,
+          "c": 50757.73
         }
       ],
       "spark": [
         51143.43,
-        51075.37,
-        51067.07,
         51106.16,
         51093.39,
         51076.1,
@@ -6273,7 +6271,9 @@
         50863.37,
         50875.84,
         50819.95,
-        50821.73
+        50757.99,
+        50759.42,
+        50757.73
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6298,6 +6298,13 @@
   ],
   "news_chips": [
     {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews",
+      "published_ts": 1796414880.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad?mod=rss_socialeconomyfeed",
@@ -6312,24 +6319,17 @@
       "impact_high": true
     },
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews",
+      "published_ts": 1796412540.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
       "published_ts": 1796412240.0,
-      "impact_high": false
-    },
-    {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
-      "published_ts": 1796410680.0,
-      "impact_high": false
-    },
-    {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/middle-east/like-the-walking-dead-life-after-irans-bloody-crackdown-7f76b7b7?mod=rss_worldnews",
-      "published_ts": 1796405160.0,
       "impact_high": false
     },
     {
@@ -6368,7 +6368,7 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "e277352be5da3a3584bd99a9974edbf09768b450ed9a3bae96b1eadcd7565bd3",
+  "_article_sig": "5f9c57cd456dc64ee3b81478a44c1d94a09e6a457ec9adfbe5c5a305a588191e",
   "built_at_kst": "2026-12-04T07:00:55.941472+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6376,16 +6376,16 @@
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews"
         }
       ]
     },
@@ -6425,18 +6425,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-05T05:00:08.448246+09:00",
+    "as_of_kst": "2026-12-05T05:10:09.049485+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7311.0,
-        "change_pct": -1.41,
+        "point": 7307.5,
+        "change_pct": -1.46,
         "spark": [
           7413.5,
-          7328.75,
-          7337.0,
           7338.25,
           7344.0,
           7340.5,
@@ -6474,21 +6472,23 @@
           7316.0,
           7312.75,
           7313.5,
-          7311.0
+          7306.5,
+          7296.25,
+          7307.5
         ],
         "candle": {
           "o": 7413.5,
           "h": 7420.25,
           "l": 7295.5,
-          "c": 7310.0
+          "c": 7307.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.43,
-          "high_change_pct": -7.16
+          "low_change_pct": 14.39,
+          "high_change_pct": -7.19
         },
         "daily_expanded": [
           {
@@ -8504,8 +8504,8 @@
             "o": 7413.5,
             "h": 7420.25,
             "l": 7295.5,
-            "c": 7310.0,
-            "v": 1397821
+            "c": 7307.75,
+            "v": 1431312
           }
         ],
         "rollover_gaps": [],
@@ -8530,12 +8530,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26990.0,
-        "change_pct": -2.41,
+        "point": 26970.5,
+        "change_pct": -2.48,
         "spark": [
           27676.5,
-          27046.25,
-          27087.5,
           27112.0,
           27127.25,
           27109.25,
@@ -8573,21 +8571,23 @@
           27029.5,
           27006.75,
           27004.25,
-          26990.0
+          26961.5,
+          26909.25,
+          26970.5
         ],
         "candle": {
           "o": 27676.5,
           "h": 27737.0,
           "l": 26880.25,
-          "c": 26995.25
+          "c": 26965.75
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.66,
-          "high_change_pct": -14.26
+          "low_change_pct": 16.53,
+          "high_change_pct": -14.35
         },
         "daily_expanded": [
           {
@@ -10603,8 +10603,8 @@
             "o": 27676.5,
             "h": 27737.0,
             "l": 26880.25,
-            "c": 26995.25,
-            "v": 740564
+            "c": 26965.75,
+            "v": 751838
           }
         ],
         "rollover_gaps": [
@@ -10631,16 +10631,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/europe/german-defense-minister-warns-u-s-against-embracing-putins-vision-for-europe-d1ac6f53?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews"
             }
           ]
         }
@@ -10648,12 +10648,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50897.0,
-        "change_pct": -0.67,
+        "point": 50876.0,
+        "change_pct": -0.71,
         "spark": [
           51205.0,
-          51081.0,
-          51129.0,
           51117.0,
           51155.0,
           51143.0,
@@ -10691,21 +10689,23 @@
           50921.0,
           50912.0,
           50925.0,
-          50897.0
+          50871.0,
+          50809.0,
+          50876.0
         ],
         "candle": {
           "o": 51205.0,
           "h": 51469.0,
-          "l": 50891.0,
-          "c": 50897.0
+          "l": 50865.0,
+          "c": 50872.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.05,
-          "high_change_pct": -6.6
+          "low_change_pct": 11.99,
+          "high_change_pct": -6.65
         },
         "daily_expanded": [
           {
@@ -12720,9 +12720,9 @@
             "date": "2026-12-04",
             "o": 51205.0,
             "h": 51469.0,
-            "l": 50891.0,
-            "c": 50897.0,
-            "v": 68334
+            "l": 50865.0,
+            "c": 50872.0,
+            "v": 69221
           }
         ],
         "rollover_gaps": [],
@@ -12746,5 +12746,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-05T05:00:18.514621+09:00"
+  "intraday_refreshed_kst": "2026-12-05T05:10:24.773779+09:00"
 }
