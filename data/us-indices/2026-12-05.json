@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24167.19,
-      "change_pct": -2.45,
+      "point": 24172.71,
+      "change_pct": -2.42,
       "candle": {
         "o": 24384.95,
         "h": 24531.22,
         "l": 24119.1,
-        "c": 24167.19
+        "c": 24172.71
       },
       "range_240d": {
         "low": 20794.64,
@@ -2033,7 +2033,7 @@
           "o": 24384.95,
           "h": 24531.22,
           "l": 24119.1,
-          "c": 24167.19
+          "c": 24172.71
         }
       ],
       "spark": [
@@ -2053,8 +2053,10 @@
         24150.7,
         24187.24,
         24225.24,
-        24162.46,
-        24167.19
+        24167.19,
+        24227.79,
+        24177.1,
+        24172.71
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2078,13 +2080,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7314.27,
-      "change_pct": -1.24,
+      "point": 7311.08,
+      "change_pct": -1.28,
       "candle": {
         "o": 7351.69,
         "h": 7372.14,
         "l": 7302.13,
-        "c": 7314.27
+        "c": 7311.08
       },
       "range_240d": {
         "low": 6343.72,
@@ -4108,7 +4110,7 @@
           "o": 7351.69,
           "h": 7372.14,
           "l": 7302.13,
-          "c": 7314.27
+          "c": 7311.08
         }
       ],
       "spark": [
@@ -4129,7 +4131,9 @@
         7318.67,
         7325.79,
         7313.42,
-        7314.27
+        7323.8,
+        7312.94,
+        7311.08
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4153,13 +4157,13 @@
     },
     {
       "name": "DOW",
-      "point": 51121.24,
-      "change_pct": -0.07,
+      "point": 51135.63,
+      "change_pct": -0.04,
       "candle": {
         "o": 51143.43,
         "h": 51372.54,
         "l": 51058.51,
-        "c": 51121.24
+        "c": 51135.63
       },
       "range_240d": {
         "low": 45166.64,
@@ -6183,7 +6187,7 @@
           "o": 51143.43,
           "h": 51372.54,
           "l": 51058.51,
-          "c": 51121.24
+          "c": 51135.63
         }
       ],
       "spark": [
@@ -6204,7 +6208,9 @@
         51180.44,
         51210.81,
         51119.44,
-        51121.24
+        51161.21,
+        51138.82,
+        51135.63
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6232,7 +6238,14 @@
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "published_ts": 1796398007.0,
+      "published_ts": 1796399540.0,
+      "impact_high": true
+    },
+    {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc?mod=rss_socialeconomyfeed",
+      "published_ts": 1796399460.0,
       "impact_high": true
     },
     {
@@ -6251,9 +6264,9 @@
     },
     {
       "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
-      "published_ts": 1796396040.0,
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed",
+      "published_ts": 1796398320.0,
       "impact_high": false
     },
     {
@@ -6261,13 +6274,6 @@
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c?mod=rss_socialeconomyfeed",
       "published_ts": 1796392800.0,
-      "impact_high": false
-    },
-    {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
-      "published_ts": 1796349600.0,
       "impact_high": false
     },
     {
@@ -6299,7 +6305,7 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "e0cfe84e5802595944e79363f8972a31009a0d3e8da0a85c8a5f1a0326cebcfb",
+  "_article_sig": "ad3c06779c3253a4f0c563589eb7269f8c4045fd25791032a2e5b3af7c5a53ce",
   "built_at_kst": "2026-12-04T07:00:55.941472+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6307,12 +6313,12 @@
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews"
-        },
-        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews"
         },
         {
           "name": "CNBC",
@@ -6342,32 +6348,30 @@
       "sources": [
         {
           "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ경제",
           "url": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
         }
       ]
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-05T00:50:05.762188+09:00",
+    "as_of_kst": "2026-12-05T01:00:10.063367+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7322.75,
-        "change_pct": -1.25,
+        "point": 7323.25,
+        "change_pct": -1.24,
         "spark": [
           7413.5,
-          7376.5,
-          7378.75,
           7380.75,
           7380.25,
           7382.5,
@@ -6405,21 +6409,23 @@
           7319.25,
           7328.0,
           7334.75,
-          7322.75
+          7322.75,
+          7331.75,
+          7323.25
         ],
         "candle": {
           "o": 7413.5,
           "h": 7420.25,
           "l": 7310.5,
-          "c": 7322.75
+          "c": 7323.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.63,
-          "high_change_pct": -7.0
+          "low_change_pct": 14.64,
+          "high_change_pct": -6.99
         },
         "daily_expanded": [
           {
@@ -8435,8 +8441,8 @@
             "o": 7413.5,
             "h": 7420.25,
             "l": 7310.5,
-            "c": 7322.75,
-            "v": 737030
+            "c": 7323.25,
+            "v": 780413
           }
         ],
         "rollover_gaps": [],
@@ -8461,13 +8467,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26973.5,
-        "change_pct": -2.47,
+        "point": 26949.5,
+        "change_pct": -2.56,
         "spark": [
           27676.5,
-          27214.0,
-          27219.5,
-          27232.5,
           27244.0,
           27239.0,
           27252.0,
@@ -8504,21 +8507,24 @@
           26945.25,
           26929.75,
           26973.0,
-          26973.5
+          27008.5,
+          26945.75,
+          27001.75,
+          26949.5
         ],
         "candle": {
           "o": 27676.5,
           "h": 27737.0,
           "l": 26883.0,
-          "c": 26939.0
+          "c": 26951.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.42,
-          "high_change_pct": -14.43
+          "low_change_pct": 16.47,
+          "high_change_pct": -14.4
         },
         "daily_expanded": [
           {
@@ -10534,8 +10540,8 @@
             "o": 27676.5,
             "h": 27737.0,
             "l": 26883.0,
-            "c": 26939.0,
-            "v": 474106
+            "c": 26951.0,
+            "v": 493836
           }
         ],
         "rollover_gaps": [
@@ -10562,12 +10568,12 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews"
-            },
-            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews"
             },
             {
               "name": "CNBC",
@@ -10579,11 +10585,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51202.0,
-        "change_pct": -0.07,
+        "point": 51172.0,
+        "change_pct": -0.13,
         "spark": [
           51205.0,
-          51318.0,
           51331.0,
           51335.0,
           51336.0,
@@ -10622,21 +10627,22 @@
           51190.0,
           51235.0,
           51264.0,
-          51202.0
+          51172.0,
+          51172.0
         ],
         "candle": {
           "o": 51205.0,
           "h": 51469.0,
           "l": 50893.0,
-          "c": 51202.0
+          "c": 51167.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.72,
-          "high_change_pct": -6.04
+          "low_change_pct": 12.64,
+          "high_change_pct": -6.11
         },
         "daily_expanded": [
           {
@@ -12652,8 +12658,8 @@
             "o": 51205.0,
             "h": 51469.0,
             "l": 50893.0,
-            "c": 51202.0,
-            "v": 49669
+            "c": 51167.0,
+            "v": 51052
           }
         ],
         "rollover_gaps": [],
@@ -12662,20 +12668,20 @@
           "sources": [
             {
               "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ경제",
               "url": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
             }
           ]
         }
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-05T00:50:13.244952+09:00"
+  "intraday_refreshed_kst": "2026-12-05T01:00:28.981145+09:00"
 }
