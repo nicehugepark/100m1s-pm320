@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed",
+      "published_ts": 1796359800.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
@@ -6330,13 +6337,6 @@
       "impact_high": false
     },
     {
-      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/global/ecbs-lane-says-financial-tightening-may-ease-need-for-rate-rises-7772bf4b?mod=rss_socialeconomyfeed",
-      "published_ts": 1796226660.0,
-      "impact_high": true
-    },
-    {
       "summary": "전력·유틸리티 투자와 인프라 수요가 방어주와 산업재 관심을 확대하는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
@@ -6344,22 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "e5c8b491ef27e64d120d08cc0543b2e2c1715de458bc0ad45a7ae2895ba8217f",
+  "_article_sig": "43e6ac142bf6ce47968cd4f238ee16154dce8a83a8e23a7acd56052c829cc899",
   "built_at_kst": "2026-12-04T07:00:55.941472+09:00",
   "futures": {
-    "as_of_kst": "2026-12-04T13:40:21.832344+09:00",
+    "as_of_kst": "2026-12-04T13:50:23.715959+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7352.5,
-        "change_pct": -0.85,
+        "point": 7350.25,
+        "change_pct": -0.88,
         "spark": [
           7413.5,
-          7409.5,
-          7408.75,
-          7412.0,
           7407.0,
           7405.25,
           7411.25,
@@ -6396,21 +6393,24 @@
           7345.5,
           7351.0,
           7352.25,
-          7352.5
+          7348.0,
+          7350.25,
+          7349.75,
+          7350.25
         ],
         "candle": {
           "o": 7413.5,
           "h": 7420.25,
           "l": 7338.5,
-          "c": 7351.5
+          "c": 7349.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.08,
-          "high_change_pct": -6.64
+          "low_change_pct": 15.05,
+          "high_change_pct": -6.66
         },
         "daily_expanded": [
           {
@@ -8434,8 +8434,8 @@
             "o": 7413.5,
             "h": 7420.25,
             "l": 7338.5,
-            "c": 7351.5,
-            "v": 82060
+            "c": 7349.75,
+            "v": 84064
           }
         ],
         "rollover_gaps": [],
@@ -8443,16 +8443,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
             },
             {
               "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
             },
             {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
             }
           ]
         }
@@ -8460,12 +8460,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27188.25,
-        "change_pct": -1.69,
+        "point": 27176.75,
+        "change_pct": -1.73,
         "spark": [
           27676.5,
-          27670.5,
-          27698.5,
           27642.25,
           27625.0,
           27671.0,
@@ -8502,22 +8500,24 @@
           27121.75,
           27168.0,
           27196.5,
-          27195.5,
-          27188.25
+          27172.25,
+          27180.25,
+          27180.0,
+          27176.75
         ],
         "candle": {
           "o": 27676.5,
           "h": 27737.0,
           "l": 27091.25,
-          "c": 27195.0
+          "c": 27178.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.53,
-          "high_change_pct": -13.62
+          "low_change_pct": 17.45,
+          "high_change_pct": -13.67
         },
         "daily_expanded": [
           {
@@ -10541,8 +10541,8 @@
             "o": 27676.5,
             "h": 27737.0,
             "l": 27091.25,
-            "c": 27195.0,
-            "v": 88433
+            "c": 27178.25,
+            "v": 90379
           }
         ],
         "rollover_gaps": [
@@ -10569,16 +10569,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612049687i"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/202612048739i"
             }
           ]
         }
@@ -10586,13 +10586,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51057.0,
-        "change_pct": -0.35,
+        "point": 51042.0,
+        "change_pct": -0.38,
         "spark": [
           51205.0,
-          51186.0,
-          51184.0,
-          51195.0,
           51174.0,
           51166.0,
           51177.0,
@@ -10629,21 +10626,24 @@
           51049.0,
           51056.0,
           51057.0,
-          51057.0
+          51032.0,
+          51047.0,
+          51044.0,
+          51042.0
         ],
         "candle": {
           "o": 51205.0,
           "h": 51241.0,
           "l": 50978.0,
-          "c": 51057.0
+          "c": 51042.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.4,
-          "high_change_pct": -6.31
+          "low_change_pct": 12.37,
+          "high_change_pct": -6.33
         },
         "daily_expanded": [
           {
@@ -12667,8 +12667,8 @@
             "o": 51205.0,
             "h": 51241.0,
             "l": 50978.0,
-            "c": 51057.0,
-            "v": 6928
+            "c": 51042.0,
+            "v": 7047
           }
         ],
         "rollover_gaps": [],
@@ -12676,16 +12676,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
             }
           ]
         }
@@ -12693,11 +12693,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-04T13:40:47.010979+09:00",
+  "intraday_refreshed_kst": "2026-12-04T13:50:47.468702+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+        },
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612049687i"
@@ -12705,10 +12709,6 @@
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/202612048739i"
         }
       ]
     },
@@ -12716,16 +12716,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
         },
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
         },
         {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
         }
       ]
     },
@@ -12733,16 +12733,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
         }
       ]
     }
