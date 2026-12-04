@@ -6281,18 +6281,18 @@
       "impact_high": true
     },
     {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-      "published_ts": 1796334900.0,
-      "impact_high": true
-    },
-    {
       "summary": "미국 고용 지표가 경기 둔화와 임금 압력 해석을 동시에 키우는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
       "published_ts": 1796333290.0,
       "impact_high": true
+    },
+    {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
+      "published_ts": 1796349600.0,
+      "impact_high": false
     },
     {
       "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "8e8fb1fe5c93ebdb62dff145021ef963bcdf1928e8317bf36af3693e32ca5262",
+  "_article_sig": "238fbc1d1f286f3ee683a5af507c201b301fe695a4543b1947169740b59cf102",
   "built_at_kst": "2026-12-04T07:00:55.941472+09:00",
   "futures": {
-    "as_of_kst": "2026-12-04T11:00:24.633402+09:00",
+    "as_of_kst": "2026-12-04T11:10:27.735236+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7409.5,
-        "change_pct": -0.08,
+        "point": 7408.25,
+        "change_pct": -0.1,
         "spark": [
           7413.5,
-          7415.5,
-          7413.25,
           7410.75,
           7411.0,
           7420.0,
@@ -6395,22 +6393,24 @@
           7405.25,
           7411.25,
           7409.5,
-          7410.25,
-          7409.5
+          7411.25,
+          7408.0,
+          7408.0,
+          7408.25
         ],
         "candle": {
           "o": 7413.5,
           "h": 7420.25,
           "l": 7395.0,
-          "c": 7410.75
+          "c": 7410.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.01,
-          "high_change_pct": -5.88
+          "low_change_pct": 15.99,
+          "high_change_pct": -5.89
         },
         "daily_expanded": [
           {
@@ -8419,15 +8419,23 @@
             "h": 7438.25,
             "l": 7380.5,
             "c": 7414.75,
-            "v": 1520869
+            "v": 1319383
+          },
+          {
+            "date": "2026-12-03",
+            "o": 7405.75,
+            "h": 7432.25,
+            "l": 7315.5,
+            "c": 7415.5,
+            "v": 1319383
           },
           {
             "date": "2026-12-03",
             "o": 7413.5,
             "h": 7420.25,
             "l": 7395.0,
-            "c": 7410.75,
-            "v": 23887
+            "c": 7410.0,
+            "v": 26080
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8443,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+            },
+            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main"
             }
           ]
         }
@@ -8452,12 +8460,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27658.75,
+        "point": 27659.25,
         "change_pct": 0.01,
         "spark": [
           27676.5,
-          27675.25,
-          27659.75,
           27650.75,
           27655.75,
           27712.25,
@@ -8494,21 +8500,23 @@
           27625.0,
           27671.0,
           27646.75,
-          27653.25,
-          27658.75
+          27668.5,
+          27648.0,
+          27640.25,
+          27659.25
         ],
         "candle": {
           "o": 27676.5,
           "h": 27737.0,
           "l": 27576.25,
-          "c": 27660.0
+          "c": 27661.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 19.53,
+          "low_change_pct": 19.54,
           "high_change_pct": -12.14
         },
         "daily_expanded": [
@@ -10518,15 +10526,23 @@
             "h": 27553.0,
             "l": 27233.75,
             "c": 27415.0,
-            "v": 721731
+            "v": 627911
+          },
+          {
+            "date": "2026-12-03",
+            "o": 27373.5,
+            "h": 27792.75,
+            "l": 27012.0,
+            "c": 27656.5,
+            "v": 627911
           },
           {
             "date": "2026-12-03",
             "o": 27676.5,
             "h": 27737.0,
             "l": 27576.25,
-            "c": 27660.0,
-            "v": 27819
+            "c": 27661.25,
+            "v": 29887
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10569,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612048739i"
             },
             {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612048898i"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews"
             }
           ]
         }
@@ -10570,12 +10586,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 51200.0,
-        "change_pct": -0.07,
+        "point": 51196.0,
+        "change_pct": -0.08,
         "spark": [
           51205.0,
-          51230.0,
-          51230.0,
           51211.0,
           51206.0,
           51235.0,
@@ -10612,22 +10626,24 @@
           51166.0,
           51177.0,
           51196.0,
-          51202.0,
-          51200.0
+          51194.0,
+          51187.0,
+          51197.0,
+          51196.0
         ],
         "candle": {
           "o": 51205.0,
           "h": 51241.0,
           "l": 51119.0,
-          "c": 51200.0
+          "c": 51196.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 12.72,
-          "high_change_pct": -6.04
+          "low_change_pct": 12.71,
+          "high_change_pct": -6.05
         },
         "daily_expanded": [
           {
@@ -12636,15 +12652,23 @@
             "h": 51496.0,
             "l": 50924.0,
             "c": 51331.0,
-            "v": 62081
+            "v": 59650
+          },
+          {
+            "date": "2026-12-03",
+            "o": 51190.0,
+            "h": 51261.0,
+            "l": 50680.0,
+            "c": 51238.0,
+            "v": 59650
           },
           {
             "date": "2026-12-03",
             "o": 51205.0,
             "h": 51241.0,
             "l": 51119.0,
-            "c": 51200.0,
-            "v": 2338
+            "c": 51196.0,
+            "v": 2528
           }
         ],
         "rollover_gaps": [],
@@ -12652,16 +12676,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
             }
           ]
         }
@@ -12669,11 +12693,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-04T11:00:50.167245+09:00",
+  "intraday_refreshed_kst": "2026-12-04T11:10:51.492663+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+        },
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612048739i"
@@ -12681,10 +12709,6 @@
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612048898i"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews"
         }
       ]
     },
@@ -12692,16 +12716,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+        },
+        {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main"
         }
       ]
     },
@@ -12709,16 +12733,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?mod=rss_markets_main"
         }
       ]
     }
