@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:05:57.061246",
+  "generated_at": "2026-12-07T10:15:20.723237",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "053300",
       "name": "한국정보인증",
       "rank": 1,
-      "trade_amount": 252638000000,
-      "change_pct": 27.08,
-      "close_price": 10700,
+      "trade_amount": 261502000000,
+      "change_pct": 29.93,
+      "close_price": 10940,
       "open_price": 8860,
       "high_price": 10940,
       "low_price": 8820,
@@ -51,17 +51,17 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -20.99,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -29.06,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 10940,
         "high_date": "2026-12-07",
-        "high_pct": -2.19,
+        "high_pct": 0.0,
         "low": 3780,
         "low_date": "2026-07-30",
-        "low_pct": 183.07,
-        "current": 10700
+        "low_pct": 189.42,
+        "current": 10940
       },
       "daily_20": [
         {
@@ -202,7 +202,7 @@
           "o": 8860,
           "h": 10940,
           "l": 8820,
-          "c": 10700
+          "c": 10940
         }
       ],
       "status_badges": [
@@ -215,7 +215,7 @@
               "desc": "5일 전(2026-11-30) 대비 +60%↑",
               "base_price": 6200,
               "threshold": 9920,
-              "current": 10700,
+              "current": 10940,
               "triggered": true
             }
           ],
@@ -249,7 +249,9 @@
           10650,
           10940,
           10700,
-          10700
+          10650,
+          10940,
+          10940
         ]
       },
       "togusa_verdict": "neutral",
@@ -260,11 +262,11 @@
       "code": "263860",
       "name": "지니언스",
       "rank": 2,
-      "trade_amount": 191619000000,
-      "change_pct": 16.61,
-      "close_price": 63900,
+      "trade_amount": 232409000000,
+      "change_pct": 22.63,
+      "close_price": 67200,
       "open_price": 57000,
-      "high_price": 65200,
+      "high_price": 68100,
       "low_price": 56100,
       "industry": "소프트웨어 개발 및 공급업",
       "sector": "네트워크 접근 제어 솔루션(NAC), 단말기반 지능형 위협 탐지 대응 솔루션(EDR)",
@@ -378,17 +380,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -12.88,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -21.97,
       "index_multiple_eligible": false,
       "range_240d": {
-        "high": 65200,
+        "high": 68100,
         "high_date": "2026-12-07",
-        "high_pct": -1.99,
+        "high_pct": -1.32,
         "low": 11000,
         "low_date": "2026-07-29",
-        "low_pct": 480.91,
-        "current": 63900
+        "low_pct": 510.91,
+        "current": 67200
       },
       "daily_20": [
         {
@@ -527,9 +529,9 @@
         {
           "date": "2026-12-07",
           "o": 57000,
-          "h": 65200,
+          "h": 68100,
           "l": 56100,
-          "c": 63900
+          "c": 67200
         }
       ],
       "intraday": {
@@ -549,7 +551,9 @@
           63400,
           63800,
           63600,
-          64500
+          63400,
+          67000,
+          66500
         ]
       },
       "credit_risk": true,
@@ -564,29 +568,29 @@
       "code": "356680",
       "name": "엑스게이트",
       "rank": 3,
-      "trade_amount": 119401000000,
-      "change_pct": 2.37,
-      "close_price": 32400,
+      "trade_amount": 175925000000,
+      "change_pct": 6.79,
+      "close_price": 33800,
       "open_price": 31900,
-      "high_price": 32950,
+      "high_price": 35550,
       "low_price": 30500,
       "industry": "소프트웨어 개발 및 공급업",
       "sector": "통합 네트워크 보안 솔루션",
       "themes": [
-        "CCTV·보안",
-        "양자"
+        "양자",
+        "CCTV·보안"
       ],
       "theme_paths": [
-        {
-          "name": "CCTV·보안",
-          "path": [
-            "CCTV·보안"
-          ]
-        },
         {
           "name": "양자",
           "path": [
             "양자"
+          ]
+        },
+        {
+          "name": "CCTV·보안",
+          "path": [
+            "CCTV·보안"
           ]
         }
       ],
@@ -686,29 +690,26 @@
         }
       ],
       "fallback": true,
-      "cafe_themes": [
-        "양자"
-      ],
       "theme_crosscheck": {
-        "confirmed": [],
+        "confirmed": [
+          "양자"
+        ],
         "pm320_only": [
           "CCTV·보안"
         ],
-        "cafe_only": [
-          "양자"
-        ]
+        "cafe_only": []
       },
-      "index_change_pct": -1.29,
-      "index_multiple_current": -1.84,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -6.59,
       "index_multiple_eligible": false,
       "range_240d": {
-        "high": 33600,
-        "high_date": "2026-12-04",
-        "high_pct": -3.57,
+        "high": 35550,
+        "high_date": "2026-12-07",
+        "high_pct": -4.92,
         "low": 6100,
         "low_date": "2026-03-04",
-        "low_pct": 431.15,
-        "current": 32400
+        "low_pct": 454.1,
+        "current": 33800
       },
       "daily_20": [
         {
@@ -847,9 +848,9 @@
         {
           "date": "2026-12-07",
           "o": 31900,
-          "h": 32950,
+          "h": 35550,
           "l": 30500,
-          "c": 32400
+          "c": 33800
         }
       ],
       "status_badges": [
@@ -862,7 +863,7 @@
               "desc": "5일 전(2026-11-30) 대비 +60%↑",
               "base_price": 18550,
               "threshold": 29680,
-              "current": 32400,
+              "current": 33800,
               "triggered": true
             }
           ],
@@ -879,8 +880,30 @@
           "effect_badges": []
         }
       ],
+      "intraday": {
+        "step_min": 5,
+        "open": 31900,
+        "base": 31900,
+        "prices": [
+          31900,
+          31900,
+          32200,
+          31800,
+          31850,
+          31500,
+          31850,
+          32250,
+          31800,
+          31500,
+          31950,
+          32200,
+          33550,
+          34300,
+          33850
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "weak_bull",
       "theme_leader": true,
       "hugepark_grade": "관찰"
@@ -889,9 +912,9 @@
       "code": "158430",
       "name": "아톤",
       "rank": 4,
-      "trade_amount": 85589000000,
-      "change_pct": 15.27,
-      "close_price": 8230,
+      "trade_amount": 91763000000,
+      "change_pct": 14.43,
+      "close_price": 8170,
       "open_price": 7500,
       "high_price": 8500,
       "low_price": 7480,
@@ -941,17 +964,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -11.84,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -14.01,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 11370,
         "high_date": "2026-04-16",
-        "high_pct": -27.62,
+        "high_pct": -28.14,
         "low": 3300,
         "low_date": "2026-07-29",
-        "low_pct": 149.39,
-        "current": 8230
+        "low_pct": 147.58,
+        "current": 8170
       },
       "daily_20": [
         {
@@ -1092,7 +1115,7 @@
           "o": 7500,
           "h": 8500,
           "l": 7480,
-          "c": 8230
+          "c": 8170
         }
       ],
       "intraday": {
@@ -1112,7 +1135,9 @@
           7980,
           8140,
           8140,
-          8220
+          8080,
+          8140,
+          8130
         ]
       },
       "credit_risk": true,
@@ -1127,9 +1152,9 @@
       "code": "054920",
       "name": "한컴위드",
       "rank": 5,
-      "trade_amount": 72712000000,
-      "change_pct": 14.11,
-      "close_price": 6470,
+      "trade_amount": 80855000000,
+      "change_pct": 17.11,
+      "close_price": 6640,
       "open_price": 5840,
       "high_price": 6790,
       "low_price": 5760,
@@ -1210,17 +1235,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -10.94,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -16.61,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 8980,
         "high_date": "2026-05-07",
-        "high_pct": -27.95,
+        "high_pct": -26.06,
         "low": 2795,
         "low_date": "2026-07-21",
-        "low_pct": 131.48,
-        "current": 6470
+        "low_pct": 137.57,
+        "current": 6640
       },
       "daily_20": [
         {
@@ -1361,7 +1386,7 @@
           "o": 5840,
           "h": 6790,
           "l": 5760,
-          "c": 6470
+          "c": 6640
         }
       ],
       "status_badges": [
@@ -1374,7 +1399,7 @@
               "desc": "5일 전(2026-11-30) 대비 +60%↑",
               "base_price": 4025,
               "threshold": 6440,
-              "current": 6470,
+              "current": 6640,
               "triggered": true
             }
           ],
@@ -1408,7 +1433,9 @@
           6440,
           6590,
           6450,
-          6470
+          6430,
+          6650,
+          6570
         ]
       },
       "togusa_verdict": "neutral",
@@ -1418,10 +1445,34 @@
       "parent_theme": ""
     },
     {
+      "code": "041460",
+      "name": "한국전자인증",
+      "rank": 6,
+      "trade_amount": 52700000000,
+      "change_pct": null,
+      "close_price": null,
+      "open_price": null,
+      "high_price": null,
+      "low_price": null,
+      "industry": null,
+      "sector": null,
+      "themes": [],
+      "theme_paths": [],
+      "pick_count": 1,
+      "prev_pick": null,
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [],
+      "news": [],
+      "fallback": true,
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
       "code": "290270",
       "name": "휴네시온",
-      "rank": 6,
-      "trade_amount": 4431000000,
+      "rank": 7,
+      "trade_amount": 5081000000,
       "change_pct": 25.47,
       "close_price": 3325,
       "open_price": 2700,
@@ -1440,8 +1491,8 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -19.74,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -24.73,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 5720,
@@ -1611,6 +1662,8 @@
           3325,
           3325,
           3325,
+          3325,
+          3325,
           3325
         ]
       },
@@ -1623,8 +1676,8 @@
     {
       "code": "304840",
       "name": "타임X AI",
-      "rank": 7,
-      "trade_amount": 2538000000,
+      "rank": 8,
+      "trade_amount": 2546000000,
       "change_pct": 29.89,
       "close_price": 2190,
       "open_price": 1687,
@@ -1733,8 +1786,8 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -23.17,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -29.02,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 4882,
@@ -1903,6 +1956,9 @@
           2190,
           2190,
           2190,
+          2190,
+          2190,
+          2190,
           2190
         ]
       },
@@ -1915,8 +1971,8 @@
     {
       "code": "465480",
       "name": "인스피언",
-      "rank": 8,
-      "trade_amount": 828000000,
+      "rank": 9,
+      "trade_amount": 843000000,
       "change_pct": 31.29,
       "close_price": 4825,
       "open_price": 4780,
@@ -1933,8 +1989,8 @@
       "bullish_dates": [],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -24.26,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -30.38,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 7350,
@@ -2103,6 +2159,9 @@
           4825,
           4825,
           4825,
+          4825,
+          4825,
+          4825,
           4825
         ]
       },
@@ -2115,8 +2174,8 @@
     {
       "code": "206560",
       "name": "덱스터",
-      "rank": 9,
-      "trade_amount": 701000000,
+      "rank": 10,
+      "trade_amount": 711000000,
       "change_pct": 33.33,
       "close_price": 2080,
       "open_price": 1586,
@@ -2149,8 +2208,8 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.29,
-      "index_multiple_current": -25.84,
+      "index_change_pct": -1.03,
+      "index_multiple_current": -32.36,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 11180,
@@ -2309,6 +2368,9 @@
         "base": 1586,
         "prices": [
           1586,
+          2080,
+          2080,
+          2080,
           2080,
           2080,
           2080,
