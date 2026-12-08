@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:15:36.011439",
+  "generated_at": "2026-12-08T10:25:18.810491",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "053300",
       "name": "한국정보인증",
       "rank": 1,
-      "trade_amount": 255244000000,
-      "change_pct": 1.83,
-      "close_price": 11140,
+      "trade_amount": 262952000000,
+      "change_pct": 2.38,
+      "close_price": 11200,
       "open_price": 11020,
       "high_price": 11920,
       "low_price": 10310,
@@ -56,17 +56,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -1.35,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -1.72,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 11920,
         "high_date": "2026-12-08",
-        "high_pct": -6.54,
+        "high_pct": -6.04,
         "low": 3780,
         "low_date": "2026-07-30",
-        "low_pct": 194.71,
-        "current": 11140
+        "low_pct": 196.3,
+        "current": 11200
       },
       "daily_20": [
         {
@@ -207,7 +207,7 @@
           "o": 11020,
           "h": 11920,
           "l": 10310,
-          "c": 11140
+          "c": 11200
         }
       ],
       "status_badges": [
@@ -220,7 +220,7 @@
               "desc": "5일 전(2026-12-01) 대비 +60%↑",
               "base_price": 6290,
               "threshold": 10064,
-              "current": 11140,
+              "current": 11200,
               "triggered": true
             }
           ],
@@ -256,7 +256,9 @@
           11430,
           11580,
           11510,
-          11460
+          11010,
+          11260,
+          11190
         ]
       },
       "credit_risk": true,
@@ -269,11 +271,11 @@
       "code": "443670",
       "name": "에스피소프트",
       "rank": 2,
-      "trade_amount": 78489000000,
-      "change_pct": 8.92,
-      "close_price": 8550,
+      "trade_amount": 113711000000,
+      "change_pct": 19.24,
+      "close_price": 9360,
       "open_price": 7470,
-      "high_price": 8590,
+      "high_price": 9900,
       "low_price": 6840,
       "industry": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
       "sector": "SPLA 라이센스 총판 사업,CLOUD, gDaaS 등",
@@ -297,14 +299,15 @@
         "change_pct": 27.57,
         "trade_amount": 154961000000
       },
-      "bullish_today": false,
-      "bullish_streak": 0,
+      "bullish_today": true,
+      "bullish_streak": 2,
       "bullish_dates": [
         "2026-11-04",
         "2026-11-09",
         "2026-11-10",
         "2026-12-03",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "news": [
         {
@@ -357,17 +360,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -6.56,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -13.94,
       "index_multiple_eligible": false,
       "range_240d": {
-        "high": 8590,
+        "high": 9900,
         "high_date": "2026-12-08",
-        "high_pct": -0.47,
+        "high_pct": -5.45,
         "low": 2520,
         "low_date": "2026-07-30",
-        "low_pct": 239.29,
-        "current": 8550
+        "low_pct": 271.43,
+        "current": 9360
       },
       "daily_20": [
         {
@@ -506,24 +509,262 @@
         {
           "date": "2026-12-08",
           "o": 7470,
-          "h": 8590,
+          "h": 9900,
           "l": 6840,
-          "c": 8550
+          "c": 9360
         }
       ],
+      "status_badges": [
+        {
+          "label": "투자주의 근접",
+          "severity": "caution",
+          "source": "predicted",
+          "thresholds": [
+            {
+              "desc": "5일 전(2026-12-01) 대비 +60%↑",
+              "base_price": 5630,
+              "threshold": 9008,
+              "current": 9360,
+              "triggered": true
+            }
+          ],
+          "regulation": "KRX 시장경보 가격 조건 충족 (거래량 미검증, 자체 추정)",
+          "period_start": "2026-12-09",
+          "period_end": "2026-12-10",
+          "start": "2026-12-09",
+          "end": "2026-12-10",
+          "view_date": "2026-12-08",
+          "next_trading_day": "2026-12-09",
+          "next_trading_day_for_predicted": "2026-12-09",
+          "next_trading_day_source": "fallback_homepage",
+          "single_price": false,
+          "effect_badges": []
+        }
+      ],
+      "intraday": {
+        "step_min": 5,
+        "open": 7470,
+        "base": 7470,
+        "prices": [
+          7470,
+          7140,
+          6920,
+          6930,
+          7090,
+          7140,
+          7120,
+          7050,
+          6980,
+          7100,
+          7180,
+          7220,
+          7510,
+          8210,
+          9340,
+          9300,
+          9390
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰"
     },
     {
+      "code": "067920",
+      "name": "이글루",
+      "rank": 3,
+      "trade_amount": 54272000000,
+      "change_pct": 10.64,
+      "close_price": 10710,
+      "open_price": 9680,
+      "high_price": 11500,
+      "low_price": 9090,
+      "industry": "기타 정보 서비스업",
+      "sector": "통합보안관리솔루션, 보안관제서비스",
+      "themes": [],
+      "theme_paths": [],
+      "pick_count": 2,
+      "prev_pick": {
+        "date": "2026-12-07",
+        "rank": 9,
+        "change_pct": 28.21,
+        "trade_amount": 35138000000
+      },
+      "bullish_today": true,
+      "bullish_streak": 2,
+      "bullish_dates": [
+        "2026-11-25",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "news": [],
+      "fallback": true,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -7.71,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 11500,
+        "high_date": "2026-12-08",
+        "high_pct": -6.87,
+        "low": 4600,
+        "low_date": "2026-06-26",
+        "low_pct": 132.83,
+        "current": 10710
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-11",
+          "o": 6130,
+          "h": 6500,
+          "l": 5860,
+          "c": 6150
+        },
+        {
+          "date": "2026-11-12",
+          "o": 6150,
+          "h": 6990,
+          "l": 6080,
+          "c": 6430
+        },
+        {
+          "date": "2026-11-13",
+          "o": 6420,
+          "h": 6670,
+          "l": 6000,
+          "c": 6100
+        },
+        {
+          "date": "2026-11-16",
+          "o": 6100,
+          "h": 6360,
+          "l": 5760,
+          "c": 6120
+        },
+        {
+          "date": "2026-11-17",
+          "o": 6000,
+          "h": 6000,
+          "l": 5730,
+          "c": 5860
+        },
+        {
+          "date": "2026-11-18",
+          "o": 5850,
+          "h": 6450,
+          "l": 5810,
+          "c": 6240
+        },
+        {
+          "date": "2026-11-19",
+          "o": 6340,
+          "h": 6920,
+          "l": 6330,
+          "c": 6770
+        },
+        {
+          "date": "2026-11-20",
+          "o": 6750,
+          "h": 6850,
+          "l": 6470,
+          "c": 6560
+        },
+        {
+          "date": "2026-11-23",
+          "o": 6460,
+          "h": 6550,
+          "l": 5970,
+          "c": 6340
+        },
+        {
+          "date": "2026-11-24",
+          "o": 6380,
+          "h": 6430,
+          "l": 6170,
+          "c": 6240
+        },
+        {
+          "date": "2026-11-25",
+          "o": 6300,
+          "h": 7430,
+          "l": 6210,
+          "c": 7090
+        },
+        {
+          "date": "2026-11-26",
+          "o": 6870,
+          "h": 7100,
+          "l": 6810,
+          "c": 6950
+        },
+        {
+          "date": "2026-11-27",
+          "o": 6970,
+          "h": 7530,
+          "l": 6780,
+          "c": 7100
+        },
+        {
+          "date": "2026-11-30",
+          "o": 7130,
+          "h": 7770,
+          "l": 7050,
+          "c": 7450
+        },
+        {
+          "date": "2026-12-01",
+          "o": 7520,
+          "h": 7990,
+          "l": 7300,
+          "c": 7640
+        },
+        {
+          "date": "2026-12-02",
+          "o": 7760,
+          "h": 7760,
+          "l": 7050,
+          "c": 7170
+        },
+        {
+          "date": "2026-12-03",
+          "o": 7270,
+          "h": 7940,
+          "l": 7140,
+          "c": 7870
+        },
+        {
+          "date": "2026-12-04",
+          "o": 8040,
+          "h": 8860,
+          "l": 7280,
+          "c": 7550
+        },
+        {
+          "date": "2026-12-07",
+          "o": 7750,
+          "h": 9680,
+          "l": 7580,
+          "c": 9680
+        },
+        {
+          "date": "2026-12-08",
+          "o": 9680,
+          "h": 11500,
+          "l": 9090,
+          "c": 10710
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
       "code": "090710",
       "name": "휴림로봇",
-      "rank": 3,
-      "trade_amount": 52978000000,
-      "change_pct": 2.05,
-      "close_price": 7450,
+      "rank": 4,
+      "trade_amount": 53954000000,
+      "change_pct": 1.78,
+      "close_price": 7430,
       "open_price": 7100,
       "high_price": 8220,
       "low_price": 7060,
@@ -541,17 +782,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -1.51,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -1.29,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 26600,
         "high_date": "2026-01-23",
-        "high_pct": -71.99,
+        "high_pct": -72.07,
         "low": 4215,
         "low_date": "2026-11-06",
-        "low_pct": 76.75,
-        "current": 7450
+        "low_pct": 76.28,
+        "current": 7430
       },
       "daily_20": [
         {
@@ -692,7 +933,7 @@
           "o": 7100,
           "h": 8220,
           "l": 7060,
-          "c": 7450
+          "c": 7430
         }
       ],
       "intraday": {
@@ -714,7 +955,9 @@
           7410,
           7420,
           7420,
-          7420
+          7430,
+          7380,
+          7400
         ]
       },
       "credit_risk": true,
@@ -726,8 +969,8 @@
     {
       "code": "465480",
       "name": "인스피언",
-      "rank": 5,
-      "trade_amount": 6549000000,
+      "rank": 6,
+      "trade_amount": 6552000000,
       "change_pct": 29.95,
       "close_price": 6270,
       "open_price": 6270,
@@ -766,8 +1009,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -22.02,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -21.7,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 7350,
@@ -966,6 +1209,7 @@
           6270,
           6270,
           6270,
+          6270,
           6270
         ]
       },
@@ -978,8 +1222,8 @@
     {
       "code": "438700",
       "name": "버넥트",
-      "rank": 6,
-      "trade_amount": 596000000,
+      "rank": 7,
+      "trade_amount": 604000000,
       "change_pct": 26.52,
       "close_price": 1331,
       "open_price": 1028,
@@ -1047,8 +1291,8 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -19.5,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -19.22,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 5230,
@@ -1220,6 +1464,8 @@
           1331,
           1331,
           1331,
+          1331,
+          1331,
           1331
         ]
       },
@@ -1232,8 +1478,8 @@
     {
       "code": "402030",
       "name": "코난테크놀로지",
-      "rank": 7,
-      "trade_amount": 197000000,
+      "rank": 8,
+      "trade_amount": 199000000,
       "change_pct": 29.4,
       "close_price": 15010,
       "open_price": 15010,
@@ -1283,8 +1529,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -1.36,
-      "index_multiple_current": -21.62,
+      "index_change_pct": -1.38,
+      "index_multiple_current": -21.3,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 24700,
@@ -1442,6 +1688,7 @@
         "open": 15010,
         "base": 15010,
         "prices": [
+          15010,
           15010,
           15010,
           15010,
