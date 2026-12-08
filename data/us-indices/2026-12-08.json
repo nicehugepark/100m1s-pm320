@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "published_ts": 1796739203.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
@@ -6281,17 +6288,10 @@
       "impact_high": true
     },
     {
-      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "published_ts": 1796733341.0,
-      "impact_high": true
-    },
-    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
-      "published_ts": 1796738700.0,
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
+      "published_ts": 1796739120.0,
       "impact_high": false
     },
     {
@@ -6344,20 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "996b10442a0d63fe6ea153fe2817c00160297051c145c042966663c073120ae7",
+  "_article_sig": "2992dea9daaaf3489fe82269cf117cc58c04aa3a476ba0e06b9a635628b5b0d1",
   "built_at_kst": "2026-12-08T07:00:27.316107+09:00",
   "futures": {
-    "as_of_kst": "2026-12-08T23:10:04.210179+09:00",
+    "as_of_kst": "2026-12-08T23:20:04.418698+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7244.5,
-        "change_pct": 0.18,
+        "point": 7248.0,
+        "change_pct": 0.23,
         "spark": [
           7235.75,
-          7248.5,
           7247.75,
           7250.5,
           7253.5,
@@ -6396,21 +6395,22 @@
           7247.75,
           7244.5,
           7246.5,
-          7244.5
+          7247.0,
+          7248.0
         ],
         "candle": {
           "o": 7235.75,
           "h": 7273.25,
           "l": 7212.25,
-          "c": 7244.5
+          "c": 7246.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.4,
-          "high_change_pct": -7.99
+          "low_change_pct": 13.44,
+          "high_change_pct": -7.97
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7235.75,
             "h": 7273.25,
             "l": 7212.25,
-            "c": 7244.5,
-            "v": 171217
+            "c": 7246.75,
+            "v": 179198
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-            },
-            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews"
             }
           ]
         }
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26594.0,
-        "change_pct": 0.39,
+        "point": 26596.25,
+        "change_pct": 0.4,
         "spark": [
           26525.0,
-          26599.5,
-          26612.25,
           26603.0,
           26622.0,
           26640.25,
@@ -8495,21 +8493,23 @@
           26603.75,
           26599.0,
           26588.0,
-          26594.0
+          26594.0,
+          26593.25,
+          26596.25
         ],
         "candle": {
           "o": 26525.0,
           "h": 26742.5,
           "l": 26411.75,
-          "c": 26586.75
+          "c": 26593.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.9,
-          "high_change_pct": -15.55
+          "low_change_pct": 14.92,
+          "high_change_pct": -15.53
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 26525.0,
             "h": 26742.5,
             "l": 26411.75,
-            "c": 26586.75,
-            "v": 119317
+            "c": 26593.0,
+            "v": 122590
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
             }
           ]
         }
@@ -10570,11 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50506.0,
-        "change_pct": 0.05,
+        "point": 50546.0,
+        "change_pct": 0.13,
         "spark": [
           50479.0,
-          50494.0,
           50492.0,
           50509.0,
           50526.0,
@@ -10613,21 +10612,22 @@
           50526.0,
           50506.0,
           50534.0,
-          50506.0
+          50542.0,
+          50546.0
         ],
         "candle": {
           "o": 50479.0,
           "h": 50627.0,
           "l": 50370.0,
-          "c": 50506.0
+          "c": 50539.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.19,
-          "high_change_pct": -7.32
+          "low_change_pct": 11.26,
+          "high_change_pct": -7.26
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50479.0,
             "h": 50627.0,
             "l": 50370.0,
-            "c": 50506.0,
-            "v": 13399
+            "c": 50539.0,
+            "v": 13852
           }
         ],
         "rollover_gaps": [],
@@ -12657,11 +12657,11 @@
             },
             {
               "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
+              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
             },
             {
               "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_worldnews"
+              "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
             }
           ]
         }
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-08T23:10:25.950530+09:00",
+  "intraday_refreshed_kst": "2026-12-08T23:20:24.268639+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
+        },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
@@ -12681,10 +12685,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
         }
       ]
     },
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-        },
-        {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews"
         }
       ]
     },
@@ -12714,11 +12714,11 @@
         },
         {
           "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
+          "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
         },
         {
           "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_worldnews"
+          "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews"
         }
       ]
     }
