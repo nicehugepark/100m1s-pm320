@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 23897.79,
-      "change_pct": 0.3,
+      "point": 23909.24,
+      "change_pct": 0.35,
       "candle": {
         "o": 23884.72,
         "h": 24085.38,
         "l": 23805.55,
-        "c": 23897.79
+        "c": 23909.24
       },
       "range_240d": {
         "low": 20794.64,
@@ -2032,7 +2032,7 @@
           "o": 23884.72,
           "h": 24085.38,
           "l": 23805.55,
-          "c": 23897.79
+          "c": 23909.24
         }
       ],
       "spark": [
@@ -2066,8 +2066,10 @@
         23862.47,
         23869.15,
         23915.3,
-        23895.75,
-        23897.79
+        23897.79,
+        23913.74,
+        23909.9,
+        23909.24
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2091,13 +2093,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7231.92,
-      "change_pct": 0.13,
+      "point": 7230.92,
+      "change_pct": 0.12,
       "candle": {
         "o": 7235.29,
         "h": 7270.1,
         "l": 7204.89,
-        "c": 7231.92
+        "c": 7230.92
       },
       "range_240d": {
         "low": 6343.72,
@@ -4121,7 +4123,7 @@
           "o": 7235.29,
           "h": 7270.1,
           "l": 7204.89,
-          "c": 7231.92
+          "c": 7230.92
         }
       ],
       "spark": [
@@ -4156,7 +4158,9 @@
         7222.11,
         7231.98,
         7229.63,
-        7231.92
+        7232.12,
+        7231.59,
+        7230.92
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4180,13 +4184,13 @@
     },
     {
       "name": "DOW",
-      "point": 50506.17,
+      "point": 50506.9,
       "change_pct": 0.17,
       "candle": {
         "o": 50448.94,
         "h": 50646.79,
         "l": 50262.12,
-        "c": 50506.17
+        "c": 50506.9
       },
       "range_240d": {
         "low": 45166.64,
@@ -6210,7 +6214,7 @@
           "o": 50448.94,
           "h": 50646.79,
           "l": 50262.12,
-          "c": 50506.17
+          "c": 50506.9
         }
       ],
       "spark": [
@@ -6245,7 +6249,9 @@
         50425.01,
         50479.83,
         50485.5,
-        50506.17
+        50514.46,
+        50510.36,
+        50506.9
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6270,6 +6276,13 @@
   ],
   "news_chips": [
     {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews",
+      "published_ts": 1796749260.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
@@ -6288,13 +6301,6 @@
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed",
       "published_ts": 1796745840.0,
-      "impact_high": false
-    },
-    {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
-      "published_ts": 1796743800.0,
       "impact_high": false
     },
     {
@@ -6340,7 +6346,7 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "f94ec3355a7febfdcde31fa02213972daf3e187188d00b2f57919dc1f3614172",
+  "_article_sig": "8f530d3b51d5e9f9febd757c695a973d30b59e8515b62d7f5e9d42fd9666a521",
   "built_at_kst": "2026-12-08T07:00:27.316107+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6349,15 +6355,15 @@
       "sources": [
         {
           "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
           "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews"
         },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -6397,18 +6403,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-09T02:00:08.341294+09:00",
+    "as_of_kst": "2026-12-09T02:10:08.931235+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7229.5,
-        "change_pct": -0.02,
+        "point": 7240.5,
+        "change_pct": 0.13,
         "spark": [
           7235.75,
-          7249.75,
-          7248.0,
           7247.75,
           7244.5,
           7246.5,
@@ -6446,21 +6450,23 @@
           7227.5,
           7229.25,
           7239.25,
-          7229.5
+          7237.25,
+          7239.75,
+          7240.5
         ],
         "candle": {
           "o": 7235.75,
           "h": 7277.5,
           "l": 7212.25,
-          "c": 7229.5
+          "c": 7240.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.17,
-          "high_change_pct": -8.19
+          "low_change_pct": 13.34,
+          "high_change_pct": -8.04
         },
         "daily_expanded": [
           {
@@ -8476,8 +8482,8 @@
             "o": 7235.75,
             "h": 7277.5,
             "l": 7212.25,
-            "c": 7229.5,
-            "v": 741501
+            "c": 7240.75,
+            "v": 768844
           }
         ],
         "rollover_gaps": [],
@@ -8502,12 +8508,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26555.25,
-        "change_pct": 0.24,
+        "point": 26603.5,
+        "change_pct": 0.43,
         "spark": [
           26525.0,
-          26611.0,
-          26603.75,
           26599.0,
           26588.0,
           26594.0,
@@ -8545,21 +8549,23 @@
           26561.25,
           26556.25,
           26613.25,
-          26555.25
+          26584.5,
+          26595.25,
+          26603.5
         ],
         "candle": {
           "o": 26525.0,
           "h": 26821.5,
           "l": 26411.75,
-          "c": 26555.25
+          "c": 26603.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.76,
-          "high_change_pct": -15.65
+          "low_change_pct": 14.97,
+          "high_change_pct": -15.5
         },
         "daily_expanded": [
           {
@@ -10575,8 +10581,8 @@
             "o": 26525.0,
             "h": 26821.5,
             "l": 26411.75,
-            "c": 26555.25,
-            "v": 374773
+            "c": 26603.25,
+            "v": 384682
           }
         ],
         "rollover_gaps": [
@@ -10604,15 +10610,15 @@
           "sources": [
             {
               "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
               "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10620,11 +10626,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50477.0,
-        "change_pct": -0.01,
+        "point": 50533.0,
+        "change_pct": 0.1,
         "spark": [
           50479.0,
-          50537.0,
           50520.0,
           50526.0,
           50506.0,
@@ -10663,21 +10668,22 @@
           50466.0,
           50475.0,
           50528.0,
-          50477.0
+          50533.0,
+          50533.0
         ],
         "candle": {
           "o": 50479.0,
           "h": 50703.0,
           "l": 50306.0,
-          "c": 50483.0
+          "c": 50559.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.14,
-          "high_change_pct": -7.36
+          "low_change_pct": 11.3,
+          "high_change_pct": -7.22
         },
         "daily_expanded": [
           {
@@ -12693,8 +12699,8 @@
             "o": 50479.0,
             "h": 50703.0,
             "l": 50306.0,
-            "c": 50483.0,
-            "v": 36465
+            "c": 50559.0,
+            "v": 37190
           }
         ],
         "rollover_gaps": [],
@@ -12718,5 +12724,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-09T02:00:11.539800+09:00"
+  "intraday_refreshed_kst": "2026-12-09T02:10:28.331533+09:00"
 }
