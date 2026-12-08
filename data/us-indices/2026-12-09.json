@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 23835.4,
+      "point": 23834.42,
       "change_pct": 0.04,
       "candle": {
         "o": 23884.72,
         "h": 24085.38,
         "l": 23805.55,
-        "c": 23835.4
+        "c": 23834.42
       },
       "range_240d": {
         "low": 20794.64,
@@ -2032,7 +2032,7 @@
           "o": 23884.72,
           "h": 24085.38,
           "l": 23805.55,
-          "c": 23835.4
+          "c": 23834.42
         }
       ],
       "spark": [
@@ -2059,7 +2059,9 @@
         23847.12,
         23837.84,
         23835.4,
-        23835.4
+        23836.58,
+        23836.78,
+        23834.42
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2083,13 +2085,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7215.98,
-      "change_pct": -0.09,
+      "point": 7214.4,
+      "change_pct": -0.11,
       "candle": {
         "o": 7235.29,
         "h": 7270.1,
         "l": 7204.89,
-        "c": 7215.98
+        "c": 7214.4
       },
       "range_240d": {
         "low": 6343.72,
@@ -4113,7 +4115,7 @@
           "o": 7235.29,
           "h": 7270.1,
           "l": 7204.89,
-          "c": 7215.98
+          "c": 7214.4
         }
       ],
       "spark": [
@@ -4140,7 +4142,9 @@
         7215.95,
         7218.52,
         7215.58,
-        7215.98
+        7215.3,
+        7214.31,
+        7214.4
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4164,13 +4168,13 @@
     },
     {
       "name": "DOW",
-      "point": 50392.14,
-      "change_pct": -0.06,
+      "point": 50362.1,
+      "change_pct": -0.12,
       "candle": {
         "o": 50448.94,
         "h": 50646.79,
         "l": 50262.12,
-        "c": 50392.14
+        "c": 50362.1
       },
       "range_240d": {
         "low": 45166.64,
@@ -6194,7 +6198,7 @@
           "o": 50448.94,
           "h": 50646.79,
           "l": 50262.12,
-          "c": 50392.14
+          "c": 50362.1
         }
       ],
       "spark": [
@@ -6220,8 +6224,10 @@
         50297.36,
         50350.04,
         50404.25,
-        50385.65,
-        50392.14
+        50392.61,
+        50394.92,
+        50370.95,
+        50362.1
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6253,6 +6259,20 @@
       "impact_high": true
     },
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+      "published_ts": 1796746980.0,
+      "impact_high": false
+    },
+    {
+      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed",
+      "published_ts": 1796745840.0,
+      "impact_high": false
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
@@ -6264,20 +6284,6 @@
       "source": "WSJ세계",
       "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
       "published_ts": 1796739120.0,
-      "impact_high": false
-    },
-    {
-      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/trade/u-s-trade-deficit-widens-in-october-c369d215?mod=rss_socialeconomyfeed",
-      "published_ts": 1796738460.0,
-      "impact_high": false
-    },
-    {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published_ts": 1796737445.0,
       "impact_high": false
     },
     {
@@ -6316,7 +6322,7 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "c21dbca0bbbf588cbbf4ae5e52230fb59fc47f73b6865d091c0b8fe793fb9485",
+  "_article_sig": "f94ec3355a7febfdcde31fa02213972daf3e187188d00b2f57919dc1f3614172",
   "built_at_kst": "2026-12-08T07:00:27.316107+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6325,15 +6331,15 @@
       "sources": [
         {
           "name": "WSJ세계",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
+          "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews"
         },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+        },
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -6341,16 +6347,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews"
         },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
         }
       ]
     },
@@ -6373,18 +6379,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-09T01:20:04.668402+09:00",
+    "as_of_kst": "2026-12-09T01:30:08.609110+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7223.0,
-        "change_pct": -0.11,
+        "point": 7223.75,
+        "change_pct": -0.1,
         "spark": [
           7235.75,
-          7260.75,
-          7261.5,
           7262.25,
           7256.25,
           7256.5,
@@ -6422,21 +6426,23 @@
           7215.25,
           7223.5,
           7227.0,
-          7223.0
+          7223.5,
+          7222.25,
+          7223.75
         ],
         "candle": {
           "o": 7235.75,
           "h": 7277.5,
           "l": 7212.25,
-          "c": 7223.0
+          "c": 7223.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.07,
-          "high_change_pct": -8.27
+          "low_change_pct": 13.08,
+          "high_change_pct": -8.26
         },
         "daily_expanded": [
           {
@@ -8452,8 +8458,8 @@
             "o": 7235.75,
             "h": 7277.5,
             "l": 7212.25,
-            "c": 7223.0,
-            "v": 638606
+            "c": 7223.75,
+            "v": 663982
           }
         ],
         "rollover_gaps": [],
@@ -8461,16 +8467,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
             }
           ]
         }
@@ -8478,11 +8484,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26536.5,
-        "change_pct": 0.17,
+        "point": 26522.75,
+        "change_pct": 0.12,
         "spark": [
           26525.0,
-          26666.75,
           26676.5,
           26683.5,
           26650.25,
@@ -8521,21 +8526,22 @@
           26495.0,
           26539.0,
           26535.25,
-          26536.5
+          26522.25,
+          26522.75
         ],
         "candle": {
           "o": 26525.0,
           "h": 26821.5,
           "l": 26411.75,
-          "c": 26528.75
+          "c": 26521.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.65,
-          "high_change_pct": -15.74
+          "low_change_pct": 14.61,
+          "high_change_pct": -15.76
         },
         "daily_expanded": [
           {
@@ -10551,8 +10557,8 @@
             "o": 26525.0,
             "h": 26821.5,
             "l": 26411.75,
-            "c": 26528.75,
-            "v": 337286
+            "c": 26521.25,
+            "v": 347848
           }
         ],
         "rollover_gaps": [
@@ -10580,15 +10586,15 @@
           "sources": [
             {
               "name": "WSJ세계",
-              "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
+              "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+            },
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10596,13 +10602,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50405.0,
-        "change_pct": -0.15,
+        "point": 50438.0,
+        "change_pct": -0.09,
         "spark": [
           50479.0,
-          50561.0,
-          50565.0,
-          50567.0,
           50575.0,
           50554.0,
           50541.0,
@@ -10639,21 +10642,24 @@
           50364.0,
           50347.0,
           50400.0,
-          50405.0
+          50460.0,
+          50437.0,
+          50444.0,
+          50438.0
         ],
         "candle": {
           "o": 50479.0,
           "h": 50703.0,
           "l": 50306.0,
-          "c": 50395.0
+          "c": 50438.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.94,
-          "high_change_pct": -7.52
+          "low_change_pct": 11.04,
+          "high_change_pct": -7.44
         },
         "daily_expanded": [
           {
@@ -12669,8 +12675,8 @@
             "o": 50479.0,
             "h": 50703.0,
             "l": 50306.0,
-            "c": 50395.0,
-            "v": 33479
+            "c": 50438.0,
+            "v": 34320
           }
         ],
         "rollover_gaps": [],
@@ -12694,5 +12700,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-09T01:20:08.024045+09:00"
+  "intraday_refreshed_kst": "2026-12-09T01:30:27.219208+09:00"
 }
