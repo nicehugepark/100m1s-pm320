@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews",
+      "published_ts": 1796698800.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_socialeconomyfeed",
@@ -6281,17 +6288,10 @@
       "impact_high": true
     },
     {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/jobs/u-s-employment-trends-index-rose-in-november-conference-board-says-43a60adb?mod=rss_socialeconomyfeed",
-      "published_ts": 1796656980.0,
-      "impact_high": true
-    },
-    {
       "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612085429i",
-      "published_ts": 1796689366.0,
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews",
+      "published_ts": 1796698800.0,
       "impact_high": false
     },
     {
@@ -6344,21 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "71d305063e073237b7c2621a6e6883a5dd03c678b1db7b0846c37a94d528bc37",
+  "_article_sig": "e121e70418aef1d1f21ada5800a3687eb04a7b2d7ef0718f3dcbbae7ec52f2ad",
   "built_at_kst": "2026-12-08T07:00:27.316107+09:00",
   "futures": {
-    "as_of_kst": "2026-12-08T12:00:06.391280+09:00",
+    "as_of_kst": "2026-12-08T12:10:09.338230+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7239.5,
-        "change_pct": 0.11,
+        "point": 7240.25,
+        "change_pct": 0.12,
         "spark": [
           7235.75,
-          7223.0,
-          7219.5,
           7217.5,
           7214.75,
           7213.5,
@@ -6395,22 +6393,24 @@
           7239.0,
           7237.0,
           7239.0,
-          7240.75,
-          7239.5
+          7242.25,
+          7240.5,
+          7241.75,
+          7240.25
         ],
         "candle": {
           "o": 7235.75,
-          "h": 7242.5,
+          "h": 7243.5,
           "l": 7212.25,
-          "c": 7239.5
+          "c": 7240.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.33,
-          "high_change_pct": -8.06
+          "low_change_pct": 13.34,
+          "high_change_pct": -8.05
         },
         "daily_expanded": [
           {
@@ -8424,10 +8424,10 @@
           {
             "date": "2026-12-07",
             "o": 7235.75,
-            "h": 7242.5,
+            "h": 7243.5,
             "l": 7212.25,
-            "c": 7239.5,
-            "v": 45373
+            "c": 7240.25,
+            "v": 47275
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews"
             }
           ]
         }
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26631.0,
+        "point": 26631.25,
         "change_pct": 0.53,
         "spark": [
           26525.0,
-          26458.25,
-          26440.25,
           26432.75,
           26430.75,
           26434.25,
@@ -8494,14 +8492,16 @@
           26640.25,
           26618.75,
           26625.5,
-          26637.25,
-          26631.0
+          26634.0,
+          26630.5,
+          26642.25,
+          26631.25
         ],
         "candle": {
           "o": 26525.0,
           "h": 26668.0,
           "l": 26411.75,
-          "c": 26631.0
+          "c": 26631.25
         },
         "range_240d": {
           "low": 23139.75,
@@ -10525,8 +10525,8 @@
             "o": 26525.0,
             "h": 26668.0,
             "l": 26411.75,
-            "c": 26631.0,
-            "v": 43681
+            "c": 26631.25,
+            "v": 45212
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612085429i"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50437.0,
-        "change_pct": -0.09,
+        "point": 50447.0,
+        "change_pct": -0.07,
         "spark": [
           50479.0,
-          50426.0,
-          50420.0,
           50413.0,
           50388.0,
           50374.0,
@@ -10612,22 +10610,24 @@
           50417.0,
           50414.0,
           50434.0,
-          50440.0,
-          50437.0
+          50466.0,
+          50456.0,
+          50448.0,
+          50447.0
         ],
         "candle": {
           "o": 50479.0,
           "h": 50509.0,
           "l": 50370.0,
-          "c": 50437.0
+          "c": 50447.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.04,
-          "high_change_pct": -7.44
+          "low_change_pct": 11.06,
+          "high_change_pct": -7.43
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50479.0,
             "h": 50509.0,
             "l": 50370.0,
-            "c": 50437.0,
-            "v": 3309
+            "c": 50447.0,
+            "v": 3416
           }
         ],
         "rollover_gaps": [],
@@ -12652,16 +12652,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/jobs/u-s-employment-trends-index-rose-in-november-conference-board-says-43a60adb?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -12669,22 +12669,22 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-08T12:00:10.064465+09:00",
+  "intraday_refreshed_kst": "2026-12-08T12:10:27.677781+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+        },
+        {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612085429i"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main"
         }
       ]
     },
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews"
         }
       ]
     },
@@ -12709,16 +12709,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/jobs/u-s-employment-trends-index-rose-in-november-conference-board-says-43a60adb?mod=rss_socialeconomyfeed"
         }
       ]
     }
