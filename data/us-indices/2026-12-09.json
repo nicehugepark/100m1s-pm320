@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24056.61,
-      "change_pct": 0.13,
+      "point": 24076.0,
+      "change_pct": 0.21,
       "candle": {
         "o": 23925.73,
-        "h": 24070.02,
+        "h": 24092.38,
         "l": 23922.14,
-        "c": 24056.61
+        "c": 24076.0
       },
       "range_240d": {
         "low": 20794.64,
@@ -2031,16 +2031,18 @@
         {
           "date": "2026-12-09",
           "o": 23925.73,
-          "h": 24070.02,
+          "h": 24092.38,
           "l": 23922.14,
-          "c": 24056.61
+          "c": 24076.0
         }
       ],
       "spark": [
         23925.73,
         24018.09,
         24044.49,
-        24056.61
+        24050.1,
+        24076.0,
+        24076.0
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2064,13 +2066,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7259.11,
-      "change_pct": 0.03,
+      "point": 7279.06,
+      "change_pct": 0.3,
       "candle": {
         "o": 7239.39,
-        "h": 7264.37,
+        "h": 7279.88,
         "l": 7230.92,
-        "c": 7259.11
+        "c": 7279.06
       },
       "range_240d": {
         "low": 6343.72,
@@ -4092,16 +4094,18 @@
         {
           "date": "2026-12-09",
           "o": 7239.39,
-          "h": 7264.37,
+          "h": 7279.88,
           "l": 7230.92,
-          "c": 7259.11
+          "c": 7279.06
         }
       ],
       "spark": [
         7239.39,
         7253.4,
-        7256.92,
-        7259.11
+        7261.41,
+        7271.74,
+        7278.26,
+        7279.06
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4125,13 +4129,13 @@
     },
     {
       "name": "DOW",
-      "point": 50712.97,
-      "change_pct": -0.05,
+      "point": 50939.53,
+      "change_pct": 0.4,
       "candle": {
         "o": 50634.43,
-        "h": 50730.57,
+        "h": 50952.06,
         "l": 50575.17,
-        "c": 50712.97
+        "c": 50939.53
       },
       "range_240d": {
         "low": 45166.64,
@@ -6153,16 +6157,18 @@
         {
           "date": "2026-12-09",
           "o": 50634.43,
-          "h": 50730.57,
+          "h": 50952.06,
           "l": 50575.17,
-          "c": 50712.97
+          "c": 50939.53
         }
       ],
       "spark": [
         50634.43,
         50697.82,
         50707.43,
-        50712.97
+        50866.92,
+        50937.72,
+        50939.53
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6187,6 +6193,13 @@
   ],
   "news_chips": [
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "published_ts": 1796824800.0,
+      "impact_high": true
+    },
+    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
@@ -6198,13 +6211,6 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
       "published_ts": 1796821501.0,
-      "impact_high": true
-    },
-    {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
-      "published_ts": 1796815500.0,
       "impact_high": true
     },
     {
@@ -6223,10 +6229,10 @@
     },
     {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/chinas-inflationary-momentum-fades-as-domestic-demand-stays-subdued-4fba88d6?mod=rss_socialeconomyfeed",
-      "published_ts": 1796790480.0,
-      "impact_high": true
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews",
+      "published_ts": 1796827620.0,
+      "impact_high": false
     },
     {
       "summary": "금융권 규제와 신용 리스크 이슈가 대형 금융주 심리에 영향을 주는 흐름",
@@ -6257,22 +6263,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "408c606250dbc57bb33b500bdae1d6ce8c39c7fdb102d743ecf752a5fd38c11b",
+  "_article_sig": "5fa16f29f61172d318eea15d4883966d16a8776194addd7ac73ddb9ef47b820d",
   "built_at_kst": "2026-12-09T07:00:28.232757+09:00",
   "futures": {
-    "as_of_kst": "2026-12-09T23:40:04.674039+09:00",
+    "as_of_kst": "2026-12-09T23:50:05.499406+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7261.5,
-        "change_pct": 0.0,
+        "point": 7267.0,
+        "change_pct": 0.08,
         "spark": [
           7253.5,
-          7226.25,
-          7227.25,
-          7229.75,
           7227.25,
           7225.5,
           7223.5,
@@ -6309,21 +6312,24 @@
           7254.75,
           7250.5,
           7240.75,
-          7261.5
+          7261.5,
+          7268.25,
+          7279.25,
+          7267.0
         ],
         "candle": {
           "o": 7253.5,
-          "h": 7258.5,
+          "h": 7271.0,
           "l": 7212.0,
-          "c": 7244.5
+          "c": 7267.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.4,
-          "high_change_pct": -7.99
+          "low_change_pct": 13.76,
+          "high_change_pct": -7.71
         },
         "daily_expanded": [
           {
@@ -8337,10 +8343,10 @@
           {
             "date": "2026-12-09",
             "o": 7253.5,
-            "h": 7258.5,
+            "h": 7271.0,
             "l": 7212.0,
-            "c": 7244.5,
-            "v": 202383
+            "c": 7267.0,
+            "v": 294140
           }
         ],
         "rollover_gaps": [],
@@ -8349,15 +8355,15 @@
           "sources": [
             {
               "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
               "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -8365,11 +8371,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26624.75,
-        "change_pct": -0.33,
+        "point": 26788.75,
+        "change_pct": 0.28,
         "spark": [
           26692.75,
-          26488.75,
           26496.0,
           26482.75,
           26472.75,
@@ -8408,21 +8413,22 @@
           26624.0,
           26588.75,
           26767.5,
-          26624.75
+          26802.5,
+          26788.75
         ],
         "candle": {
           "o": 26692.75,
-          "h": 26692.75,
+          "h": 26843.25,
           "l": 26385.75,
-          "c": 26624.75
+          "c": 26792.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.06,
-          "high_change_pct": -15.43
+          "low_change_pct": 15.79,
+          "high_change_pct": -14.9
         },
         "daily_expanded": [
           {
@@ -10436,10 +10442,10 @@
           {
             "date": "2026-12-09",
             "o": 26692.75,
-            "h": 26692.75,
+            "h": 26843.25,
             "l": 26385.75,
-            "c": 26624.75,
-            "v": 148743
+            "c": 26792.5,
+            "v": 194289
           }
         ],
         "rollover_gaps": [
@@ -10466,16 +10472,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
+            },
+            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
             }
           ]
         }
@@ -10483,12 +10489,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50669.0,
-        "change_pct": -0.22,
+        "point": 50755.0,
+        "change_pct": -0.05,
         "spark": [
           50712.0,
-          50575.0,
-          50604.0,
           50593.0,
           50575.0,
           50570.0,
@@ -10526,21 +10530,23 @@
           50676.0,
           50642.0,
           50743.0,
-          50669.0
+          50756.0,
+          50919.0,
+          50755.0
         ],
         "candle": {
           "o": 50712.0,
-          "h": 50712.0,
+          "h": 50782.0,
           "l": 50496.0,
-          "c": 50665.0
+          "c": 50755.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.54,
-          "high_change_pct": -7.03
+          "low_change_pct": 11.74,
+          "high_change_pct": -6.86
         },
         "daily_expanded": [
           {
@@ -12554,10 +12560,10 @@
           {
             "date": "2026-12-09",
             "o": 50712.0,
-            "h": 50712.0,
+            "h": 50782.0,
             "l": 50496.0,
-            "c": 50665.0,
-            "v": 15401
+            "c": 50755.0,
+            "v": 21053
           }
         ],
         "rollover_gaps": [],
@@ -12582,11 +12588,15 @@
     ]
   },
   "regular_open": true,
-  "intraday_refreshed_kst": "2026-12-09T23:40:08.199167+09:00",
+  "intraday_refreshed_kst": "2026-12-09T23:50:29.771984+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
+        },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
@@ -12594,10 +12604,6 @@
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
         }
       ]
     },
@@ -12606,15 +12612,15 @@
       "sources": [
         {
           "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
           "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews"
         },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/interest-rates-trump-federal-reserve-062cecb1?mod=rss_socialeconomyfeed"
         }
       ]
     },
