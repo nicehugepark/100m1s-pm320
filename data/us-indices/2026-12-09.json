@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "published_ts": 1796778480.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/china/robot-soldiers-satellites-help-china-push-boundaries-of-military-tech-955800b4?mod=rss_worldnews",
@@ -6316,13 +6323,6 @@
       "impact_high": false
     },
     {
-      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ세계",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
-      "published_ts": 1796739120.0,
-      "impact_high": false
-    },
-    {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/202612085362i",
@@ -6344,21 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "3ddeeda0ee9b2fcbaf642ae8ab28fa93e17bffea889c5c76a08f5953c51b80d1",
+  "_article_sig": "607f2dd7c07803cf67ec0be7f2f212317554b254904ff545c5bca7ca13adecea",
   "built_at_kst": "2026-12-09T07:00:28.232757+09:00",
   "futures": {
-    "as_of_kst": "2026-12-09T10:10:14.412316+09:00",
+    "as_of_kst": "2026-12-09T10:20:05.099212+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7242.5,
-        "change_pct": -0.26,
+        "point": 7237.0,
+        "change_pct": -0.34,
         "spark": [
           7253.5,
-          7266.25,
-          7262.5,
           7258.5,
           7256.75,
           7255.0,
@@ -6395,22 +6393,24 @@
           7245.5,
           7242.75,
           7240.0,
-          7243.75,
-          7242.5
+          7244.75,
+          7237.25,
+          7237.5,
+          7237.0
         ],
         "candle": {
           "o": 7253.5,
           "h": 7253.5,
           "l": 7230.5,
-          "c": 7241.75
+          "c": 7237.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.36,
-          "high_change_pct": -8.03
+          "low_change_pct": 13.29,
+          "high_change_pct": -8.09
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7253.5,
             "h": 7253.5,
             "l": 7230.5,
-            "c": 7241.75,
-            "v": 21054
+            "c": 7237.0,
+            "v": 23238
           }
         ],
         "rollover_gaps": [],
@@ -8436,15 +8436,15 @@
           "sources": [
             {
               "name": "WSJ",
-              "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
+              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
             },
             {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_socialeconomyfeed"
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
             },
             {
               "name": "WSJ",
-              "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main"
+              "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
             }
           ]
         }
@@ -8452,11 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26619.25,
-        "change_pct": -0.35,
+        "point": 26591.0,
+        "change_pct": -0.46,
         "spark": [
           26692.75,
-          26726.5,
           26716.5,
           26707.75,
           26697.75,
@@ -8494,22 +8493,23 @@
           26654.5,
           26633.75,
           26611.75,
-          26636.25,
-          26619.25
+          26639.75,
+          26591.5,
+          26591.0
         ],
         "candle": {
           "o": 26692.75,
           "h": 26692.75,
           "l": 26547.25,
-          "c": 26619.25
+          "c": 26591.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.04,
-          "high_change_pct": -15.45
+          "low_change_pct": 14.92,
+          "high_change_pct": -15.54
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 26692.75,
             "h": 26692.75,
             "l": 26547.25,
-            "c": 26619.25,
-            "v": 21876
+            "c": 26591.25,
+            "v": 24009
           }
         ],
         "rollover_gaps": [
@@ -10554,15 +10554,15 @@
           "sources": [
             {
               "name": "WSJ",
+              "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
               "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50667.0,
-        "change_pct": -0.22,
+        "point": 50644.0,
+        "change_pct": -0.27,
         "spark": [
           50712.0,
-          50795.0,
-          50783.0,
           50752.0,
           50731.0,
           50733.0,
@@ -10612,22 +10610,24 @@
           50675.0,
           50655.0,
           50650.0,
-          50670.0,
-          50667.0
+          50671.0,
+          50647.0,
+          50643.0,
+          50644.0
         ],
         "candle": {
           "o": 50712.0,
           "h": 50712.0,
           "l": 50600.0,
-          "c": 50667.0
+          "c": 50644.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.54,
-          "high_change_pct": -7.02
+          "low_change_pct": 11.49,
+          "high_change_pct": -7.06
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50712.0,
             "h": 50712.0,
             "l": 50600.0,
-            "c": 50667.0,
-            "v": 1417
+            "c": 50644.0,
+            "v": 1534
           }
         ],
         "rollover_gaps": [],
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-09T10:10:28.458064+09:00",
+  "intraday_refreshed_kst": "2026-12-09T10:20:23.140969+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
+        },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews"
         }
       ]
     },
@@ -12693,15 +12693,15 @@
       "sources": [
         {
           "name": "WSJ",
-          "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
+          "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
         },
         {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_socialeconomyfeed"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
         },
         {
           "name": "WSJ",
-          "url": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main"
+          "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main"
         }
       ]
     },
