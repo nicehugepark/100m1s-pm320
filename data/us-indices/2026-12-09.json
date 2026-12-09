@@ -6275,9 +6275,9 @@
   "news_chips": [
     {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-      "published_ts": 1796780935.0,
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed",
+      "published_ts": 1796782800.0,
       "impact_high": true
     },
     {
@@ -6344,21 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "4dcb79ec3a62652769a59b1234bf0d64c8b68d67d3a3b631812292dedd8c55c2",
+  "_article_sig": "8912ad07cae4a584d41a5ddf19c4337ac01708c985137e8d8c20296977ab3bd4",
   "built_at_kst": "2026-12-09T07:00:28.232757+09:00",
   "futures": {
-    "as_of_kst": "2026-12-09T11:20:06.954147+09:00",
+    "as_of_kst": "2026-12-09T11:30:07.458252+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7241.75,
-        "change_pct": -0.27,
+        "point": 7235.0,
+        "change_pct": -0.36,
         "spark": [
           7253.5,
-          7251.25,
-          7248.25,
           7245.25,
           7241.75,
           7244.0,
@@ -6396,21 +6394,23 @@
           7243.75,
           7244.5,
           7240.0,
-          7241.75
+          7241.75,
+          7235.25,
+          7235.0
         ],
         "candle": {
           "o": 7253.5,
           "h": 7253.5,
           "l": 7230.0,
-          "c": 7240.0
+          "c": 7235.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.33,
-          "high_change_pct": -8.05
+          "low_change_pct": 13.27,
+          "high_change_pct": -8.11
         },
         "daily_expanded": [
           {
@@ -8434,8 +8434,8 @@
             "o": 7253.5,
             "h": 7253.5,
             "l": 7230.0,
-            "c": 7240.0,
-            "v": 33968
+            "c": 7235.75,
+            "v": 36294
           }
         ],
         "rollover_gaps": [],
@@ -8443,16 +8443,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+            },
+            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -8460,12 +8460,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26618.75,
-        "change_pct": -0.35,
+        "point": 26565.0,
+        "change_pct": -0.55,
         "spark": [
           26692.75,
-          26665.75,
-          26636.25,
           26621.75,
           26630.0,
           26619.25,
@@ -8502,22 +8500,24 @@
           26643.75,
           26656.0,
           26615.0,
-          26632.75,
-          26618.75
+          26619.0,
+          26560.75,
+          26565.25,
+          26565.0
         ],
         "candle": {
           "o": 26692.75,
           "h": 26692.75,
           "l": 26537.25,
-          "c": 26618.75
+          "c": 26566.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.03,
-          "high_change_pct": -15.45
+          "low_change_pct": 14.81,
+          "high_change_pct": -15.62
         },
         "daily_expanded": [
           {
@@ -10541,8 +10541,8 @@
             "o": 26692.75,
             "h": 26692.75,
             "l": 26537.25,
-            "c": 26618.75,
-            "v": 35538
+            "c": 26566.0,
+            "v": 39297
           }
         ],
         "rollover_gaps": [
@@ -10569,16 +10569,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+            },
+            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10586,12 +10586,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50637.0,
-        "change_pct": -0.28,
+        "point": 50642.0,
+        "change_pct": -0.27,
         "spark": [
           50712.0,
-          50699.0,
-          50680.0,
           50667.0,
           50643.0,
           50664.0,
@@ -10629,21 +10627,23 @@
           50665.0,
           50662.0,
           50637.0,
-          50637.0
+          50657.0,
+          50642.0,
+          50642.0
         ],
         "candle": {
           "o": 50712.0,
           "h": 50712.0,
           "l": 50600.0,
-          "c": 50637.0
+          "c": 50642.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.48,
-          "high_change_pct": -7.08
+          "low_change_pct": 11.49,
+          "high_change_pct": -7.07
         },
         "daily_expanded": [
           {
@@ -12667,8 +12667,8 @@
             "o": 50712.0,
             "h": 50712.0,
             "l": 50600.0,
-            "c": 50637.0,
-            "v": 2156
+            "c": 50642.0,
+            "v": 2325
           }
         ],
         "rollover_gaps": [],
@@ -12676,12 +12676,12 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-            },
-            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
             },
             {
               "name": "WSJ",
@@ -12693,11 +12693,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-09T11:20:24.636084+09:00",
+  "intraday_refreshed_kst": "2026-12-09T11:30:23.470788+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+        },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
@@ -12705,10 +12709,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12716,16 +12716,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+        },
+        {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12733,12 +12733,12 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
-        },
-        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-new-zealand-raises-rates-points-to-more-on-horizon-4b75a8f2?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
         },
         {
           "name": "WSJ",
