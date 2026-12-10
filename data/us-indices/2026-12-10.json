@@ -6282,16 +6282,23 @@
     },
     {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
-      "published_ts": 1796896688.0,
-      "impact_high": true
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+      "published_ts": 1796905835.0,
+      "impact_high": false
     },
     {
       "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
       "published_ts": 1796904001.0,
+      "impact_high": false
+    },
+    {
+      "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/2026121029497",
+      "published_ts": 1796898571.0,
       "impact_high": false
     },
     {
@@ -6330,13 +6337,6 @@
       "impact_high": false
     },
     {
-      "summary": "미국 고용 지표가 경기 둔화와 임금 압력 해석을 동시에 키우는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published_ts": 1796333290.0,
-      "impact_high": true
-    },
-    {
       "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
       "source": "한경",
       "url": "https://www.hankyung.com/article/2026120873551",
@@ -6344,22 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "6bc014c446adad0273d7228d6e8e56cf669862917cd0270102f81446eaa603a9",
+  "_article_sig": "51bc4774fe53039beefa09600e04c44092d13df23cf3faa6019de3436422dd0b",
   "built_at_kst": "2026-12-10T07:00:27.460195+09:00",
   "futures": {
-    "as_of_kst": "2026-12-10T21:40:03.715095+09:00",
+    "as_of_kst": "2026-12-10T21:50:05.028850+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7222.0,
+        "point": 7222.25,
         "change_pct": -0.58,
         "spark": [
           7285.0,
-          7211.25,
-          7212.75,
-          7213.5,
           7211.0,
           7209.75,
           7217.0,
@@ -6396,21 +6393,24 @@
           7220.25,
           7224.25,
           7222.0,
-          7222.0
+          7222.75,
+          7221.75,
+          7221.0,
+          7222.25
         ],
         "candle": {
           "o": 7285.0,
           "h": 7302.0,
           "l": 7169.0,
-          "c": 7221.5
+          "c": 7222.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.04,
-          "high_change_pct": -8.29
+          "low_change_pct": 13.06,
+          "high_change_pct": -8.28
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7285.0,
             "h": 7302.0,
             "l": 7169.0,
-            "c": 7221.5,
-            "v": 209787
+            "c": 7222.25,
+            "v": 213538
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -8452,11 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26641.25,
-        "change_pct": -0.9,
+        "point": 26646.5,
+        "change_pct": -0.88,
         "spark": [
           27014.5,
-          26572.75,
           26571.5,
           26563.25,
           26552.0,
@@ -8495,21 +8494,22 @@
           26658.0,
           26645.25,
           26651.75,
-          26641.25
+          26646.5,
+          26646.5
         ],
         "candle": {
           "o": 27014.5,
           "h": 27058.0,
           "l": 26323.75,
-          "c": 26641.25
+          "c": 26646.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.13,
-          "high_change_pct": -15.38
+          "low_change_pct": 15.15,
+          "high_change_pct": -15.36
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27014.5,
             "h": 27058.0,
             "l": 26323.75,
-            "c": 26641.25,
-            "v": 146742
+            "c": 26646.5,
+            "v": 148211
           }
         ],
         "rollover_gaps": [
@@ -10554,15 +10554,15 @@
           "sources": [
             {
               "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+            },
+            {
+              "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50399.0,
+        "point": 50397.0,
         "change_pct": -0.78,
         "spark": [
           50825.0,
-          50421.0,
-          50431.0,
           50408.0,
           50396.0,
           50427.0,
@@ -10613,13 +10611,15 @@
           50429.0,
           50400.0,
           50390.0,
-          50399.0
+          50388.0,
+          50398.0,
+          50397.0
         ],
         "candle": {
           "o": 50825.0,
           "h": 50958.0,
           "l": 50229.0,
-          "c": 50399.0
+          "c": 50397.0
         },
         "range_240d": {
           "low": 45424.0,
@@ -10627,7 +10627,7 @@
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
           "low_change_pct": 10.95,
-          "high_change_pct": -7.51
+          "high_change_pct": -7.52
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50825.0,
             "h": 50958.0,
             "l": 50229.0,
-            "c": 50399.0,
-            "v": 17432
+            "c": 50397.0,
+            "v": 17692
           }
         ],
         "rollover_gaps": [],
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-10T21:40:07.252267+09:00",
+  "intraday_refreshed_kst": "2026-12-10T21:50:26.680938+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+        },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main"
         }
       ]
     },
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/kevin-warsh-opens-up-about-the-economy-8a858a72?mod=rss_socialeconomyfeed"
         }
       ]
     },
