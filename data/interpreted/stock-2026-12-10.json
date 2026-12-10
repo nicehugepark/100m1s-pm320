@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T13:55:52.769038",
+  "generated_at": "2026-12-10T14:05:32.230407",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "263860",
       "name": "지니언스",
       "rank": 1,
-      "trade_amount": 396665000000,
-      "change_pct": 8.64,
-      "close_price": 71700,
+      "trade_amount": 400376000000,
+      "change_pct": 8.33,
+      "close_price": 71500,
       "open_price": 64500,
       "high_price": 76600,
       "low_price": 63700,
@@ -132,17 +132,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 6.45,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 7.37,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 76600,
         "high_date": "2026-12-10",
-        "high_pct": -6.4,
+        "high_pct": -6.66,
         "low": 11000,
         "low_date": "2026-07-29",
-        "low_pct": 551.82,
-        "current": 71700
+        "low_pct": 550.0,
+        "current": 71500
       },
       "daily_20": [
         {
@@ -283,7 +283,7 @@
           "o": 64500,
           "h": 76600,
           "l": 63700,
-          "c": 71700
+          "c": 71500
         }
       ],
       "intraday": {
@@ -349,7 +349,9 @@
           73300,
           72000,
           71600,
-          71600
+          71400,
+          72100,
+          71500
         ]
       },
       "credit_risk": true,
@@ -361,12 +363,387 @@
       "parent_theme": ""
     },
     {
+      "code": "010170",
+      "name": "대한광통신",
+      "rank": 2,
+      "trade_amount": 327447000000,
+      "change_pct": 11.19,
+      "close_price": 17090,
+      "open_price": 15780,
+      "high_price": 17100,
+      "low_price": 14920,
+      "industry": "절연선 및 케이블 제조업",
+      "sector": "광섬유, 광케이블",
+      "themes": [
+        "AI데이터센터",
+        "AI",
+        "실적",
+        "광통신",
+        "통신장비",
+        "케이블"
+      ],
+      "theme_paths": [
+        {
+          "name": "AI데이터센터",
+          "path": [
+            "AI",
+            "AI데이터센터"
+          ]
+        },
+        {
+          "name": "실적",
+          "path": [
+            "실적"
+          ]
+        },
+        {
+          "name": "광통신",
+          "path": [
+            "AI",
+            "광통신"
+          ]
+        },
+        {
+          "name": "통신장비",
+          "path": [
+            "통신장비"
+          ]
+        },
+        {
+          "name": "케이블",
+          "path": [
+            "케이블"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-09-16",
+        "rank": 1,
+        "change_pct": 12.43,
+        "trade_amount": 659051000000
+      },
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [],
+      "news": [
+        {
+          "title": "대한광통신, 2개 분기 연속 영업흑자…美 AI데이터센터 수요에 매출 39% 증가",
+          "url": "https://view.asiae.co.kr/article/2026111609585288847",
+          "source": "아시아경제",
+          "published_at": "2026-11-16T00:58:52",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "대한광통신, 반도체 장비용 고출력 레이저 히터 특허 등록…관련 사업 확대",
+          "url": "https://www.etoday.co.kr/news/view/2641577",
+          "source": "이투데이",
+          "published_at": "2026-10-29T01:04:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "[특징주] 美 광통신주 급락 여파⋯대한광통신ㆍ빛과전자 5%↓",
+          "url": "https://www.etoday.co.kr/news/view/2635046",
+          "source": "이투데이",
+          "published_at": "2026-10-13T01:03:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "\"통신장비 부족해\"…대한광통신 14% 쑥",
+          "url": "https://www.mk.co.kr/news/stock/12154545",
+          "source": "매경",
+          "published_at": "2026-09-16T08:47:07",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "[특징주] 빛과전자·대한광통신 등 광통신株 장 초반 급등",
+          "url": "https://www.etoday.co.kr/news/view/2626102",
+          "source": "이투데이",
+          "published_at": "2026-09-16T00:42:00",
+          "causal_chain": "제공된 뉴스가 '광통신주 장 초반 급등'이라는 자동 시세요약(등락 사실 나열) 1건뿐이다. 급등의 원인(사업·실적·정책·수주)을 제시하는 본질 뉴스가 없어 매크로 사슬을 식별할 근거가 없다. 당일 종가 15,680원(+9.50%)·거래대금 3,453억원의 강한 매수세는 확인되나, 이를 특정 매크로 인과에 연결할 본문 근거가 부재하다.",
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": "시세정형"
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 9.9,
+      "index_multiple_eligible": true,
+      "range_240d": {
+        "high": 31500,
+        "high_date": "2026-05-12",
+        "high_pct": -45.75,
+        "low": 2032,
+        "low_date": "2025-12-22",
+        "low_pct": 741.04,
+        "current": 17090
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-13",
+          "o": 13330,
+          "h": 13600,
+          "l": 13080,
+          "c": 13400
+        },
+        {
+          "date": "2026-11-16",
+          "o": 13670,
+          "h": 14050,
+          "l": 12720,
+          "c": 12730
+        },
+        {
+          "date": "2026-11-17",
+          "o": 12670,
+          "h": 13190,
+          "l": 12520,
+          "c": 12840
+        },
+        {
+          "date": "2026-11-18",
+          "o": 13500,
+          "h": 13700,
+          "l": 12780,
+          "c": 13390
+        },
+        {
+          "date": "2026-11-19",
+          "o": 13390,
+          "h": 14450,
+          "l": 12900,
+          "c": 14450
+        },
+        {
+          "date": "2026-11-20",
+          "o": 13620,
+          "h": 14340,
+          "l": 13500,
+          "c": 13700
+        },
+        {
+          "date": "2026-11-23",
+          "o": 13390,
+          "h": 14190,
+          "l": 13290,
+          "c": 14170
+        },
+        {
+          "date": "2026-11-24",
+          "o": 14930,
+          "h": 15400,
+          "l": 14230,
+          "c": 14270
+        },
+        {
+          "date": "2026-11-25",
+          "o": 14230,
+          "h": 14230,
+          "l": 13200,
+          "c": 13390
+        },
+        {
+          "date": "2026-11-26",
+          "o": 13600,
+          "h": 14190,
+          "l": 13600,
+          "c": 13660
+        },
+        {
+          "date": "2026-11-27",
+          "o": 13650,
+          "h": 14140,
+          "l": 13400,
+          "c": 14080
+        },
+        {
+          "date": "2026-11-30",
+          "o": 14720,
+          "h": 14720,
+          "l": 14110,
+          "c": 14450
+        },
+        {
+          "date": "2026-12-01",
+          "o": 14670,
+          "h": 14750,
+          "l": 14090,
+          "c": 14150
+        },
+        {
+          "date": "2026-12-02",
+          "o": 14400,
+          "h": 14530,
+          "l": 13600,
+          "c": 13690
+        },
+        {
+          "date": "2026-12-03",
+          "o": 13700,
+          "h": 14800,
+          "l": 13700,
+          "c": 14670
+        },
+        {
+          "date": "2026-12-04",
+          "o": 14830,
+          "h": 15080,
+          "l": 13850,
+          "c": 14110
+        },
+        {
+          "date": "2026-12-07",
+          "o": 14400,
+          "h": 15340,
+          "l": 14330,
+          "c": 15240
+        },
+        {
+          "date": "2026-12-08",
+          "o": 14820,
+          "h": 15410,
+          "l": 14620,
+          "c": 15400
+        },
+        {
+          "date": "2026-12-09",
+          "o": 15200,
+          "h": 15370,
+          "l": 14810,
+          "c": 15370
+        },
+        {
+          "date": "2026-12-10",
+          "o": 15780,
+          "h": 17100,
+          "l": 14920,
+          "c": 17090
+        }
+      ],
+      "intraday": {
+        "step_min": 5,
+        "open": 15780,
+        "base": 15780,
+        "prices": [
+          15780,
+          15360,
+          15510,
+          15450,
+          15660,
+          15640,
+          15550,
+          15560,
+          15700,
+          15830,
+          16120,
+          16290,
+          16120,
+          16160,
+          16210,
+          16170,
+          16270,
+          16400,
+          16350,
+          16280,
+          16190,
+          16140,
+          15960,
+          15910,
+          15810,
+          15800,
+          16150,
+          16150,
+          16070,
+          16270,
+          16240,
+          16180,
+          16220,
+          16240,
+          16290,
+          16310,
+          16440,
+          16570,
+          16660,
+          16710,
+          16680,
+          16550,
+          16570,
+          16680,
+          16690,
+          16900,
+          16820,
+          16860,
+          16730,
+          16690,
+          16640,
+          16570,
+          16570,
+          16630,
+          16770,
+          16830,
+          16970,
+          16850,
+          16955,
+          16830,
+          17070
+        ]
+      },
+      "credit_risk": true,
+      "credit_reason": "회사한도초과",
+      "togusa_verdict": "weak_bull",
+      "theme_leader": true,
+      "hugepark_grade": "관찰"
+    },
+    {
       "code": "437730",
       "name": "삼현",
-      "rank": 2,
-      "trade_amount": 309898000000,
-      "change_pct": 23.17,
-      "close_price": 82400,
+      "rank": 3,
+      "trade_amount": 316014000000,
+      "change_pct": 22.27,
+      "close_price": 81800,
       "open_price": 69300,
       "high_price": 84800,
       "low_price": 69100,
@@ -410,7 +787,7 @@
           "title": "삼현, 휴머노이드 양산 기대에 장중 23% 급등 [종목NOW]",
           "url": "https://www.fnnews.com/news/202612100955363388",
           "source": "파이낸셜뉴스",
-          "published_at": "2026-12-10T13:50:08.954557",
+          "published_at": "2026-12-10T14:00:06.368232",
           "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
@@ -424,17 +801,17 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 17.29,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 19.71,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 84800,
         "high_date": "2026-12-10",
-        "high_pct": -2.83,
+        "high_pct": -3.54,
         "low": 25900,
         "low_date": "2026-07-21",
-        "low_pct": 218.15,
-        "current": 82400
+        "low_pct": 215.83,
+        "current": 81800
       },
       "daily_20": [
         {
@@ -575,7 +952,7 @@
           "o": 69300,
           "h": 84800,
           "l": 69100,
-          "c": 82400
+          "c": 81800
         }
       ],
       "intraday": {
@@ -641,7 +1018,9 @@
           83900,
           82400,
           81700,
-          82200
+          82700,
+          81700,
+          81500
         ]
       },
       "togusa_verdict": "strong_bull",
@@ -651,385 +1030,12 @@
       "parent_theme": ""
     },
     {
-      "code": "010170",
-      "name": "대한광통신",
-      "rank": 3,
-      "trade_amount": 299126000000,
-      "change_pct": 9.63,
-      "close_price": 16850,
-      "open_price": 15780,
-      "high_price": 16980,
-      "low_price": 14920,
-      "industry": "절연선 및 케이블 제조업",
-      "sector": "광섬유, 광케이블",
-      "themes": [
-        "AI데이터센터",
-        "AI",
-        "실적",
-        "광통신",
-        "통신장비",
-        "케이블"
-      ],
-      "theme_paths": [
-        {
-          "name": "AI데이터센터",
-          "path": [
-            "AI",
-            "AI데이터센터"
-          ]
-        },
-        {
-          "name": "실적",
-          "path": [
-            "실적"
-          ]
-        },
-        {
-          "name": "광통신",
-          "path": [
-            "AI",
-            "광통신"
-          ]
-        },
-        {
-          "name": "통신장비",
-          "path": [
-            "통신장비"
-          ]
-        },
-        {
-          "name": "케이블",
-          "path": [
-            "케이블"
-          ]
-        }
-      ],
-      "pick_count": 1,
-      "prev_pick": {
-        "date": "2026-09-16",
-        "rank": 1,
-        "change_pct": 12.43,
-        "trade_amount": 659051000000
-      },
-      "bullish_today": false,
-      "bullish_streak": 0,
-      "bullish_dates": [],
-      "news": [
-        {
-          "title": "대한광통신, 2개 분기 연속 영업흑자…美 AI데이터센터 수요에 매출 39% 증가",
-          "url": "https://view.asiae.co.kr/article/2026111609585288847",
-          "source": "아시아경제",
-          "published_at": "2026-11-16T00:58:52",
-          "causal_chain": null,
-          "macro_event": null,
-          "newzy_freshness": null,
-          "newzy_persistence": null,
-          "newzy_magnitude": null,
-          "newzy_virality": null,
-          "newzy_tradability": null,
-          "newzy_score": null,
-          "newzy_verdict": null,
-          "article_type": null
-        },
-        {
-          "title": "대한광통신, 반도체 장비용 고출력 레이저 히터 특허 등록…관련 사업 확대",
-          "url": "https://www.etoday.co.kr/news/view/2641577",
-          "source": "이투데이",
-          "published_at": "2026-10-29T01:04:00",
-          "causal_chain": null,
-          "macro_event": null,
-          "newzy_freshness": null,
-          "newzy_persistence": null,
-          "newzy_magnitude": null,
-          "newzy_virality": null,
-          "newzy_tradability": null,
-          "newzy_score": null,
-          "newzy_verdict": null,
-          "article_type": null
-        },
-        {
-          "title": "[특징주] 美 광통신주 급락 여파⋯대한광통신ㆍ빛과전자 5%↓",
-          "url": "https://www.etoday.co.kr/news/view/2635046",
-          "source": "이투데이",
-          "published_at": "2026-10-13T01:03:00",
-          "causal_chain": null,
-          "macro_event": null,
-          "newzy_freshness": null,
-          "newzy_persistence": null,
-          "newzy_magnitude": null,
-          "newzy_virality": null,
-          "newzy_tradability": null,
-          "newzy_score": null,
-          "newzy_verdict": null,
-          "article_type": null
-        },
-        {
-          "title": "\"통신장비 부족해\"…대한광통신 14% 쑥",
-          "url": "https://www.mk.co.kr/news/stock/12154545",
-          "source": "매경",
-          "published_at": "2026-09-16T08:47:07",
-          "causal_chain": null,
-          "macro_event": null,
-          "newzy_freshness": null,
-          "newzy_persistence": null,
-          "newzy_magnitude": null,
-          "newzy_virality": null,
-          "newzy_tradability": null,
-          "newzy_score": null,
-          "newzy_verdict": null,
-          "article_type": null
-        },
-        {
-          "title": "[특징주] 빛과전자·대한광통신 등 광통신株 장 초반 급등",
-          "url": "https://www.etoday.co.kr/news/view/2626102",
-          "source": "이투데이",
-          "published_at": "2026-09-16T00:42:00",
-          "causal_chain": "제공된 뉴스가 '광통신주 장 초반 급등'이라는 자동 시세요약(등락 사실 나열) 1건뿐이다. 급등의 원인(사업·실적·정책·수주)을 제시하는 본질 뉴스가 없어 매크로 사슬을 식별할 근거가 없다. 당일 종가 15,680원(+9.50%)·거래대금 3,453억원의 강한 매수세는 확인되나, 이를 특정 매크로 인과에 연결할 본문 근거가 부재하다.",
-          "macro_event": null,
-          "newzy_freshness": null,
-          "newzy_persistence": null,
-          "newzy_magnitude": null,
-          "newzy_virality": null,
-          "newzy_tradability": null,
-          "newzy_score": null,
-          "newzy_verdict": null,
-          "article_type": "시세정형"
-        }
-      ],
-      "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 7.19,
-      "index_multiple_eligible": true,
-      "range_240d": {
-        "high": 31500,
-        "high_date": "2026-05-12",
-        "high_pct": -46.51,
-        "low": 2032,
-        "low_date": "2025-12-22",
-        "low_pct": 729.23,
-        "current": 16850
-      },
-      "daily_20": [
-        {
-          "date": "2026-11-13",
-          "o": 13330,
-          "h": 13600,
-          "l": 13080,
-          "c": 13400
-        },
-        {
-          "date": "2026-11-16",
-          "o": 13670,
-          "h": 14050,
-          "l": 12720,
-          "c": 12730
-        },
-        {
-          "date": "2026-11-17",
-          "o": 12670,
-          "h": 13190,
-          "l": 12520,
-          "c": 12840
-        },
-        {
-          "date": "2026-11-18",
-          "o": 13500,
-          "h": 13700,
-          "l": 12780,
-          "c": 13390
-        },
-        {
-          "date": "2026-11-19",
-          "o": 13390,
-          "h": 14450,
-          "l": 12900,
-          "c": 14450
-        },
-        {
-          "date": "2026-11-20",
-          "o": 13620,
-          "h": 14340,
-          "l": 13500,
-          "c": 13700
-        },
-        {
-          "date": "2026-11-23",
-          "o": 13390,
-          "h": 14190,
-          "l": 13290,
-          "c": 14170
-        },
-        {
-          "date": "2026-11-24",
-          "o": 14930,
-          "h": 15400,
-          "l": 14230,
-          "c": 14270
-        },
-        {
-          "date": "2026-11-25",
-          "o": 14230,
-          "h": 14230,
-          "l": 13200,
-          "c": 13390
-        },
-        {
-          "date": "2026-11-26",
-          "o": 13600,
-          "h": 14190,
-          "l": 13600,
-          "c": 13660
-        },
-        {
-          "date": "2026-11-27",
-          "o": 13650,
-          "h": 14140,
-          "l": 13400,
-          "c": 14080
-        },
-        {
-          "date": "2026-11-30",
-          "o": 14720,
-          "h": 14720,
-          "l": 14110,
-          "c": 14450
-        },
-        {
-          "date": "2026-12-01",
-          "o": 14670,
-          "h": 14750,
-          "l": 14090,
-          "c": 14150
-        },
-        {
-          "date": "2026-12-02",
-          "o": 14400,
-          "h": 14530,
-          "l": 13600,
-          "c": 13690
-        },
-        {
-          "date": "2026-12-03",
-          "o": 13700,
-          "h": 14800,
-          "l": 13700,
-          "c": 14670
-        },
-        {
-          "date": "2026-12-04",
-          "o": 14830,
-          "h": 15080,
-          "l": 13850,
-          "c": 14110
-        },
-        {
-          "date": "2026-12-07",
-          "o": 14400,
-          "h": 15340,
-          "l": 14330,
-          "c": 15240
-        },
-        {
-          "date": "2026-12-08",
-          "o": 14820,
-          "h": 15410,
-          "l": 14620,
-          "c": 15400
-        },
-        {
-          "date": "2026-12-09",
-          "o": 15200,
-          "h": 15370,
-          "l": 14810,
-          "c": 15370
-        },
-        {
-          "date": "2026-12-10",
-          "o": 15780,
-          "h": 16980,
-          "l": 14920,
-          "c": 16850
-        }
-      ],
-      "intraday": {
-        "step_min": 5,
-        "open": 15780,
-        "base": 15780,
-        "prices": [
-          15780,
-          15360,
-          15510,
-          15450,
-          15660,
-          15640,
-          15550,
-          15560,
-          15700,
-          15830,
-          16120,
-          16290,
-          16120,
-          16160,
-          16210,
-          16170,
-          16270,
-          16400,
-          16350,
-          16280,
-          16190,
-          16140,
-          15960,
-          15910,
-          15810,
-          15800,
-          16150,
-          16150,
-          16070,
-          16270,
-          16240,
-          16180,
-          16220,
-          16240,
-          16290,
-          16310,
-          16440,
-          16570,
-          16660,
-          16710,
-          16680,
-          16550,
-          16570,
-          16680,
-          16690,
-          16900,
-          16820,
-          16860,
-          16730,
-          16690,
-          16640,
-          16570,
-          16570,
-          16630,
-          16770,
-          16830,
-          16970,
-          16850,
-          16850
-        ]
-      },
-      "credit_risk": true,
-      "credit_reason": "회사한도초과",
-      "togusa_verdict": "weak_bull",
-      "theme_leader": true,
-      "hugepark_grade": "관찰"
-    },
-    {
       "code": "158430",
       "name": "아톤",
       "rank": 4,
-      "trade_amount": 228955000000,
-      "change_pct": 8.65,
-      "close_price": 9800,
+      "trade_amount": 231718000000,
+      "change_pct": 7.87,
+      "close_price": 9730,
       "open_price": 9060,
       "high_price": 10920,
       "low_price": 8820,
@@ -1080,17 +1086,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 6.46,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 6.96,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 11370,
         "high_date": "2026-04-16",
-        "high_pct": -13.81,
+        "high_pct": -14.42,
         "low": 3300,
         "low_date": "2026-07-29",
-        "low_pct": 196.97,
-        "current": 9800
+        "low_pct": 194.85,
+        "current": 9730
       },
       "daily_20": [
         {
@@ -1231,7 +1237,7 @@
           "o": 9060,
           "h": 10920,
           "l": 8820,
-          "c": 9800
+          "c": 9730
         }
       ],
       "intraday": {
@@ -1297,7 +1303,9 @@
           9970,
           9900,
           9790,
-          9820
+          9780,
+          9770,
+          9720
         ]
       },
       "credit_risk": true,
@@ -1312,9 +1320,9 @@
       "code": "053800",
       "name": "안랩",
       "rank": 5,
-      "trade_amount": 182713000000,
-      "change_pct": 10.71,
-      "close_price": 214000,
+      "trade_amount": 185537000000,
+      "change_pct": 10.97,
+      "close_price": 214500,
       "open_price": 192200,
       "high_price": 228500,
       "low_price": 186600,
@@ -1332,17 +1340,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 7.99,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 9.71,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 228500,
         "high_date": "2026-12-10",
-        "high_pct": -6.35,
+        "high_pct": -6.13,
         "low": 50800,
         "low_date": "2026-07-29",
-        "low_pct": 321.26,
-        "current": 214000
+        "low_pct": 322.24,
+        "current": 214500
       },
       "daily_20": [
         {
@@ -1483,7 +1491,7 @@
           "o": 192200,
           "h": 228500,
           "l": 186600,
-          "c": 214000
+          "c": 214500
         }
       ],
       "intraday": {
@@ -1549,7 +1557,9 @@
           220500,
           217000,
           215500,
-          213500
+          214000,
+          214000,
+          215000
         ]
       },
       "credit_risk": true,
@@ -1562,9 +1572,9 @@
       "code": "125490",
       "name": "한라캐스트",
       "rank": 6,
-      "trade_amount": 143822000000,
-      "change_pct": 19.26,
-      "close_price": 14550,
+      "trade_amount": 146929000000,
+      "change_pct": 18.03,
+      "close_price": 14400,
       "open_price": 12590,
       "high_price": 14960,
       "low_price": 12550,
@@ -1667,17 +1677,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 14.37,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 15.96,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 25350,
         "high_date": "2026-02-02",
-        "high_pct": -42.6,
+        "high_pct": -43.2,
         "low": 6060,
         "low_date": "2026-07-29",
-        "low_pct": 140.1,
-        "current": 14550
+        "low_pct": 137.62,
+        "current": 14400
       },
       "daily_20": [
         {
@@ -1818,7 +1828,7 @@
           "o": 12590,
           "h": 14960,
           "l": 12550,
-          "c": 14550
+          "c": 14400
         }
       ],
       "intraday": {
@@ -1884,7 +1894,9 @@
           14840,
           14450,
           14480,
-          14510
+          14480,
+          14430,
+          14420
         ]
       },
       "togusa_verdict": "neutral",
@@ -1895,9 +1907,9 @@
       "code": "025770",
       "name": "한국정보통신",
       "rank": 7,
-      "trade_amount": 131488000000,
-      "change_pct": 19.86,
-      "close_price": 11435,
+      "trade_amount": 132363000000,
+      "change_pct": 19.29,
+      "close_price": 11380,
       "open_price": 9540,
       "high_price": 12300,
       "low_price": 9370,
@@ -1920,17 +1932,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 14.82,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 17.07,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 16500,
         "high_date": "2026-04-21",
-        "high_pct": -30.7,
+        "high_pct": -31.03,
         "low": 6915,
         "low_date": "2026-06-26",
-        "low_pct": 65.37,
-        "current": 11435
+        "low_pct": 64.57,
+        "current": 11380
       },
       "daily_20": [
         {
@@ -2071,7 +2083,7 @@
           "o": 9540,
           "h": 12300,
           "l": 9370,
-          "c": 11435
+          "c": 11380
         }
       ],
       "intraday": {
@@ -2137,7 +2149,9 @@
           11410,
           11600,
           11460,
-          11440
+          11380,
+          11360,
+          11400
         ]
       },
       "togusa_verdict": "weak_bear",
@@ -2148,9 +2162,9 @@
       "code": "058610",
       "name": "에스피지",
       "rank": 8,
-      "trade_amount": 120161000000,
-      "change_pct": 7.13,
-      "close_price": 109700,
+      "trade_amount": 122333000000,
+      "change_pct": 6.05,
+      "close_price": 108600,
       "open_price": 108800,
       "high_price": 115600,
       "low_price": 105500,
@@ -2271,17 +2285,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 5.32,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 5.35,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 165700,
         "high_date": "2026-01-29",
-        "high_pct": -33.8,
+        "high_pct": -34.46,
         "low": 61000,
         "low_date": "2026-07-21",
-        "low_pct": 79.84,
-        "current": 109700
+        "low_pct": 78.03,
+        "current": 108600
       },
       "daily_20": [
         {
@@ -2422,7 +2436,7 @@
           "o": 108800,
           "h": 115600,
           "l": 105500,
-          "c": 109700
+          "c": 108600
         }
       ],
       "intraday": {
@@ -2488,7 +2502,9 @@
           112500,
           110000,
           109200,
-          109400
+          110200,
+          108900,
+          108900
         ]
       },
       "togusa_verdict": "neutral",
@@ -2499,7 +2515,7 @@
       "code": "004310",
       "name": "현대약품",
       "rank": 10,
-      "trade_amount": 92687000000,
+      "trade_amount": 92946000000,
       "change_pct": -0.72,
       "close_price": 8320,
       "open_price": 8800,
@@ -2581,8 +2597,8 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 2.29,
-      "index_multiple_current": -0.31,
+      "index_change_pct": 1.99,
+      "index_multiple_current": -0.36,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 15960,
@@ -2798,7 +2814,9 @@
           8350,
           8320,
           8320,
-          8320
+          8310,
+          8300,
+          8300
         ]
       },
       "credit_risk": true,
@@ -2810,10 +2828,10 @@
     {
       "code": "448900",
       "name": "한국피아이엠",
-      "rank": 12,
-      "trade_amount": 80136000000,
-      "change_pct": 24.03,
-      "close_price": 73300,
+      "rank": 11,
+      "trade_amount": 82786000000,
+      "change_pct": 22.67,
+      "close_price": 72500,
       "open_price": 65500,
       "high_price": 76100,
       "low_price": 65200,
@@ -2848,17 +2866,17 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 17.93,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 20.06,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 178400,
         "high_date": "2026-03-11",
-        "high_pct": -58.91,
+        "high_pct": -59.36,
         "low": 32700,
         "low_date": "2026-11-06",
-        "low_pct": 124.16,
-        "current": 73300
+        "low_pct": 121.71,
+        "current": 72500
       },
       "daily_20": [
         {
@@ -2999,7 +3017,7 @@
           "o": 65500,
           "h": 76100,
           "l": 65200,
-          "c": 73300
+          "c": 72500
         }
       ],
       "intraday": {
@@ -3065,7 +3083,9 @@
           76100,
           74200,
           73400,
-          73500
+          73300,
+          72100,
+          71900
         ]
       },
       "credit_risk": true,
@@ -3078,9 +3098,9 @@
       "code": "060720",
       "name": "KH바텍",
       "rank": 13,
-      "trade_amount": 74942000000,
-      "change_pct": 6.21,
-      "close_price": 17960,
+      "trade_amount": 76007000000,
+      "change_pct": 5.91,
+      "close_price": 17910,
       "open_price": 17630,
       "high_price": 18790,
       "low_price": 16800,
@@ -3102,17 +3122,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 4.63,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 5.23,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 19960,
         "high_date": "2026-01-30",
-        "high_pct": -10.02,
+        "high_pct": -10.27,
         "low": 8250,
         "low_date": "2026-07-30",
-        "low_pct": 117.7,
-        "current": 17960
+        "low_pct": 117.09,
+        "current": 17910
       },
       "daily_20": [
         {
@@ -3253,7 +3273,7 @@
           "o": 17630,
           "h": 18790,
           "l": 16800,
-          "c": 17960
+          "c": 17910
         }
       ],
       "intraday": {
@@ -3319,7 +3339,9 @@
           18340,
           17980,
           17920,
-          17940
+          18050,
+          17880,
+          17980
         ]
       },
       "togusa_verdict": "weak_bear",
@@ -3330,7 +3352,7 @@
       "code": "488280",
       "name": "에스투더블유",
       "rank": 14,
-      "trade_amount": 62629000000,
+      "trade_amount": 63012000000,
       "change_pct": 8.91,
       "close_price": 17230,
       "open_price": 15740,
@@ -3357,8 +3379,8 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 6.65,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 7.88,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 38400,
@@ -3574,7 +3596,9 @@
           17440,
           17260,
           17250,
-          17230
+          17200,
+          17240,
+          17210
         ]
       },
       "credit_risk": true,
@@ -3587,9 +3611,9 @@
       "code": "042000",
       "name": "카페24",
       "rank": 15,
-      "trade_amount": 61217000000,
-      "change_pct": 1.85,
-      "close_price": 22000,
+      "trade_amount": 62173000000,
+      "change_pct": 1.62,
+      "close_price": 21950,
       "open_price": 22500,
       "high_price": 25250,
       "low_price": 21700,
@@ -3612,17 +3636,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 1.38,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 1.43,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 40600,
         "high_date": "2026-01-30",
-        "high_pct": -45.81,
+        "high_pct": -45.94,
         "low": 11500,
         "low_date": "2026-11-23",
-        "low_pct": 91.3,
-        "current": 22000
+        "low_pct": 90.87,
+        "current": 21950
       },
       "daily_20": [
         {
@@ -3763,7 +3787,7 @@
           "o": 22500,
           "h": 25250,
           "l": 21700,
-          "c": 22000
+          "c": 21950
         }
       ],
       "intraday": {
@@ -3829,7 +3853,9 @@
           22100,
           22050,
           22000,
-          22050
+          22000,
+          21950,
+          21950
         ]
       },
       "togusa_verdict": "weak_bear",
@@ -3840,9 +3866,9 @@
       "code": "038680",
       "name": "에스넷",
       "rank": 16,
-      "trade_amount": 54487000000,
-      "change_pct": 13.49,
-      "close_price": 4795,
+      "trade_amount": 54720000000,
+      "change_pct": 13.25,
+      "close_price": 4785,
       "open_price": 4200,
       "high_price": 5200,
       "low_price": 4170,
@@ -3878,17 +3904,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 10.07,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 11.73,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 6280,
         "high_date": "2026-04-20",
-        "high_pct": -23.65,
+        "high_pct": -23.81,
         "low": 2835,
         "low_date": "2026-06-26",
-        "low_pct": 69.14,
-        "current": 4795
+        "low_pct": 68.78,
+        "current": 4785
       },
       "daily_20": [
         {
@@ -4029,7 +4055,7 @@
           "o": 4200,
           "h": 5200,
           "l": 4170,
-          "c": 4795
+          "c": 4785
         }
       ],
       "intraday": {
@@ -4095,7 +4121,9 @@
           4780,
           4775,
           4795,
-          4810
+          4785,
+          4790,
+          4790
         ]
       },
       "togusa_verdict": "weak_bear",
@@ -4106,9 +4134,9 @@
       "code": "067290",
       "name": "JW신약",
       "rank": 17,
-      "trade_amount": 52238000000,
-      "change_pct": 6.06,
-      "close_price": 2450,
+      "trade_amount": 52663000000,
+      "change_pct": 5.41,
+      "close_price": 2435,
       "open_price": 2335,
       "high_price": 2690,
       "low_price": 2315,
@@ -4227,17 +4255,17 @@
         "pm320_only": [],
         "cafe_only": []
       },
-      "index_change_pct": 1.34,
-      "index_multiple_current": 4.52,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 4.79,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 4335,
         "high_date": "2026-09-08",
-        "high_pct": -43.48,
+        "high_pct": -43.83,
         "low": 1246,
         "low_date": "2026-06-08",
-        "low_pct": 96.63,
-        "current": 2450
+        "low_pct": 95.43,
+        "current": 2435
       },
       "daily_20": [
         {
@@ -4378,7 +4406,7 @@
           "o": 2335,
           "h": 2690,
           "l": 2315,
-          "c": 2450
+          "c": 2435
         }
       ],
       "intraday": {
@@ -4444,7 +4472,9 @@
           2480,
           2475,
           2455,
-          2460
+          2445,
+          2440,
+          2445
         ]
       },
       "togusa_verdict": "neutral",
@@ -4455,7 +4485,7 @@
       "code": "355390",
       "name": "크라우드웍스",
       "rank": 18,
-      "trade_amount": 6576000000,
+      "trade_amount": 6579000000,
       "change_pct": 31.72,
       "close_price": 760,
       "open_price": 577,
@@ -4524,8 +4554,8 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 23.67,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 28.07,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 4960,
@@ -4740,6 +4770,9 @@
           760,
           760,
           760,
+          760,
+          760,
+          760,
           760
         ]
       },
@@ -4807,8 +4840,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 22.38,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 26.54,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 4700,
@@ -5066,7 +5099,7 @@
       "code": "066910",
       "name": "손오공",
       "rank": 20,
-      "trade_amount": 925000000,
+      "trade_amount": 935000000,
       "change_pct": 29.44,
       "close_price": 1697,
       "open_price": 1339,
@@ -5189,8 +5222,8 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 1.34,
-      "index_multiple_current": 21.97,
+      "index_change_pct": 1.13,
+      "index_multiple_current": 26.05,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 3895,
@@ -5353,6 +5386,7 @@
           1395,
           1446,
           1587,
+          1697,
           1697,
           1697,
           1697,
