@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed",
+      "published_ts": 1796868960.0,
+      "impact_high": true
+    },
+    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed",
@@ -6281,16 +6288,9 @@
       "impact_high": true
     },
     {
-      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-      "published_ts": 1796857152.0,
-      "impact_high": true
-    },
-    {
       "summary": "금융권 규제와 신용 리스크 이슈가 대형 금융주 심리에 영향을 주는 흐름",
       "source": "WSJ",
-      "url": "https://www.wsj.com/cio-journal/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+      "url": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
       "published_ts": 1796868000.0,
       "impact_high": false
     },
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "1765de06ac22c53ffdeecb07a15ef9a6cbe65ea176c1755a7cca872caf8e4477",
+  "_article_sig": "bf582c4707c0093ebc3fe82b0c3425c7bc7c03733972f021a06a092041cac558",
   "built_at_kst": "2026-12-10T07:00:27.460195+09:00",
   "futures": {
-    "as_of_kst": "2026-12-10T11:10:04.293017+09:00",
+    "as_of_kst": "2026-12-10T11:20:04.751593+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7191.0,
-        "change_pct": -1.01,
+        "point": 7197.75,
+        "change_pct": -0.92,
         "spark": [
           7285.0,
-          7271.25,
-          7270.75,
           7275.0,
           7289.25,
           7288.0,
@@ -6396,21 +6394,23 @@
           7178.0,
           7178.0,
           7191.0,
-          7191.0
+          7200.5,
+          7196.5,
+          7197.75
         ],
         "candle": {
           "o": 7285.0,
           "h": 7302.0,
           "l": 7169.0,
-          "c": 7191.5
+          "c": 7196.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 12.57,
-          "high_change_pct": -8.67
+          "low_change_pct": 12.65,
+          "high_change_pct": -8.61
         },
         "daily_expanded": [
           {
@@ -8434,8 +8434,8 @@
             "o": 7285.0,
             "h": 7302.0,
             "l": 7169.0,
-            "c": 7191.5,
-            "v": 65534
+            "c": 7196.25,
+            "v": 71822
           }
         ],
         "rollover_gaps": [],
@@ -8444,15 +8444,15 @@
           "sources": [
             {
               "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766?mod=rss_worldnews"
             }
           ]
         }
@@ -8460,12 +8460,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26441.25,
+        "point": 26441.5,
         "change_pct": -1.65,
         "spark": [
           27014.5,
-          26899.25,
-          26928.0,
           27032.75,
           27009.25,
           26976.75,
@@ -8502,22 +8500,24 @@
           26384.0,
           26395.25,
           26436.75,
-          26469.75,
-          26441.25
+          26477.25,
+          26441.75,
+          26437.5,
+          26441.5
         ],
         "candle": {
           "o": 27014.5,
           "h": 27058.0,
           "l": 26323.75,
-          "c": 26441.25
+          "c": 26427.75
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.27,
-          "high_change_pct": -16.01
+          "low_change_pct": 14.21,
+          "high_change_pct": -16.06
         },
         "daily_expanded": [
           {
@@ -10541,8 +10541,8 @@
             "o": 27014.5,
             "h": 27058.0,
             "l": 26323.75,
-            "c": 26441.25,
-            "v": 52111
+            "c": 26427.75,
+            "v": 55700
           }
         ],
         "rollover_gaps": [
@@ -10569,16 +10569,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed"
+            },
+            {
               "name": "한경국제",
               "url": "https://www.hankyung.com/article/202612101037i"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/ukraines-radical-idea-for-arming-its-military-let-soldiers-buy-their-own-weapons-d85d48a4?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10586,12 +10586,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50379.0,
-        "change_pct": -0.82,
+        "point": 50409.0,
+        "change_pct": -0.76,
         "spark": [
           50825.0,
-          50803.0,
-          50812.0,
           50849.0,
           50814.0,
           50843.0,
@@ -10629,21 +10627,23 @@
           50254.0,
           50277.0,
           50355.0,
-          50379.0
+          50427.0,
+          50409.0,
+          50409.0
         ],
         "candle": {
           "o": 50825.0,
           "h": 50958.0,
           "l": 50229.0,
-          "c": 50357.0
+          "c": 50403.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.86,
-          "high_change_pct": -7.59
+          "low_change_pct": 10.96,
+          "high_change_pct": -7.51
         },
         "daily_expanded": [
           {
@@ -12667,8 +12667,8 @@
             "o": 50825.0,
             "h": 50958.0,
             "l": 50229.0,
-            "c": 50357.0,
-            "v": 5553
+            "c": 50403.0,
+            "v": 6074
           }
         ],
         "rollover_gaps": [],
@@ -12693,11 +12693,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-10T11:10:24.618804+09:00",
+  "intraday_refreshed_kst": "2026-12-10T11:20:28.205952+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed"
+        },
         {
           "name": "한경국제",
           "url": "https://www.hankyung.com/article/202612101037i"
@@ -12705,10 +12709,6 @@
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/ukraines-radical-idea-for-arming-its-military-let-soldiers-buy-their-own-weapons-d85d48a4?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12717,15 +12717,15 @@
       "sources": [
         {
           "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/the-fed-bets-it-can-slow-the-boom-without-breaking-it-9aaea43f?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/brazils-central-bank-keeps-rates-steady-235a2c71?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766?mod=rss_worldnews"
         }
       ]
     },
