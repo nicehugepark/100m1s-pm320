@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:25:59.701814",
+  "generated_at": "2026-12-10T09:35:17.902658",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "437730",
       "name": "삼현",
       "rank": 1,
-      "trade_amount": 114412000000,
-      "change_pct": 19.28,
-      "close_price": 79800,
+      "trade_amount": 127820000000,
+      "change_pct": 15.7,
+      "close_price": 77400,
       "open_price": 69300,
       "high_price": 82100,
       "low_price": 69100,
@@ -138,17 +138,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 2.15,
-      "index_multiple_current": 8.97,
+      "index_change_pct": 2.05,
+      "index_multiple_current": 7.66,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 82100,
         "high_date": "2026-12-10",
-        "high_pct": -2.8,
+        "high_pct": -5.72,
         "low": 25900,
         "low_date": "2026-07-21",
-        "low_pct": 208.11,
-        "current": 79800
+        "low_pct": 198.84,
+        "current": 77400
       },
       "daily_20": [
         {
@@ -289,7 +289,7 @@
           "o": 69300,
           "h": 82100,
           "l": 69100,
-          "c": 79800
+          "c": 77400
         }
       ],
       "intraday": {
@@ -301,7 +301,9 @@
           78600,
           81100,
           79800,
-          78900
+          78400,
+          78000,
+          78400
         ]
       },
       "togusa_verdict": "weak_bull",
@@ -314,9 +316,9 @@
       "code": "058610",
       "name": "에스피지",
       "rank": 2,
-      "trade_amount": 58745000000,
-      "change_pct": 8.59,
-      "close_price": 111200,
+      "trade_amount": 64292000000,
+      "change_pct": 8.79,
+      "close_price": 111400,
       "open_price": 108800,
       "high_price": 115600,
       "low_price": 108400,
@@ -437,17 +439,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 2.15,
-      "index_multiple_current": 4.0,
+      "index_change_pct": 2.05,
+      "index_multiple_current": 4.29,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 165700,
         "high_date": "2026-01-29",
-        "high_pct": -32.89,
+        "high_pct": -32.77,
         "low": 61000,
         "low_date": "2026-07-21",
-        "low_pct": 82.3,
-        "current": 111200
+        "low_pct": 82.62,
+        "current": 111400
       },
       "daily_20": [
         {
@@ -588,14 +590,553 @@
           "o": 108800,
           "h": 115600,
           "l": 108400,
-          "c": 111200
+          "c": 111400
         }
       ],
-      "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "intraday": {
+        "step_min": 5,
+        "open": 108800,
+        "base": 108800,
+        "prices": [
+          108800,
+          114200,
+          114400,
+          111700,
+          111900,
+          110500,
+          111000
+        ]
+      },
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰"
+    },
+    {
+      "code": "004310",
+      "name": "현대약품",
+      "rank": 3,
+      "trade_amount": 51067000000,
+      "change_pct": 3.1,
+      "close_price": 8640,
+      "open_price": 8800,
+      "high_price": 8970,
+      "low_price": 8350,
+      "industry": "의약품 제조업",
+      "sector": "타코실, 마이녹실, 테놀민, 미에로화이바 등",
+      "themes": [
+        "바이오"
+      ],
+      "theme_paths": [
+        {
+          "name": "바이오",
+          "path": [
+            "바이오"
+          ]
+        }
+      ],
+      "pick_count": 2,
+      "prev_pick": {
+        "date": "2026-12-09",
+        "rank": 5,
+        "change_pct": 29.72,
+        "trade_amount": 167755000000
+      },
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [
+        "2026-12-09"
+      ],
+      "news": [
+        {
+          "title": "[급등락주 짚어보기] 현대약품, 임신중지약 국내 허가 '上'…이렘 신주 부담 '下'",
+          "url": "https://www.etoday.co.kr/news/view/2658919",
+          "source": "이투데이",
+          "published_at": "2026-12-09T07:06:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "[특징주] 美 베라더믹스 탈모치료제 3상 성과에 삼익제약·현대약품 강세",
+          "url": "https://www.etoday.co.kr/news/view/2637731",
+          "source": "이투데이",
+          "published_at": "2026-10-20T00:27:00",
+          "causal_chain": "탈모주 테마 부각으로 탈모치료제 관련주에 순환매 유입 → 미녹시딜 성분 발모제 '마이녹실'을 보유한 현대약품이 탈모주로 함께 부각되며 매수세 집중 → 당일 종가 9,180원(+9.03%)·장중 고가 9,710원, 거래대금 692억원으로 매수세 확인.",
+          "macro_event": "탈모 관련주 테마 순환매성 강세",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "현대약품, '임신중지 약물 도입' 소식에 11%  급등[종목 NOW]",
+          "url": "https://www.fnnews.com/news/202609170931126271",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-09-18T09:40:34.771242",
+          "causal_chain": "탈모주 테마 부각으로 탈모치료제 관련주에 순환매 유입 → 미녹시딜 성분 발모제 '마이녹실'을 보유한 현대약품이 탈모주로 함께 부각되며 매수세 집중 → 당일 종가 9,180원(+9.03%)·장중 고가 9,710원, 거래대금 692억원으로 매수세 확인.",
+          "macro_event": "탈모 관련주 테마 순환매성 강세",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": 2.38,
+      "index_multiple_current": 1.3,
+      "index_multiple_eligible": true,
+      "range_240d": {
+        "high": 15960,
+        "high_date": "2026-02-13",
+        "high_pct": -45.86,
+        "low": 4400,
+        "low_date": "2026-07-09",
+        "low_pct": 96.36,
+        "current": 8640
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-13",
+          "o": 6500,
+          "h": 6770,
+          "l": 6450,
+          "c": 6540
+        },
+        {
+          "date": "2026-11-16",
+          "o": 6540,
+          "h": 6570,
+          "l": 6030,
+          "c": 6030
+        },
+        {
+          "date": "2026-11-17",
+          "o": 6000,
+          "h": 6110,
+          "l": 5890,
+          "c": 5960
+        },
+        {
+          "date": "2026-11-18",
+          "o": 6020,
+          "h": 6350,
+          "l": 5850,
+          "c": 6050
+        },
+        {
+          "date": "2026-11-19",
+          "o": 6090,
+          "h": 6140,
+          "l": 5950,
+          "c": 6110
+        },
+        {
+          "date": "2026-11-20",
+          "o": 5950,
+          "h": 6030,
+          "l": 5740,
+          "c": 5800
+        },
+        {
+          "date": "2026-11-23",
+          "o": 5680,
+          "h": 5950,
+          "l": 5630,
+          "c": 5950
+        },
+        {
+          "date": "2026-11-24",
+          "o": 5910,
+          "h": 6140,
+          "l": 5840,
+          "c": 5970
+        },
+        {
+          "date": "2026-11-25",
+          "o": 6080,
+          "h": 6200,
+          "l": 5700,
+          "c": 5760
+        },
+        {
+          "date": "2026-11-26",
+          "o": 5940,
+          "h": 6100,
+          "l": 5850,
+          "c": 5930
+        },
+        {
+          "date": "2026-11-27",
+          "o": 5930,
+          "h": 6270,
+          "l": 5930,
+          "c": 6240
+        },
+        {
+          "date": "2026-11-30",
+          "o": 6280,
+          "h": 6680,
+          "l": 6280,
+          "c": 6510
+        },
+        {
+          "date": "2026-12-01",
+          "o": 6500,
+          "h": 6610,
+          "l": 6400,
+          "c": 6560
+        },
+        {
+          "date": "2026-12-02",
+          "o": 6560,
+          "h": 6670,
+          "l": 6440,
+          "c": 6450
+        },
+        {
+          "date": "2026-12-03",
+          "o": 6490,
+          "h": 6720,
+          "l": 6480,
+          "c": 6680
+        },
+        {
+          "date": "2026-12-04",
+          "o": 6680,
+          "h": 6740,
+          "l": 6210,
+          "c": 6340
+        },
+        {
+          "date": "2026-12-07",
+          "o": 6340,
+          "h": 6430,
+          "l": 6150,
+          "c": 6300
+        },
+        {
+          "date": "2026-12-08",
+          "o": 6150,
+          "h": 6490,
+          "l": 6130,
+          "c": 6460
+        },
+        {
+          "date": "2026-12-09",
+          "o": 6350,
+          "h": 8380,
+          "l": 6270,
+          "c": 8380
+        },
+        {
+          "date": "2026-12-10",
+          "o": 8800,
+          "h": 8970,
+          "l": 8350,
+          "c": 8640
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
+      "code": "066910",
+      "name": "손오공",
+      "rank": 4,
+      "trade_amount": 461000000,
+      "change_pct": 29.44,
+      "close_price": 1697,
+      "open_price": 1339,
+      "high_price": 1697,
+      "low_price": 1338,
+      "industry": "기타 전문 도매업",
+      "sector": "완구, 게임, 캐릭터수입수수료",
+      "themes": [
+        "게임",
+        "엔터테인먼트",
+        "애니 타이업"
+      ],
+      "theme_paths": [
+        {
+          "name": "게임",
+          "path": [
+            "게임"
+          ]
+        },
+        {
+          "name": "애니 타이업",
+          "path": [
+            "엔터테인먼트",
+            "애니 타이업"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-07-20",
+        "rank": 8,
+        "change_pct": 29.98,
+        "trade_amount": 10964000000
+      },
+      "bullish_today": true,
+      "bullish_streak": 1,
+      "bullish_dates": [
+        "2026-12-10"
+      ],
+      "news": [
+        {
+          "title": "손오공, 전통 장난감 사업 정리…모빌리티·AI·로봇 중심 사업 재편",
+          "url": "https://view.asiae.co.kr/article/2026112507483640089",
+          "source": "아시아경제",
+          "published_at": "2026-11-25T00:01:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "손오공, 장난감 사업 연말 종료…모빌리티 중심 사업 재편·AI 로봇 진출 검토",
+          "url": "https://www.etoday.co.kr/news/view/2652513",
+          "source": "이투데이",
+          "published_at": "2026-11-25T00:00:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "손오공ㆍ루팝, 더현대 서울서 ‘아트토이 시즌2’ 개막…밀리터리 테마로 외연 확장",
+          "url": "https://www.etoday.co.kr/news/view/2632996",
+          "source": "이투데이",
+          "published_at": "2026-10-07T00:00:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "손오공, 더현대 서울서 아트토이 팝업 행사 'SEASON 2' 개최",
+          "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02866726645610624",
+          "source": "이데일리",
+          "published_at": "2026-10-06T23:49:19",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "손오공, AGEDB와 맞손… ‘관계-그래프 통합 데이터베이스’ 공동 R&D 추진",
+          "url": "https://www.etoday.co.kr/news/view/2626582",
+          "source": "이투데이",
+          "published_at": "2026-09-17T00:03:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": 2.05,
+      "index_multiple_current": 14.36,
+      "index_multiple_eligible": true,
+      "range_240d": {
+        "high": 3895,
+        "high_date": "2025-11-14",
+        "high_pct": -56.43,
+        "low": 1153,
+        "low_date": "2026-11-23",
+        "low_pct": 47.18,
+        "current": 1697
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-13",
+          "o": 1435,
+          "h": 1435,
+          "l": 1312,
+          "c": 1399
+        },
+        {
+          "date": "2026-11-16",
+          "o": 1399,
+          "h": 1399,
+          "l": 1311,
+          "c": 1376
+        },
+        {
+          "date": "2026-11-17",
+          "o": 1329,
+          "h": 1346,
+          "l": 1301,
+          "c": 1310
+        },
+        {
+          "date": "2026-11-18",
+          "o": 1310,
+          "h": 1518,
+          "l": 1200,
+          "c": 1317
+        },
+        {
+          "date": "2026-11-19",
+          "o": 1254,
+          "h": 1426,
+          "l": 1251,
+          "c": 1315
+        },
+        {
+          "date": "2026-11-20",
+          "o": 1305,
+          "h": 1380,
+          "l": 1300,
+          "c": 1300
+        },
+        {
+          "date": "2026-11-23",
+          "o": 1201,
+          "h": 1300,
+          "l": 1153,
+          "c": 1219
+        },
+        {
+          "date": "2026-11-24",
+          "o": 1210,
+          "h": 1348,
+          "l": 1210,
+          "c": 1232
+        },
+        {
+          "date": "2026-11-25",
+          "o": 1216,
+          "h": 1337,
+          "l": 1206,
+          "c": 1206
+        },
+        {
+          "date": "2026-11-26",
+          "o": 1240,
+          "h": 1299,
+          "l": 1223,
+          "c": 1233
+        },
+        {
+          "date": "2026-11-27",
+          "o": 1233,
+          "h": 1320,
+          "l": 1225,
+          "c": 1300
+        },
+        {
+          "date": "2026-11-30",
+          "o": 1272,
+          "h": 1313,
+          "l": 1265,
+          "c": 1307
+        },
+        {
+          "date": "2026-12-01",
+          "o": 1311,
+          "h": 1326,
+          "l": 1265,
+          "c": 1324
+        },
+        {
+          "date": "2026-12-02",
+          "o": 1305,
+          "h": 1357,
+          "l": 1305,
+          "c": 1357
+        },
+        {
+          "date": "2026-12-03",
+          "o": 1357,
+          "h": 1366,
+          "l": 1221,
+          "c": 1329
+        },
+        {
+          "date": "2026-12-04",
+          "o": 1323,
+          "h": 1352,
+          "l": 1295,
+          "c": 1317
+        },
+        {
+          "date": "2026-12-07",
+          "o": 1323,
+          "h": 1395,
+          "l": 1241,
+          "c": 1389
+        },
+        {
+          "date": "2026-12-08",
+          "o": 1389,
+          "h": 1415,
+          "l": 1300,
+          "c": 1355
+        },
+        {
+          "date": "2026-12-09",
+          "o": 1328,
+          "h": 1355,
+          "l": 1306,
+          "c": 1311
+        },
+        {
+          "date": "2026-12-10",
+          "o": 1339,
+          "h": 1697,
+          "l": 1338,
+          "c": 1697
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
     }
   ]
 }
