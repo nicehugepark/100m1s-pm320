@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:16:05.085820",
+  "generated_at": "2026-12-10T09:25:29.200969",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,11 +14,11 @@
       "code": "437730",
       "name": "삼현",
       "rank": 1,
-      "trade_amount": 80730000000,
-      "change_pct": 17.94,
-      "close_price": 78900,
+      "trade_amount": 114412000000,
+      "change_pct": 19.28,
+      "close_price": 79800,
       "open_price": 69300,
-      "high_price": 79500,
+      "high_price": 82100,
       "low_price": 69100,
       "industry": "자동차 신품 부품 제조업",
       "sector": "스마트 액추에이터, 스마트 파워유닛",
@@ -138,17 +138,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": 2.76,
-      "index_multiple_current": 6.5,
+      "index_change_pct": 2.15,
+      "index_multiple_current": 8.97,
       "index_multiple_eligible": true,
       "range_240d": {
-        "high": 79500,
+        "high": 82100,
         "high_date": "2026-12-10",
-        "high_pct": -0.75,
+        "high_pct": -2.8,
         "low": 25900,
         "low_date": "2026-07-21",
-        "low_pct": 204.63,
-        "current": 78900
+        "low_pct": 208.11,
+        "current": 79800
       },
       "daily_20": [
         {
@@ -287,13 +287,23 @@
         {
           "date": "2026-12-10",
           "o": 69300,
-          "h": 79500,
+          "h": 82100,
           "l": 69100,
-          "c": 78900
+          "c": 79800
         }
       ],
-      "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "intraday": {
+        "step_min": 5,
+        "open": 69300,
+        "base": 69300,
+        "prices": [
+          69300,
+          78600,
+          81100,
+          79800,
+          78900
+        ]
+      },
       "togusa_verdict": "weak_bull",
       "theme_leader": true,
       "hugepark_grade": "관찰",
@@ -301,182 +311,288 @@
       "parent_theme": ""
     },
     {
-      "code": "448900",
-      "name": "한국피아이엠",
+      "code": "058610",
+      "name": "에스피지",
       "rank": 2,
-      "trade_amount": 15972000000,
-      "change_pct": null,
-      "close_price": null,
-      "open_price": null,
-      "high_price": null,
-      "low_price": null,
-      "industry": null,
-      "sector": null,
-      "themes": [],
-      "theme_paths": [],
+      "trade_amount": 58745000000,
+      "change_pct": 8.59,
+      "close_price": 111200,
+      "open_price": 108800,
+      "high_price": 115600,
+      "low_price": 108400,
+      "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+      "sector": "소형 Geared Motor",
+      "themes": [
+        "로봇",
+        "휴머노이드 로봇",
+        "전력설비"
+      ],
+      "theme_paths": [
+        {
+          "name": "휴머노이드 로봇",
+          "path": [
+            "로봇",
+            "휴머노이드 로봇"
+          ]
+        },
+        {
+          "name": "전력설비",
+          "path": [
+            "전력설비"
+          ]
+        }
+      ],
       "pick_count": 1,
-      "prev_pick": null,
+      "prev_pick": {
+        "date": "2026-09-15",
+        "rank": 7,
+        "change_pct": 15.51,
+        "trade_amount": 155995000000
+      },
       "bullish_today": false,
       "bullish_streak": 0,
-      "bullish_dates": [],
-      "news": [],
+      "bullish_dates": [
+        "2026-11-24"
+      ],
+      "news": [
+        {
+          "title": "[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록",
+          "url": "https://www.mk.co.kr/news/stock/12228564",
+          "source": "매경",
+          "published_at": "2026-12-08T00:51:46",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "[MK시그널] 에스피지, 로봇용 정밀 감속기 생산 기술력 부각에 주가 상승세... MK시그널 추천 후 상승률 23.27% 기록",
+          "url": "https://www.mk.co.kr/news/stock/12216802",
+          "source": "매경",
+          "published_at": "2026-11-24T00:44:58",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "\"에스피지, 방산에서 미국 빅테크로 고객 기반 확대\"[클릭 e종목]",
+          "url": "https://view.asiae.co.kr/article/2026102116354134989",
+          "source": "아시아경제",
+          "published_at": "2026-10-21T22:15:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "에스피지, 한국형 AI 휴머노이드 ‘카이로스’ 표준 구동모듈에 정밀감속기 적용",
+          "url": "https://www.etoday.co.kr/news/view/2622961",
+          "source": "이투데이",
+          "published_at": "2026-09-08T00:43:00",
+          "causal_chain": "휴머노이드 로봇 구동부 국산화 수요 확대 → 관절 정밀감속기·소형 Geared Motor가 핵심 부품 → 소형 감속기·모터 전문 에스피지가 '카이로스' 표준 구동모듈에 정밀감속기를 직접 공급하며 휴머노이드 로봇 부품 도메인 본질에 부합. 다만 당일 종가는 92,600원(-1.70%)·거래대금 27억원으로 부품 채택 기대가 매수세로 강하게 이어지지는 않아 시장 반응은 제한적.",
+          "macro_event": "한국형 AI 휴머노이드 '카이로스' 표준 구동모듈에 에스피지 정밀감속기 채택",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": "호재"
+        },
+        {
+          "title": "에스피지, 주당 100원 중간배당 결정",
+          "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03266886645577824",
+          "source": "이데일리",
+          "published_at": "2026-09-07T05:37:39",
+          "causal_chain": "휴머노이드 로봇 구동부 국산화 수요 확대 → 관절 정밀감속기·소형 Geared Motor가 핵심 부품 → 소형 감속기·모터 전문 에스피지가 '카이로스' 표준 구동모듈에 정밀감속기를 직접 공급하며 휴머노이드 로봇 부품 도메인 본질에 부합. 다만 당일 종가는 92,600원(-1.70%)·거래대금 27억원으로 부품 채택 기대가 매수세로 강하게 이어지지는 않아 시장 반응은 제한적.",
+          "macro_event": "한국형 AI 휴머노이드 '카이로스' 표준 구동모듈에 에스피지 정밀감속기 채택",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": "공시"
+        }
+      ],
       "fallback": true,
+      "index_change_pct": 2.15,
+      "index_multiple_current": 4.0,
+      "index_multiple_eligible": true,
       "range_240d": {
-        "high": 178400,
-        "high_date": "2026-03-11",
-        "high_pct": -71.8,
-        "low": 32700,
-        "low_date": "2026-11-06",
-        "low_pct": 53.82,
-        "current": 50300
+        "high": 165700,
+        "high_date": "2026-01-29",
+        "high_pct": -32.89,
+        "low": 61000,
+        "low_date": "2026-07-21",
+        "low_pct": 82.3,
+        "current": 111200
       },
       "daily_20": [
         {
-          "date": "2026-10-29",
-          "o": 50100,
-          "h": 50900,
-          "l": 48500,
-          "c": 49800
-        },
-        {
-          "date": "2026-10-30",
-          "o": 47900,
-          "h": 48900,
-          "l": 44000,
-          "c": 44100
-        },
-        {
-          "date": "2026-11-02",
-          "o": 43150,
-          "h": 47750,
-          "l": 43150,
-          "c": 47000
-        },
-        {
-          "date": "2026-11-03",
-          "o": 45550,
-          "h": 45600,
-          "l": 42300,
-          "c": 43900
-        },
-        {
-          "date": "2026-11-04",
-          "o": 43750,
-          "h": 44000,
-          "l": 40450,
-          "c": 43350
-        },
-        {
-          "date": "2026-11-05",
-          "o": 42050,
-          "h": 42800,
-          "l": 37950,
-          "c": 38700
-        },
-        {
-          "date": "2026-11-06",
-          "o": 32850,
-          "h": 38300,
-          "l": 32700,
-          "c": 37400
-        },
-        {
-          "date": "2026-11-09",
-          "o": 35000,
-          "h": 37250,
-          "l": 33350,
-          "c": 33950
-        },
-        {
-          "date": "2026-11-10",
-          "o": 35750,
-          "h": 37400,
-          "l": 35450,
-          "c": 36000
-        },
-        {
-          "date": "2026-11-11",
-          "o": 37550,
-          "h": 40400,
-          "l": 37450,
-          "c": 39900
-        },
-        {
-          "date": "2026-11-12",
-          "o": 39600,
-          "h": 40900,
-          "l": 37600,
-          "c": 38300
-        },
-        {
           "date": "2026-11-13",
-          "o": 39450,
-          "h": 45000,
-          "l": 39450,
-          "c": 43500
+          "o": 67000,
+          "h": 76100,
+          "l": 66400,
+          "c": 71600
         },
         {
           "date": "2026-11-16",
-          "o": 44150,
-          "h": 45200,
-          "l": 41450,
-          "c": 41750
+          "o": 73100,
+          "h": 75300,
+          "l": 69200,
+          "c": 69900
         },
         {
           "date": "2026-11-17",
-          "o": 41050,
-          "h": 43400,
-          "l": 40150,
-          "c": 42100
+          "o": 68300,
+          "h": 70000,
+          "l": 67300,
+          "c": 67500
         },
         {
           "date": "2026-11-18",
-          "o": 41750,
-          "h": 45150,
-          "l": 40650,
-          "c": 43900
+          "o": 68900,
+          "h": 78000,
+          "l": 67900,
+          "c": 77100
         },
         {
           "date": "2026-11-19",
-          "o": 43500,
-          "h": 43950,
-          "l": 41525,
-          "c": 43000
+          "o": 76000,
+          "h": 79700,
+          "l": 72100,
+          "c": 78500
         },
         {
           "date": "2026-11-20",
-          "o": 40700,
-          "h": 41950,
-          "l": 38000,
-          "c": 38350
+          "o": 75400,
+          "h": 79300,
+          "l": 72600,
+          "c": 72800
         },
         {
           "date": "2026-11-23",
-          "o": 36800,
-          "h": 40700,
-          "l": 36800,
-          "c": 40500
+          "o": 70700,
+          "h": 75800,
+          "l": 69700,
+          "c": 74300
         },
         {
           "date": "2026-11-24",
-          "o": 41300,
-          "h": 51300,
-          "l": 41300,
-          "c": 50300
+          "o": 76100,
+          "h": 91700,
+          "l": 76100,
+          "c": 85700
+        },
+        {
+          "date": "2026-11-25",
+          "o": 88700,
+          "h": 93500,
+          "l": 88600,
+          "c": 89100
+        },
+        {
+          "date": "2026-11-26",
+          "o": 90500,
+          "h": 93300,
+          "l": 88100,
+          "c": 91600
+        },
+        {
+          "date": "2026-11-27",
+          "o": 93000,
+          "h": 94600,
+          "l": 89600,
+          "c": 93500
+        },
+        {
+          "date": "2026-11-30",
+          "o": 99500,
+          "h": 100900,
+          "l": 94600,
+          "c": 98700
+        },
+        {
+          "date": "2026-12-01",
+          "o": 97000,
+          "h": 106200,
+          "l": 95600,
+          "c": 101300
+        },
+        {
+          "date": "2026-12-02",
+          "o": 101100,
+          "h": 102600,
+          "l": 95600,
+          "c": 96600
+        },
+        {
+          "date": "2026-12-03",
+          "o": 98300,
+          "h": 99800,
+          "l": 97100,
+          "c": 98900
+        },
+        {
+          "date": "2026-12-04",
+          "o": 98600,
+          "h": 98600,
+          "l": 88600,
+          "c": 90000
+        },
+        {
+          "date": "2026-12-07",
+          "o": 99100,
+          "h": 103500,
+          "l": 95200,
+          "c": 97000
+        },
+        {
+          "date": "2026-12-08",
+          "o": 98500,
+          "h": 102800,
+          "l": 96000,
+          "c": 102400
+        },
+        {
+          "date": "2026-12-09",
+          "o": 100800,
+          "h": 107000,
+          "l": 99400,
+          "c": 102400
         },
         {
           "date": "2026-12-10",
-          "o": 65500,
-          "h": 76100,
-          "l": 65200,
-          "c": 76100
+          "o": 108800,
+          "h": 115600,
+          "l": 108400,
+          "c": 111200
         }
       ],
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
-      "togusa_verdict": "weak_bear",
-      "theme_leader": false,
-      "hugepark_grade": "주의"
+      "credit_reason": "신용거래 제한 종목"
     }
   ]
 }
