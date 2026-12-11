@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T11:15:36.409583",
+  "generated_at": "2026-12-11T11:25:15.305709",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "448900",
       "name": "한국피아이엠",
       "rank": 2,
-      "trade_amount": 97516000000,
-      "change_pct": 23.5,
-      "close_price": 86200,
+      "trade_amount": 99430000000,
+      "change_pct": 24.36,
+      "close_price": 86800,
       "open_price": 68000,
       "high_price": 92000,
       "low_price": 67500,
@@ -72,17 +72,17 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -3.05,
-      "index_multiple_current": -7.7,
+      "index_change_pct": -2.8,
+      "index_multiple_current": -8.7,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 178400,
         "high_date": "2026-03-11",
-        "high_pct": -51.68,
+        "high_pct": -51.35,
         "low": 32700,
         "low_date": "2026-11-06",
-        "low_pct": 163.61,
-        "current": 86200
+        "low_pct": 165.44,
+        "current": 86800
       },
       "daily_20": [
         {
@@ -223,7 +223,34 @@
           "o": 68000,
           "h": 92000,
           "l": 67500,
-          "c": 86200
+          "c": 86800
+        }
+      ],
+      "status_badges": [
+        {
+          "label": "투자주의 근접",
+          "severity": "caution",
+          "source": "predicted",
+          "thresholds": [
+            {
+              "desc": "5일 전(2026-12-04) 대비 +60%↑",
+              "base_price": 54200,
+              "threshold": 86720,
+              "current": 86800,
+              "triggered": true
+            }
+          ],
+          "regulation": "KRX 시장경보 가격 조건 충족 (거래량 미검증, 자체 추정)",
+          "period_start": "2026-12-14",
+          "period_end": "2026-12-15",
+          "start": "2026-12-14",
+          "end": "2026-12-15",
+          "view_date": "2026-12-11",
+          "next_trading_day": "2026-12-14",
+          "next_trading_day_for_predicted": "2026-12-14",
+          "next_trading_day_source": "fallback_homepage",
+          "single_price": false,
+          "effect_badges": []
         }
       ],
       "intraday": {
@@ -257,7 +284,9 @@
           86300,
           85900,
           86000,
-          86200
+          86300,
+          87400,
+          87400
         ]
       },
       "credit_risk": true,
@@ -270,7 +299,7 @@
       "code": "025770",
       "name": "한국정보통신",
       "rank": 3,
-      "trade_amount": 82487000000,
+      "trade_amount": 83236000000,
       "change_pct": 7.05,
       "close_price": 11850,
       "open_price": 11240,
@@ -295,8 +324,8 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -3.05,
-      "index_multiple_current": -2.31,
+      "index_change_pct": -2.8,
+      "index_multiple_current": -2.52,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 16500,
@@ -478,7 +507,11 @@
           11860,
           11800,
           11820,
-          11870
+          11760,
+          11840,
+          11705,
+          11630,
+          11680
         ]
       },
       "togusa_verdict": "weak_bear",
@@ -489,9 +522,9 @@
       "code": "126640",
       "name": "화신정공",
       "rank": 4,
-      "trade_amount": 54904893680,
-      "change_pct": 4.64,
-      "close_price": 3610,
+      "trade_amount": 55104000000,
+      "change_pct": 4.78,
+      "close_price": 3615,
       "open_price": 3480,
       "high_price": 3825,
       "low_price": 3260,
@@ -529,17 +562,17 @@
         "pm320_only": [],
         "cafe_only": []
       },
-      "index_change_pct": -3.05,
-      "index_multiple_current": -1.52,
+      "index_change_pct": -2.8,
+      "index_multiple_current": -1.71,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 7880,
         "high_date": "2026-06-17",
-        "high_pct": -54.19,
+        "high_pct": -54.12,
         "low": 1245,
         "low_date": "2026-01-07",
-        "low_pct": 189.96,
-        "current": 3610
+        "low_pct": 190.36,
+        "current": 3615
       },
       "daily_20": [
         {
@@ -680,7 +713,7 @@
           "o": 3480,
           "h": 3825,
           "l": 3260,
-          "c": 3610
+          "c": 3615
         }
       ],
       "intraday": {
@@ -714,7 +747,9 @@
           3630,
           3590,
           3625,
-          3620
+          3635,
+          3600,
+          3595
         ]
       },
       "togusa_verdict": "neutral",
@@ -727,14 +762,14 @@
       "code": "420610",
       "name": "인텔리빅스",
       "rank": 5,
-      "trade_amount": 22574000000,
+      "trade_amount": 22782000000,
       "change_pct": 31.79,
       "close_price": 10280,
       "open_price": 7700,
       "high_price": 10280,
       "low_price": 7360,
-      "industry": null,
-      "sector": null,
+      "industry": "소프트웨어 개발 및 공급업",
+      "sector": "AI 관제 인프라, AI 관제 플랫폼 등",
       "themes": [
         "신규상장"
       ],
@@ -754,8 +789,37 @@
         "2026-11-12",
         "2026-12-11"
       ],
-      "news": [],
-      "fallback": true,
+      "news": [
+        {
+          "title": "인텔리빅스, 로봇ㆍ드론 AI 두뇌 공급 검토…엔비디아와 VSS 협업도 진행 중",
+          "url": "https://www.etoday.co.kr/news/view/2659435",
+          "source": "이투데이",
+          "published_at": "2026-12-11T01:43:00",
+          "causal_chain": "",
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": false,
+      "index_change_pct": -2.8,
+      "index_multiple_current": -11.35,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 35350,
+        "high_date": "2026-10-30",
+        "high_pct": -70.92,
+        "low": 6260,
+        "low_date": "2026-11-23",
+        "low_pct": 64.22,
+        "current": 10280
+      },
       "daily_20": [
         {
           "date": "2026-11-16",
@@ -898,11 +962,49 @@
           "c": 10280
         }
       ],
+      "intraday": {
+        "step_min": 5,
+        "open": 7700,
+        "base": 7700,
+        "prices": [
+          7700,
+          7440,
+          7490,
+          7360,
+          7500,
+          7450,
+          7450,
+          7570,
+          7600,
+          7600,
+          7650,
+          7630,
+          7670,
+          7820,
+          7760,
+          7720,
+          7790,
+          7790,
+          7790,
+          7980,
+          8420,
+          9770,
+          9840,
+          9830,
+          10050,
+          10280,
+          10280,
+          10280,
+          10280
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "neutral",
       "theme_leader": true,
-      "hugepark_grade": "관찰"
+      "hugepark_grade": "관찰",
+      "causal_chain": "",
+      "parent_theme": ""
     }
   ]
 }
