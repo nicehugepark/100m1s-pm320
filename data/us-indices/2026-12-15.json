@@ -2088,7 +2088,8 @@
             "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
           }
         ]
-      }
+      },
+      "session_open": false
     },
     {
       "name": "S&P500",
@@ -4177,7 +4178,8 @@
             "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
           }
         ]
-      }
+      },
+      "session_open": false
     },
     {
       "name": "DOW",
@@ -6266,7 +6268,8 @@
             "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
           }
         ]
-      }
+      },
+      "session_open": false
     }
   ],
   "news_chips": [
@@ -6292,17 +6295,17 @@
       "impact_high": true
     },
     {
+      "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/2026121492691",
+      "published_ts": 1797285603.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
       "published_ts": 1797283740.0,
-      "impact_high": false
-    },
-    {
-      "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026121596747",
-      "published_ts": 1797282484.0,
       "impact_high": false
     },
     {
@@ -6334,20 +6337,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "d482a2c1e7ce261936d8b23302810d36b065d499614498a6671d6dcd82ed081f",
+  "_article_sig": "ea1ffe2461e83569b00e379c3b184f361a904240e090311a339488d7c52202be",
   "built_at_kst": "2026-12-15T07:00:29.204540+09:00",
   "futures": {
-    "as_of_kst": "2026-12-15T07:00:29.204257+09:00",
+    "as_of_kst": "2026-12-15T07:10:13.785779+09:00",
     "session_open": false,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7079.0,
-        "change_pct": -0.75,
+        "point": 7076.5,
+        "change_pct": -0.79,
         "spark": [
           7099.0,
-          7113.75,
           7111.0,
           7109.0,
           7106.0,
@@ -6386,21 +6388,22 @@
           7077.5,
           7078.75,
           7076.75,
-          7079.0
+          7076.75,
+          7076.5
         ],
         "candle": {
           "o": 7099.0,
           "h": 7197.75,
           "l": 7038.75,
-          "c": 7079.0
+          "c": 7076.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 10.81,
-          "high_change_pct": -10.1
+          "low_change_pct": 10.77,
+          "high_change_pct": -10.13
         },
         "daily_expanded": [
           {
@@ -8408,20 +8411,36 @@
             "o": 7099.0,
             "h": 7197.75,
             "l": 7038.75,
-            "c": 7079.0,
-            "v": 2354117
+            "c": 7076.5,
+            "v": 2358987
           }
         ],
-        "rollover_gaps": []
+        "rollover_gaps": [],
+        "news": {
+          "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
+          "sources": [
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+            }
+          ]
+        }
       },
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26377.0,
-        "change_pct": -0.83,
+        "point": 26367.25,
+        "change_pct": -0.87,
         "spark": [
           26472.0,
-          26555.5,
           26548.0,
           26536.75,
           26512.75,
@@ -8460,21 +8479,22 @@
           26363.75,
           26370.25,
           26365.25,
-          26377.0
+          26374.75,
+          26367.25
         ],
         "candle": {
           "o": 26472.0,
           "h": 26999.5,
           "l": 26179.25,
-          "c": 26377.0
+          "c": 26367.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.99,
-          "high_change_pct": -16.22
+          "low_change_pct": 13.95,
+          "high_change_pct": -16.25
         },
         "daily_expanded": [
           {
@@ -10482,8 +10502,8 @@
             "o": 26472.0,
             "h": 26999.5,
             "l": 26179.25,
-            "c": 26377.0,
-            "v": 589015
+            "c": 26367.25,
+            "v": 591055
           }
         ],
         "rollover_gaps": [
@@ -10505,16 +10525,32 @@
             "to": 26808.0,
             "gap_pct": 6.69
           }
-        ]
+        ],
+        "news": {
+          "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
+          "sources": [
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
+            }
+          ]
+        }
       },
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 49064.0,
-        "change_pct": -0.75,
+        "point": 49068.0,
+        "change_pct": -0.74,
         "spark": [
           49225.0,
-          49256.0,
           49225.0,
           49219.0,
           49212.0,
@@ -10553,20 +10589,21 @@
           49063.0,
           49061.0,
           49054.0,
-          49064.0
+          49058.0,
+          49068.0
         ],
         "candle": {
           "o": 49225.0,
           "h": 49865.0,
           "l": 48882.0,
-          "c": 49064.0
+          "c": 49068.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 8.01,
+          "low_change_pct": 8.02,
           "high_change_pct": -9.96
         },
         "daily_expanded": [
@@ -12575,12 +12612,84 @@
             "o": 49225.0,
             "h": 49865.0,
             "l": 48882.0,
-            "c": 49064.0,
-            "v": 111641
+            "c": 49068.0,
+            "v": 112073
           }
         ],
-        "rollover_gaps": []
+        "rollover_gaps": [],
+        "news": {
+          "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
+          "sources": [
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
+            }
+          ]
+        }
       }
     ]
-  }
+  },
+  "regular_open": false,
+  "_futures_news": {
+    "NASDAQ": {
+      "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
+      "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
+        }
+      ]
+    },
+    "S&P500": {
+      "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
+      "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+        }
+      ]
+    },
+    "DOW": {
+      "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
+      "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
+        }
+      ]
+    }
+  },
+  "intraday_refreshed_kst": "2026-12-15T07:12:28.505189+09:00"
 }
