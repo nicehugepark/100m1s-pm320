@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:45:39.271344",
+  "generated_at": "2026-12-15T09:55:42.246371",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -11,205 +11,914 @@
   },
   "stocks": [
     {
-      "code": "002630",
-      "name": "오리엔트바이오",
-      "rank": 3,
-      "trade_amount": 2324000000,
-      "change_pct": 32.24,
-      "close_price": 1567,
-      "open_price": 1209,
-      "high_price": 1567,
-      "low_price": 1209,
-      "industry": "의약품 제조업",
-      "sector": "의약품 제조",
+      "code": "437730",
+      "name": "삼현",
+      "rank": 2,
+      "trade_amount": 57284000000,
+      "change_pct": 1.2,
+      "close_price": 84200,
+      "open_price": 85000,
+      "high_price": 87700,
+      "low_price": 82100,
+      "industry": "자동차 신품 부품 제조업",
+      "sector": "스마트 액추에이터, 스마트 파워유닛",
       "themes": [
-        "바이오"
+        "전기차",
+        "로봇",
+        "휴머노이드 로봇"
       ],
       "theme_paths": [
         {
-          "name": "바이오",
+          "name": "전기차",
           "path": [
-            "바이오"
+            "전기차"
+          ]
+        },
+        {
+          "name": "휴머노이드 로봇",
+          "path": [
+            "로봇",
+            "휴머노이드 로봇"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-12-10",
+        "rank": 3,
+        "change_pct": 24.51,
+        "trade_amount": 360499000000
+      },
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [
+        "2026-11-11",
+        "2026-12-10"
+      ],
+      "news": [
+        {
+          "title": "삼현, 휴머노이드 양산 기대에 장중 23% 급등 [종목NOW]",
+          "url": "https://www.fnnews.com/news/202612100955363388",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-12-11T10:10:05.792938",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": -0.36,
+      "index_multiple_current": -3.33,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 87700,
+        "high_date": "2026-12-15",
+        "high_pct": -3.99,
+        "low": 25900,
+        "low_date": "2026-07-21",
+        "low_pct": 225.1,
+        "current": 84200
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-18",
+          "o": 46100,
+          "h": 53800,
+          "l": 44600,
+          "c": 53200
+        },
+        {
+          "date": "2026-11-19",
+          "o": 52700,
+          "h": 54000,
+          "l": 49800,
+          "c": 53000
+        },
+        {
+          "date": "2026-11-20",
+          "o": 50900,
+          "h": 55500,
+          "l": 50700,
+          "c": 51300
+        },
+        {
+          "date": "2026-11-23",
+          "o": 49700,
+          "h": 55700,
+          "l": 49200,
+          "c": 54700
+        },
+        {
+          "date": "2026-11-24",
+          "o": 58000,
+          "h": 64800,
+          "l": 57100,
+          "c": 60300
+        },
+        {
+          "date": "2026-11-25",
+          "o": 62300,
+          "h": 64400,
+          "l": 58100,
+          "c": 58400
+        },
+        {
+          "date": "2026-11-26",
+          "o": 60600,
+          "h": 64900,
+          "l": 60000,
+          "c": 61500
+        },
+        {
+          "date": "2026-11-27",
+          "o": 62700,
+          "h": 64500,
+          "l": 59000,
+          "c": 60600
+        },
+        {
+          "date": "2026-11-30",
+          "o": 69200,
+          "h": 74800,
+          "l": 65400,
+          "c": 69400
+        },
+        {
+          "date": "2026-12-01",
+          "o": 68100,
+          "h": 71900,
+          "l": 67400,
+          "c": 69300
+        },
+        {
+          "date": "2026-12-02",
+          "o": 72300,
+          "h": 72300,
+          "l": 65700,
+          "c": 66500
+        },
+        {
+          "date": "2026-12-03",
+          "o": 68700,
+          "h": 70400,
+          "l": 67100,
+          "c": 69000
+        },
+        {
+          "date": "2026-12-04",
+          "o": 69000,
+          "h": 69000,
+          "l": 60200,
+          "c": 61200
+        },
+        {
+          "date": "2026-12-07",
+          "o": 62700,
+          "h": 64600,
+          "l": 59300,
+          "c": 61400
+        },
+        {
+          "date": "2026-12-08",
+          "o": 60700,
+          "h": 61700,
+          "l": 59100,
+          "c": 60700
+        },
+        {
+          "date": "2026-12-09",
+          "o": 63500,
+          "h": 69800,
+          "l": 62000,
+          "c": 66900
+        },
+        {
+          "date": "2026-12-10",
+          "o": 69300,
+          "h": 84800,
+          "l": 69100,
+          "c": 83000
+        },
+        {
+          "date": "2026-12-11",
+          "o": 80500,
+          "h": 84100,
+          "l": 79600,
+          "c": 83000
+        },
+        {
+          "date": "2026-12-14",
+          "o": 82700,
+          "h": 83800,
+          "l": 78300,
+          "c": 83200
+        },
+        {
+          "date": "2026-12-15",
+          "o": 85000,
+          "h": 87700,
+          "l": 82100,
+          "c": 84200
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
+      "code": "058610",
+      "name": "에스피지",
+      "rank": 3,
+      "trade_amount": 54670000000,
+      "change_pct": 6.51,
+      "close_price": 116100,
+      "open_price": 109700,
+      "high_price": 118400,
+      "low_price": 108500,
+      "industry": "전동기, 발전기 및 전기 변환 · 공급 · 제어 장치 제조업",
+      "sector": "소형 Geared Motor",
+      "themes": [
+        "전력설비",
+        "로봇",
+        "휴머노이드 로봇"
+      ],
+      "theme_paths": [
+        {
+          "name": "전력설비",
+          "path": [
+            "전력설비"
+          ]
+        },
+        {
+          "name": "휴머노이드 로봇",
+          "path": [
+            "로봇",
+            "휴머노이드 로봇"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-12-10",
+        "rank": 9,
+        "change_pct": 6.64,
+        "trade_amount": 138250000000
+      },
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [
+        "2026-11-24"
+      ],
+      "news": [
+        {
+          "title": "[MK시그널] 에스피지, 로봇용 정밀감속기 및 액추에이터 양산 가속화 기대감 등에 주가 상승세... MK시그널 추천 후 상승률 35.05% 기록",
+          "url": "https://www.mk.co.kr/news/stock/12228564",
+          "source": "매경",
+          "published_at": "2026-12-08T00:51:46",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "[MK시그널] 에스피지, 로봇용 정밀 감속기 생산 기술력 부각에 주가 상승세... MK시그널 추천 후 상승률 23.27% 기록",
+          "url": "https://www.mk.co.kr/news/stock/12216802",
+          "source": "매경",
+          "published_at": "2026-11-24T00:44:58",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "\"에스피지, 방산에서 미국 빅테크로 고객 기반 확대\"[클릭 e종목]",
+          "url": "https://view.asiae.co.kr/article/2026102116354134989",
+          "source": "아시아경제",
+          "published_at": "2026-10-21T22:15:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "에스피지, 한국형 AI 휴머노이드 ‘카이로스’ 표준 구동모듈에 정밀감속기 적용",
+          "url": "https://www.etoday.co.kr/news/view/2622961",
+          "source": "이투데이",
+          "published_at": "2026-09-08T00:43:00",
+          "causal_chain": "휴머노이드 로봇 구동부 국산화 수요 확대 → 관절 정밀감속기·소형 Geared Motor가 핵심 부품 → 소형 감속기·모터 전문 에스피지가 '카이로스' 표준 구동모듈에 정밀감속기를 직접 공급하며 휴머노이드 로봇 부품 도메인 본질에 부합. 다만 당일 종가는 92,600원(-1.70%)·거래대금 27억원으로 부품 채택 기대가 매수세로 강하게 이어지지는 않아 시장 반응은 제한적.",
+          "macro_event": "한국형 AI 휴머노이드 '카이로스' 표준 구동모듈에 에스피지 정밀감속기 채택",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": "호재"
+        },
+        {
+          "title": "에스피지, 주당 100원 중간배당 결정",
+          "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03266886645577824",
+          "source": "이데일리",
+          "published_at": "2026-09-07T05:37:39",
+          "causal_chain": "휴머노이드 로봇 구동부 국산화 수요 확대 → 관절 정밀감속기·소형 Geared Motor가 핵심 부품 → 소형 감속기·모터 전문 에스피지가 '카이로스' 표준 구동모듈에 정밀감속기를 직접 공급하며 휴머노이드 로봇 부품 도메인 본질에 부합. 다만 당일 종가는 92,600원(-1.70%)·거래대금 27억원으로 부품 채택 기대가 매수세로 강하게 이어지지는 않아 시장 반응은 제한적.",
+          "macro_event": "한국형 AI 휴머노이드 '카이로스' 표준 구동모듈에 에스피지 정밀감속기 채택",
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": 0.4,
+          "newzy_virality": 0.4,
+          "newzy_tradability": null,
+          "newzy_score": 0.4,
+          "newzy_verdict": null,
+          "article_type": "공시"
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": -0.36,
+      "index_multiple_current": -18.08,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 165700,
+        "high_date": "2026-01-29",
+        "high_pct": -29.93,
+        "low": 61000,
+        "low_date": "2026-07-21",
+        "low_pct": 90.33,
+        "current": 116100
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-18",
+          "o": 68900,
+          "h": 78000,
+          "l": 67900,
+          "c": 77100
+        },
+        {
+          "date": "2026-11-19",
+          "o": 76000,
+          "h": 79700,
+          "l": 72100,
+          "c": 78500
+        },
+        {
+          "date": "2026-11-20",
+          "o": 75400,
+          "h": 79300,
+          "l": 72600,
+          "c": 72800
+        },
+        {
+          "date": "2026-11-23",
+          "o": 70700,
+          "h": 75800,
+          "l": 69700,
+          "c": 74300
+        },
+        {
+          "date": "2026-11-24",
+          "o": 76100,
+          "h": 91700,
+          "l": 76100,
+          "c": 85700
+        },
+        {
+          "date": "2026-11-25",
+          "o": 88700,
+          "h": 93500,
+          "l": 88600,
+          "c": 89100
+        },
+        {
+          "date": "2026-11-26",
+          "o": 90500,
+          "h": 93300,
+          "l": 88100,
+          "c": 91600
+        },
+        {
+          "date": "2026-11-27",
+          "o": 93000,
+          "h": 94600,
+          "l": 89600,
+          "c": 93500
+        },
+        {
+          "date": "2026-11-30",
+          "o": 99500,
+          "h": 100900,
+          "l": 94600,
+          "c": 98700
+        },
+        {
+          "date": "2026-12-01",
+          "o": 97000,
+          "h": 106200,
+          "l": 95600,
+          "c": 101300
+        },
+        {
+          "date": "2026-12-02",
+          "o": 101100,
+          "h": 102600,
+          "l": 95600,
+          "c": 96600
+        },
+        {
+          "date": "2026-12-03",
+          "o": 98300,
+          "h": 99800,
+          "l": 97100,
+          "c": 98900
+        },
+        {
+          "date": "2026-12-04",
+          "o": 98600,
+          "h": 98600,
+          "l": 88600,
+          "c": 90000
+        },
+        {
+          "date": "2026-12-07",
+          "o": 99100,
+          "h": 103500,
+          "l": 95200,
+          "c": 97000
+        },
+        {
+          "date": "2026-12-08",
+          "o": 98500,
+          "h": 102800,
+          "l": 96000,
+          "c": 102400
+        },
+        {
+          "date": "2026-12-09",
+          "o": 100800,
+          "h": 107000,
+          "l": 99400,
+          "c": 102400
+        },
+        {
+          "date": "2026-12-10",
+          "o": 108800,
+          "h": 115600,
+          "l": 105500,
+          "c": 110400
+        },
+        {
+          "date": "2026-12-11",
+          "o": 107800,
+          "h": 114800,
+          "l": 107100,
+          "c": 111500
+        },
+        {
+          "date": "2026-12-14",
+          "o": 112800,
+          "h": 113700,
+          "l": 104200,
+          "c": 109000
+        },
+        {
+          "date": "2026-12-15",
+          "o": 109700,
+          "h": 118400,
+          "l": 108500,
+          "c": 116100
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
+      "code": "420610",
+      "name": "인텔리빅스",
+      "rank": 4,
+      "trade_amount": 50998000000,
+      "change_pct": 20.62,
+      "close_price": 12930,
+      "open_price": 10740,
+      "high_price": 13350,
+      "low_price": 10610,
+      "industry": "소프트웨어 개발 및 공급업",
+      "sector": "AI 관제 인프라, AI 관제 플랫폼 등",
+      "themes": [
+        "신규상장"
+      ],
+      "theme_paths": [
+        {
+          "name": "신규상장",
+          "path": [
+            "신규상장"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-12-11",
+        "rank": 8,
+        "change_pct": 31.79,
+        "trade_amount": 23746000000
+      },
+      "bullish_today": true,
+      "bullish_streak": 1,
+      "bullish_dates": [
+        "2026-11-12",
+        "2026-12-11",
+        "2026-12-15"
+      ],
+      "news": [
+        {
+          "title": "[급등락주 짚어보기] AI로봇·소프트웨어 인텔리빅스·이스트에이드 '上'…제테마 '下'",
+          "url": "https://www.etoday.co.kr/news/view/2659958",
+          "source": "이투데이",
+          "published_at": "2026-12-11T07:18:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "인텔리빅스, 로봇ㆍ드론 AI 두뇌 공급 검토…엔비디아와 VSS 협업도 진행 중",
+          "url": "https://www.etoday.co.kr/news/view/2659435",
+          "source": "이투데이",
+          "published_at": "2026-12-11T01:43:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": -0.36,
+      "index_multiple_current": -57.28,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 35350,
+        "high_date": "2026-10-30",
+        "high_pct": -63.42,
+        "low": 6260,
+        "low_date": "2026-11-23",
+        "low_pct": 106.55,
+        "current": 12930
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-18",
+          "o": 8100,
+          "h": 8290,
+          "l": 7060,
+          "c": 7750
+        },
+        {
+          "date": "2026-11-19",
+          "o": 7860,
+          "h": 8150,
+          "l": 7210,
+          "c": 7610
+        },
+        {
+          "date": "2026-11-20",
+          "o": 7340,
+          "h": 7340,
+          "l": 6440,
+          "c": 6480
+        },
+        {
+          "date": "2026-11-23",
+          "o": 6320,
+          "h": 7350,
+          "l": 6260,
+          "c": 6970
+        },
+        {
+          "date": "2026-11-24",
+          "o": 7200,
+          "h": 7350,
+          "l": 6640,
+          "c": 6720
+        },
+        {
+          "date": "2026-11-25",
+          "o": 6700,
+          "h": 7400,
+          "l": 6330,
+          "c": 6350
+        },
+        {
+          "date": "2026-11-26",
+          "o": 6690,
+          "h": 7080,
+          "l": 6360,
+          "c": 6730
+        },
+        {
+          "date": "2026-11-27",
+          "o": 6810,
+          "h": 7300,
+          "l": 6720,
+          "c": 7000
+        },
+        {
+          "date": "2026-11-30",
+          "o": 7260,
+          "h": 8100,
+          "l": 7190,
+          "c": 8070
+        },
+        {
+          "date": "2026-12-01",
+          "o": 8080,
+          "h": 9000,
+          "l": 7870,
+          "c": 8050
+        },
+        {
+          "date": "2026-12-02",
+          "o": 8100,
+          "h": 8490,
+          "l": 7730,
+          "c": 7810
+        },
+        {
+          "date": "2026-12-03",
+          "o": 7960,
+          "h": 8670,
+          "l": 7790,
+          "c": 8360
+        },
+        {
+          "date": "2026-12-04",
+          "o": 8500,
+          "h": 8920,
+          "l": 7500,
+          "c": 7620
+        },
+        {
+          "date": "2026-12-07",
+          "o": 7780,
+          "h": 8400,
+          "l": 7250,
+          "c": 8100
+        },
+        {
+          "date": "2026-12-08",
+          "o": 7940,
+          "h": 8330,
+          "l": 7250,
+          "c": 8130
+        },
+        {
+          "date": "2026-12-09",
+          "o": 8150,
+          "h": 8150,
+          "l": 7680,
+          "c": 7750
+        },
+        {
+          "date": "2026-12-10",
+          "o": 7880,
+          "h": 8130,
+          "l": 7600,
+          "c": 7800
+        },
+        {
+          "date": "2026-12-11",
+          "o": 7700,
+          "h": 10280,
+          "l": 7360,
+          "c": 10280
+        },
+        {
+          "date": "2026-12-14",
+          "o": 11100,
+          "h": 11500,
+          "l": 10100,
+          "c": 10720
+        },
+        {
+          "date": "2026-12-15",
+          "o": 10740,
+          "h": 13350,
+          "l": 10610,
+          "c": 12930
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
+      "code": "498150",
+      "name": "엠비디",
+      "rank": 5,
+      "trade_amount": 10368000000,
+      "change_pct": 28.53,
+      "close_price": 3965,
+      "open_price": 3075,
+      "high_price": 3965,
+      "low_price": 3065,
+      "industry": "의료용 기기 제조업",
+      "sector": "3D 세포배양 플랫폼 및 서비스",
+      "themes": [
+        "신규상장"
+      ],
+      "theme_paths": [
+        {
+          "name": "신규상장",
+          "path": [
+            "신규상장"
           ]
         }
       ],
       "pick_count": 1,
       "prev_pick": null,
       "bullish_today": true,
-      "bullish_streak": 1,
+      "bullish_streak": 2,
       "bullish_dates": [
+        "2026-12-14",
         "2026-12-15"
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.53,
-      "index_multiple_current": -21.07,
+      "index_change_pct": -0.36,
+      "index_multiple_current": -79.25,
       "index_multiple_eligible": false,
       "range_240d": {
-        "high": 3461,
-        "high_date": "2026-02-13",
-        "high_pct": -54.72,
-        "low": 1064,
-        "low_date": "2026-11-23",
-        "low_pct": 47.27,
-        "current": 1567
+        "high": 6700,
+        "high_date": "2026-11-24",
+        "high_pct": -40.82,
+        "low": 2700,
+        "low_date": "2026-12-11",
+        "low_pct": 46.85,
+        "current": 3965
       },
       "daily_20": [
         {
-          "date": "2026-11-18",
-          "o": 1188,
-          "h": 1263,
-          "l": 1074,
-          "c": 1193
-        },
-        {
-          "date": "2026-11-19",
-          "o": 1162,
-          "h": 1265,
-          "l": 1132,
-          "c": 1163
-        },
-        {
-          "date": "2026-11-20",
-          "o": 1178,
-          "h": 1200,
-          "l": 1133,
-          "c": 1173
-        },
-        {
-          "date": "2026-11-23",
-          "o": 1064,
-          "h": 1159,
-          "l": 1064,
-          "c": 1122
-        },
-        {
           "date": "2026-11-24",
-          "o": 1110,
-          "h": 1200,
-          "l": 1091,
-          "c": 1133
+          "o": 5930,
+          "h": 6700,
+          "l": 4200,
+          "c": 4200
         },
         {
           "date": "2026-11-25",
-          "o": 1122,
-          "h": 1151,
-          "l": 1101,
-          "c": 1122
+          "o": 4480,
+          "h": 4650,
+          "l": 3730,
+          "c": 3815
         },
         {
           "date": "2026-11-26",
-          "o": 1132,
-          "h": 1237,
-          "l": 1122,
-          "c": 1155
+          "o": 3990,
+          "h": 4160,
+          "l": 3695,
+          "c": 3735
         },
         {
           "date": "2026-11-27",
-          "o": 1150,
-          "h": 1155,
-          "l": 1087,
-          "c": 1142
+          "o": 3795,
+          "h": 4170,
+          "l": 3705,
+          "c": 3850
         },
         {
           "date": "2026-11-30",
-          "o": 1143,
-          "h": 1240,
-          "l": 1130,
-          "c": 1170
+          "o": 3900,
+          "h": 3950,
+          "l": 3720,
+          "c": 3775
         },
         {
           "date": "2026-12-01",
-          "o": 1190,
-          "h": 1249,
-          "l": 1139,
-          "c": 1213
+          "o": 3795,
+          "h": 4080,
+          "l": 3710,
+          "c": 3850
         },
         {
           "date": "2026-12-02",
-          "o": 1238,
-          "h": 1238,
-          "l": 1182,
-          "c": 1202
+          "o": 3860,
+          "h": 3965,
+          "l": 3720,
+          "c": 3740
         },
         {
           "date": "2026-12-03",
-          "o": 1220,
-          "h": 1220,
-          "l": 1133,
-          "c": 1202
+          "o": 3775,
+          "h": 3970,
+          "l": 3695,
+          "c": 3790
         },
         {
           "date": "2026-12-04",
-          "o": 1199,
-          "h": 1199,
-          "l": 1093,
-          "c": 1135
+          "o": 3810,
+          "h": 3850,
+          "l": 3185,
+          "c": 3250
         },
         {
           "date": "2026-12-07",
-          "o": 1103,
-          "h": 1162,
-          "l": 1071,
-          "c": 1116
+          "o": 3350,
+          "h": 3350,
+          "l": 2900,
+          "c": 3030
         },
         {
           "date": "2026-12-08",
-          "o": 1149,
-          "h": 1149,
-          "l": 1106,
-          "c": 1136
+          "o": 2950,
+          "h": 3030,
+          "l": 2865,
+          "c": 3000
         },
         {
           "date": "2026-12-09",
-          "o": 1135,
-          "h": 1151,
-          "l": 1114,
-          "c": 1128
+          "o": 3020,
+          "h": 3050,
+          "l": 2900,
+          "c": 2945
         },
         {
           "date": "2026-12-10",
-          "o": 1140,
-          "h": 1157,
-          "l": 1121,
-          "c": 1141
+          "o": 3000,
+          "h": 3045,
+          "l": 2860,
+          "c": 2940
         },
         {
           "date": "2026-12-11",
-          "o": 1125,
-          "h": 1179,
-          "l": 1117,
-          "c": 1146
+          "o": 2815,
+          "h": 2855,
+          "l": 2700,
+          "c": 2760
         },
         {
           "date": "2026-12-14",
-          "o": 1125,
-          "h": 1234,
-          "l": 1125,
-          "c": 1185
+          "o": 2760,
+          "h": 3200,
+          "l": 2755,
+          "c": 3085
         },
         {
           "date": "2026-12-15",
-          "o": 1209,
-          "h": 1567,
-          "l": 1209,
-          "c": 1567
+          "o": 3075,
+          "h": 3965,
+          "l": 3065,
+          "c": 3965
         }
       ],
       "intraday": {
         "step_min": 5,
-        "open": 1209,
-        "base": 1209,
+        "open": 3075,
+        "base": 3075,
         "prices": [
-          1209,
-          1528,
-          1463,
-          1433,
-          1455,
-          1567,
-          1567,
-          1567,
-          1567
+          3075,
+          3505,
+          3575,
+          3750,
+          3805,
+          3812,
+          3945,
+          3965,
+          3955,
+          3965,
+          3965
         ]
       },
       "credit_risk": true,
@@ -219,10 +928,34 @@
       "hugepark_grade": "관찰"
     },
     {
+      "code": "053580",
+      "name": "웹케시",
+      "rank": 6,
+      "trade_amount": 9342000000,
+      "change_pct": null,
+      "close_price": null,
+      "open_price": null,
+      "high_price": null,
+      "low_price": null,
+      "industry": null,
+      "sector": null,
+      "themes": [],
+      "theme_paths": [],
+      "pick_count": 1,
+      "prev_pick": null,
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [],
+      "news": [],
+      "fallback": true,
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
       "code": "000700",
       "name": "유수홀딩스",
-      "rank": 4,
-      "trade_amount": 235000000,
+      "rank": 8,
+      "trade_amount": 257000000,
       "change_pct": 29.91,
       "close_price": 10640,
       "open_price": 10640,
@@ -261,8 +994,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -1.53,
-      "index_multiple_current": -19.55,
+      "index_change_pct": -2.13,
+      "index_multiple_current": -14.04,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 10640,
@@ -447,6 +1180,7 @@
         "open": 10640,
         "base": 10640,
         "prices": [
+          10640,
           10640,
           10640,
           10640,
