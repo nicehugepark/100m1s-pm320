@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:16:22.677980",
+  "generated_at": "2026-12-15T11:25:31.734037",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "058610",
       "name": "에스피지",
       "rank": 3,
-      "trade_amount": 81010000000,
-      "change_pct": 5.05,
-      "close_price": 114500,
+      "trade_amount": 82382000000,
+      "change_pct": 6.15,
+      "close_price": 115700,
       "open_price": 109700,
       "high_price": 118400,
       "low_price": 108500,
@@ -137,17 +137,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.5,
-      "index_multiple_current": -3.37,
+      "index_change_pct": -1.26,
+      "index_multiple_current": -4.88,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 165700,
         "high_date": "2026-01-29",
-        "high_pct": -30.9,
+        "high_pct": -30.18,
         "low": 61000,
         "low_date": "2026-07-21",
-        "low_pct": 87.7,
-        "current": 114500
+        "low_pct": 89.67,
+        "current": 115700
       },
       "daily_20": [
         {
@@ -288,7 +288,7 @@
           "o": 109700,
           "h": 118400,
           "l": 108500,
-          "c": 114500
+          "c": 115700
         }
       ],
       "intraday": {
@@ -322,7 +322,9 @@
           114300,
           114500,
           114700,
-          114500
+          114400,
+          115500,
+          115700
         ]
       },
       "togusa_verdict": "strong_bull",
@@ -333,9 +335,9 @@
       "code": "437730",
       "name": "삼현",
       "rank": 4,
-      "trade_amount": 78334000000,
-      "change_pct": 0.24,
-      "close_price": 83400,
+      "trade_amount": 79406000000,
+      "change_pct": 1.08,
+      "close_price": 84100,
       "open_price": 85000,
       "high_price": 87700,
       "low_price": 82100,
@@ -393,17 +395,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.5,
-      "index_multiple_current": -0.16,
+      "index_change_pct": -1.26,
+      "index_multiple_current": -0.86,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 87700,
         "high_date": "2026-12-15",
-        "high_pct": -4.9,
+        "high_pct": -4.1,
         "low": 25900,
         "low_date": "2026-07-21",
-        "low_pct": 222.01,
-        "current": 83400
+        "low_pct": 224.71,
+        "current": 84100
       },
       "daily_20": [
         {
@@ -544,7 +546,7 @@
           "o": 85000,
           "h": 87700,
           "l": 82100,
-          "c": 83400
+          "c": 84100
         }
       ],
       "intraday": {
@@ -578,7 +580,9 @@
           83000,
           83200,
           83400,
-          83300
+          83600,
+          83900,
+          84100
         ]
       },
       "credit_risk": true,
@@ -593,9 +597,9 @@
       "code": "420610",
       "name": "인텔리빅스",
       "rank": 5,
-      "trade_amount": 76525000000,
-      "change_pct": 21.27,
-      "close_price": 13000,
+      "trade_amount": 77120000000,
+      "change_pct": 22.39,
+      "close_price": 13120,
       "open_price": 10740,
       "high_price": 13740,
       "low_price": 10610,
@@ -661,17 +665,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.5,
-      "index_multiple_current": -14.18,
+      "index_change_pct": -1.26,
+      "index_multiple_current": -17.77,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 35350,
         "high_date": "2026-10-30",
-        "high_pct": -63.22,
+        "high_pct": -62.89,
         "low": 6260,
         "low_date": "2026-11-23",
-        "low_pct": 107.67,
-        "current": 13000
+        "low_pct": 109.58,
+        "current": 13120
       },
       "daily_20": [
         {
@@ -812,7 +816,34 @@
           "o": 10740,
           "h": 13740,
           "l": 10610,
-          "c": 13000
+          "c": 13120
+        }
+      ],
+      "status_badges": [
+        {
+          "label": "투자주의 근접",
+          "severity": "caution",
+          "source": "predicted",
+          "thresholds": [
+            {
+              "desc": "5일 전(2026-12-08) 대비 +60%↑",
+              "base_price": 8130,
+              "threshold": 13008,
+              "current": 13120,
+              "triggered": true
+            }
+          ],
+          "regulation": "KRX 시장경보 가격 조건 충족 (거래량 미검증, 자체 추정)",
+          "period_start": "2026-12-16",
+          "period_end": "2026-12-17",
+          "start": "2026-12-16",
+          "end": "2026-12-17",
+          "view_date": "2026-12-15",
+          "next_trading_day": "2026-12-16",
+          "next_trading_day_for_predicted": "2026-12-16",
+          "next_trading_day_source": "fallback_homepage",
+          "single_price": false,
+          "effect_badges": []
         }
       ],
       "intraday": {
@@ -846,7 +877,9 @@
           12950,
           13070,
           12950,
-          13000
+          13080,
+          13130,
+          13160
         ]
       },
       "credit_risk": true,
@@ -861,9 +894,9 @@
       "code": "471800",
       "name": "에이엘로봇",
       "rank": 7,
-      "trade_amount": 52680000000,
-      "change_pct": 7.84,
-      "close_price": 22000,
+      "trade_amount": 53371000000,
+      "change_pct": 8.58,
+      "close_price": 22150,
       "open_price": 20900,
       "high_price": 23550,
       "low_price": 19700,
@@ -899,17 +932,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.5,
-      "index_multiple_current": -5.23,
+      "index_change_pct": -1.26,
+      "index_multiple_current": -6.81,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 23550,
         "high_date": "2026-12-15",
-        "high_pct": -6.58,
+        "high_pct": -5.94,
         "low": 9110,
         "low_date": "2026-11-26",
-        "low_pct": 141.49,
-        "current": 22000
+        "low_pct": 143.14,
+        "current": 22150
       },
       "daily_20": [
         {
@@ -1050,7 +1083,7 @@
           "o": 20900,
           "h": 23550,
           "l": 19700,
-          "c": 22000
+          "c": 22150
         }
       ],
       "intraday": {
@@ -1084,7 +1117,9 @@
           22550,
           21900,
           21800,
-          21850
+          21750,
+          22200,
+          22150
         ]
       },
       "credit_risk": true,
@@ -1099,7 +1134,7 @@
       "code": "000700",
       "name": "유수홀딩스",
       "rank": 9,
-      "trade_amount": 372000000,
+      "trade_amount": 375000000,
       "change_pct": 29.91,
       "close_price": 10640,
       "open_price": 10640,
@@ -1138,8 +1173,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -3.48,
-      "index_multiple_current": -8.59,
+      "index_change_pct": -3.19,
+      "index_multiple_current": -9.38,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 10640,
@@ -1324,6 +1359,7 @@
         "open": 10640,
         "base": 10640,
         "prices": [
+          10640,
           10640,
           10640,
           10640,
