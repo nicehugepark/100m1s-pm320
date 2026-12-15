@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T11:35:45.552916",
+  "generated_at": "2026-12-15T11:45:19.332544",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "058610",
       "name": "에스피지",
       "rank": 3,
-      "trade_amount": 83849000000,
-      "change_pct": 6.42,
-      "close_price": 116000,
+      "trade_amount": 84832000000,
+      "change_pct": 6.24,
+      "close_price": 115800,
       "open_price": 109700,
       "high_price": 118400,
       "low_price": 108500,
@@ -137,17 +137,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.18,
-      "index_multiple_current": -5.44,
+      "index_change_pct": -1.32,
+      "index_multiple_current": -4.73,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 165700,
         "high_date": "2026-01-29",
-        "high_pct": -29.99,
+        "high_pct": -30.11,
         "low": 61000,
         "low_date": "2026-07-21",
-        "low_pct": 90.16,
-        "current": 116000
+        "low_pct": 89.84,
+        "current": 115800
       },
       "daily_20": [
         {
@@ -288,7 +288,7 @@
           "o": 109700,
           "h": 118400,
           "l": 108500,
-          "c": 116000
+          "c": 115800
         }
       ],
       "intraday": {
@@ -326,7 +326,9 @@
           115500,
           115800,
           116200,
-          116200
+          115800,
+          115800,
+          115800
         ]
       },
       "togusa_verdict": "strong_bull",
@@ -337,9 +339,9 @@
       "code": "437730",
       "name": "삼현",
       "rank": 4,
-      "trade_amount": 80004000000,
-      "change_pct": 0.6,
-      "close_price": 83700,
+      "trade_amount": 80558000000,
+      "change_pct": 0.24,
+      "close_price": 83400,
       "open_price": 85000,
       "high_price": 87700,
       "low_price": 82100,
@@ -397,17 +399,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.18,
-      "index_multiple_current": -0.51,
+      "index_change_pct": -1.32,
+      "index_multiple_current": -0.18,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 87700,
         "high_date": "2026-12-15",
-        "high_pct": -4.56,
+        "high_pct": -4.9,
         "low": 25900,
         "low_date": "2026-07-21",
-        "low_pct": 223.17,
-        "current": 83700
+        "low_pct": 222.01,
+        "current": 83400
       },
       "daily_20": [
         {
@@ -548,7 +550,7 @@
           "o": 85000,
           "h": 87700,
           "l": 82100,
-          "c": 83700
+          "c": 83400
         }
       ],
       "intraday": {
@@ -586,7 +588,9 @@
           83900,
           84000,
           83900,
-          83800
+          83700,
+          83400,
+          83400
         ]
       },
       "credit_risk": true,
@@ -601,9 +605,9 @@
       "code": "420610",
       "name": "인텔리빅스",
       "rank": 5,
-      "trade_amount": 77664000000,
-      "change_pct": 21.27,
-      "close_price": 13000,
+      "trade_amount": 78093000000,
+      "change_pct": 21.46,
+      "close_price": 13020,
       "open_price": 10740,
       "high_price": 13740,
       "low_price": 10610,
@@ -669,17 +673,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.18,
-      "index_multiple_current": -18.03,
+      "index_change_pct": -1.32,
+      "index_multiple_current": -16.26,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 35350,
         "high_date": "2026-10-30",
-        "high_pct": -63.22,
+        "high_pct": -63.17,
         "low": 6260,
         "low_date": "2026-11-23",
-        "low_pct": 107.67,
-        "current": 13000
+        "low_pct": 107.99,
+        "current": 13020
       },
       "daily_20": [
         {
@@ -820,7 +824,34 @@
           "o": 10740,
           "h": 13740,
           "l": 10610,
-          "c": 13000
+          "c": 13020
+        }
+      ],
+      "status_badges": [
+        {
+          "label": "투자주의 근접",
+          "severity": "caution",
+          "source": "predicted",
+          "thresholds": [
+            {
+              "desc": "5일 전(2026-12-08) 대비 +60%↑",
+              "base_price": 8130,
+              "threshold": 13008,
+              "current": 13020,
+              "triggered": true
+            }
+          ],
+          "regulation": "KRX 시장경보 가격 조건 충족 (거래량 미검증, 자체 추정)",
+          "period_start": "2026-12-16",
+          "period_end": "2026-12-17",
+          "start": "2026-12-16",
+          "end": "2026-12-17",
+          "view_date": "2026-12-15",
+          "next_trading_day": "2026-12-16",
+          "next_trading_day_for_predicted": "2026-12-16",
+          "next_trading_day_source": "fallback_homepage",
+          "single_price": false,
+          "effect_badges": []
         }
       ],
       "intraday": {
@@ -858,7 +889,9 @@
           13130,
           13100,
           12970,
-          13040
+          12950,
+          13020,
+          13030
         ]
       },
       "credit_risk": true,
@@ -873,9 +906,9 @@
       "code": "471800",
       "name": "에이엘로봇",
       "rank": 7,
-      "trade_amount": 54073000000,
-      "change_pct": 8.33,
-      "close_price": 22100,
+      "trade_amount": 54700000000,
+      "change_pct": 7.84,
+      "close_price": 22000,
       "open_price": 20900,
       "high_price": 23550,
       "low_price": 19700,
@@ -911,17 +944,17 @@
       ],
       "news": [],
       "fallback": true,
-      "index_change_pct": -1.18,
-      "index_multiple_current": -7.06,
+      "index_change_pct": -1.32,
+      "index_multiple_current": -5.94,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 23550,
         "high_date": "2026-12-15",
-        "high_pct": -6.16,
+        "high_pct": -6.58,
         "low": 9110,
         "low_date": "2026-11-26",
-        "low_pct": 142.59,
-        "current": 22100
+        "low_pct": 141.49,
+        "current": 22000
       },
       "daily_20": [
         {
@@ -1062,7 +1095,7 @@
           "o": 20900,
           "h": 23550,
           "l": 19700,
-          "c": 22100
+          "c": 22000
         }
       ],
       "intraday": {
@@ -1100,7 +1133,9 @@
           22200,
           21950,
           22000,
-          22150
+          22200,
+          22050,
+          22050
         ]
       },
       "credit_risk": true,
@@ -1112,10 +1147,299 @@
       "parent_theme": ""
     },
     {
+      "code": "218410",
+      "name": "RFHIC",
+      "rank": 8,
+      "trade_amount": 50412000000,
+      "change_pct": -0.27,
+      "close_price": 73100,
+      "open_price": 72900,
+      "high_price": 73200,
+      "low_price": 72800,
+      "industry": "통신 및 방송 장비 제조업",
+      "sector": "GaN 트랜지스터",
+      "themes": [
+        "방산",
+        "실적",
+        "통신장비"
+      ],
+      "theme_paths": [
+        {
+          "name": "방산",
+          "path": [
+            "방산"
+          ]
+        },
+        {
+          "name": "실적",
+          "path": [
+            "실적"
+          ]
+        },
+        {
+          "name": "통신장비",
+          "path": [
+            "통신장비"
+          ]
+        }
+      ],
+      "pick_count": 1,
+      "prev_pick": {
+        "date": "2026-09-16",
+        "rank": 17,
+        "change_pct": 5.51,
+        "trade_amount": 52426000000
+      },
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [
+        "2026-11-09"
+      ],
+      "news": [
+        {
+          "title": "iM증권 “스페이스X, 美 전국 5G망 구축 구체화…RFHIC·케이엠더블유 등 국내 통신장비 수혜 기대”",
+          "url": "https://www.etoday.co.kr/news/view/2648376",
+          "source": "이투데이",
+          "published_at": "2026-11-15T22:55:00",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "신한證 “RFHIC, 2~3년 고성장 담보…주가가 실적 따라갈 것”",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/10/28/MPKT7UUE3RE43EG6EN3CIJMOME/",
+          "source": "조선비즈",
+          "published_at": "2026-10-28T00:07:20",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "RFHIC, 방산 타고 영업익 3배 '껑충'…“주가 조정은 매수 기회”-유진",
+          "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02755206645617512",
+          "source": "이데일리",
+          "published_at": "2026-10-27T22:50:28",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "RFHIC, 3분기 영업이익 217억원…전년比 194%↑",
+          "url": "https://view.asiae.co.kr/article/2026102713340686771",
+          "source": "아시아경제",
+          "published_at": "2026-10-27T04:34:06",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        },
+        {
+          "title": "DN오토모티브·해성디에스·RFHIC[하나證 주간추천주]",
+          "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=01712166645584056",
+          "source": "이데일리",
+          "published_at": "2026-09-25T22:00:04",
+          "causal_chain": null,
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": true,
+      "index_change_pct": -1.32,
+      "index_multiple_current": 0.2,
+      "index_multiple_eligible": false,
+      "range_240d": {
+        "high": 126900,
+        "high_date": "2026-05-12",
+        "high_pct": -42.4,
+        "low": 32050,
+        "low_date": "2025-12-30",
+        "low_pct": 128.08,
+        "current": 73100
+      },
+      "daily_20": [
+        {
+          "date": "2026-11-18",
+          "o": 58400,
+          "h": 59100,
+          "l": 53700,
+          "c": 56800
+        },
+        {
+          "date": "2026-11-19",
+          "o": 56400,
+          "h": 57200,
+          "l": 53300,
+          "c": 56600
+        },
+        {
+          "date": "2026-11-20",
+          "o": 54000,
+          "h": 55200,
+          "l": 51000,
+          "c": 51600
+        },
+        {
+          "date": "2026-11-23",
+          "o": 50900,
+          "h": 58900,
+          "l": 50300,
+          "c": 57700
+        },
+        {
+          "date": "2026-11-24",
+          "o": 59500,
+          "h": 60100,
+          "l": 54700,
+          "c": 55400
+        },
+        {
+          "date": "2026-11-25",
+          "o": 55300,
+          "h": 56300,
+          "l": 51500,
+          "c": 52100
+        },
+        {
+          "date": "2026-11-26",
+          "o": 57800,
+          "h": 61800,
+          "l": 56400,
+          "c": 61200
+        },
+        {
+          "date": "2026-11-27",
+          "o": 62500,
+          "h": 66600,
+          "l": 60500,
+          "c": 66400
+        },
+        {
+          "date": "2026-11-30",
+          "o": 68000,
+          "h": 73500,
+          "l": 67400,
+          "c": 72700
+        },
+        {
+          "date": "2026-12-01",
+          "o": 71700,
+          "h": 74300,
+          "l": 70300,
+          "c": 71800
+        },
+        {
+          "date": "2026-12-02",
+          "o": 71200,
+          "h": 72800,
+          "l": 67700,
+          "c": 67900
+        },
+        {
+          "date": "2026-12-03",
+          "o": 70900,
+          "h": 76400,
+          "l": 70200,
+          "c": 74300
+        },
+        {
+          "date": "2026-12-04",
+          "o": 74900,
+          "h": 76000,
+          "l": 64400,
+          "c": 66200
+        },
+        {
+          "date": "2026-12-07",
+          "o": 67400,
+          "h": 68400,
+          "l": 64500,
+          "c": 66200
+        },
+        {
+          "date": "2026-12-08",
+          "o": 63300,
+          "h": 74800,
+          "l": 62500,
+          "c": 74500
+        },
+        {
+          "date": "2026-12-09",
+          "o": 72200,
+          "h": 72200,
+          "l": 66500,
+          "c": 66600
+        },
+        {
+          "date": "2026-12-10",
+          "o": 69800,
+          "h": 70900,
+          "l": 66600,
+          "c": 67400
+        },
+        {
+          "date": "2026-12-11",
+          "o": 63600,
+          "h": 72100,
+          "l": 63100,
+          "c": 71300
+        },
+        {
+          "date": "2026-12-14",
+          "o": 72500,
+          "h": 75100,
+          "l": 68600,
+          "c": 73300
+        },
+        {
+          "date": "2026-12-15",
+          "o": 72900,
+          "h": 73200,
+          "l": 72800,
+          "c": 73100
+        }
+      ],
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
       "code": "000700",
       "name": "유수홀딩스",
-      "rank": 9,
-      "trade_amount": 375000000,
+      "rank": 10,
+      "trade_amount": 381000000,
       "change_pct": 29.91,
       "close_price": 10640,
       "open_price": 10640,
@@ -1170,8 +1494,8 @@
         }
       ],
       "fallback": false,
-      "index_change_pct": -2.96,
-      "index_multiple_current": -10.1,
+      "index_change_pct": -3.16,
+      "index_multiple_current": -9.47,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 10640,
@@ -1356,6 +1680,7 @@
         "open": 10640,
         "base": 10640,
         "prices": [
+          10640,
           10640,
           10640,
           10640,
