@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews",
+      "published_ts": 1797388680.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews",
@@ -6316,13 +6323,6 @@
       "impact_high": false
     },
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612162980i",
-      "published_ts": 1797383574.0,
-      "impact_high": false
-    },
-    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/china/as-trump-and-xi-draw-closer-the-u-s-and-china-are-drifting-farther-apart-17af0887?mod=rss_worldnews",
@@ -6344,20 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "3a7440005ef476fef943091c47a5f7ad7eea2cee5947d6b097c503eede315786",
+  "_article_sig": "bb0501a6dc771c073c17db8685cbf3553a58b7c632b620dbffa1c4982002d904",
   "built_at_kst": "2026-12-16T07:03:11.165283+09:00",
   "futures": {
-    "as_of_kst": "2026-12-16T11:30:03.925479+09:00",
+    "as_of_kst": "2026-12-16T11:40:05.484077+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 6943.25,
-        "change_pct": -0.24,
+        "point": 6946.25,
+        "change_pct": -0.19,
         "spark": [
           6968.0,
-          6965.75,
           6964.0,
           6963.75,
           6957.5,
@@ -6396,21 +6395,22 @@
           6933.5,
           6943.5,
           6941.5,
-          6943.25
+          6941.25,
+          6946.25
         ],
         "candle": {
           "o": 6968.0,
           "h": 6980.75,
           "l": 6922.25,
-          "c": 6943.25
+          "c": 6941.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 8.69,
-          "high_change_pct": -11.82
+          "low_change_pct": 8.65,
+          "high_change_pct": -11.85
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 6968.0,
             "h": 6980.75,
             "l": 6922.25,
-            "c": 6943.25,
-            "v": 74328
+            "c": 6941.0,
+            "v": 78011
           }
         ],
         "rollover_gaps": [],
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 25973.5,
-        "change_pct": -0.16,
+        "point": 25950.0,
+        "change_pct": -0.25,
         "spark": [
           26067.5,
-          26056.5,
-          26042.0,
           26044.5,
           26019.5,
           25978.25,
@@ -8494,22 +8492,24 @@
           25929.0,
           25907.25,
           25971.25,
-          25962.5,
-          25973.5
+          25956.25,
+          25952.25,
+          25974.0,
+          25950.0
         ],
         "candle": {
           "o": 26067.5,
           "h": 26138.0,
           "l": 25811.5,
-          "c": 25973.5
+          "c": 25953.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 12.25,
-          "high_change_pct": -17.5
+          "low_change_pct": 12.16,
+          "high_change_pct": -17.56
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 26067.5,
             "h": 26138.0,
             "l": 25811.5,
-            "c": 25973.5,
-            "v": 48449
+            "c": 25953.25,
+            "v": 50329
           }
         ],
         "rollover_gaps": [
@@ -10554,15 +10554,15 @@
           "sources": [
             {
               "name": "WSJ세계",
-              "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/202612162980i"
+              "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews"
             }
           ]
         }
@@ -10570,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 47949.0,
-        "change_pct": -0.4,
+        "point": 47941.0,
+        "change_pct": -0.42,
         "spark": [
           48152.0,
-          48175.0,
-          48138.0,
           48124.0,
           48111.0,
           48081.0,
@@ -10613,21 +10611,23 @@
           47940.0,
           47908.0,
           47946.0,
-          47949.0
+          47939.0,
+          47941.0,
+          47941.0
         ],
         "candle": {
           "o": 48152.0,
           "h": 48217.0,
           "l": 47892.0,
-          "c": 47944.0
+          "c": 47936.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 5.55,
-          "high_change_pct": -12.02
+          "low_change_pct": 5.53,
+          "high_change_pct": -12.03
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 48152.0,
             "h": 48217.0,
             "l": 47892.0,
-            "c": 47944.0,
-            "v": 6411
+            "c": 47936.0,
+            "v": 6576
           }
         ],
         "rollover_gaps": [],
@@ -12652,16 +12652,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
             }
           ]
         }
@@ -12669,22 +12669,22 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-16T11:30:07.867514+09:00",
+  "intraday_refreshed_kst": "2026-12-16T11:40:25.568984+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
           "name": "WSJ세계",
-          "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/202612162980i"
+          "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews"
         }
       ]
     },
@@ -12709,16 +12709,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/economy/japan-export-growth-slows-but-rises-for-15th-straight-month-on-ai-boost-f5497a22?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/lower-fuel-costs-have-reduced-inflation-risks-bank-of-canada-governor-says-eda75820?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main"
         }
       ]
     }
