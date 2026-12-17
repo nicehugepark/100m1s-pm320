@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24115.91,
-      "change_pct": 2.85,
+      "point": 24152.98,
+      "change_pct": 3.0,
       "candle": {
         "o": 23879.09,
-        "h": 24124.95,
+        "h": 24159.26,
         "l": 23860.51,
-        "c": 24115.91
+        "c": 24152.98
       },
       "range_240d": {
         "low": 20794.64,
@@ -2031,9 +2031,9 @@
         {
           "date": "2026-12-17",
           "o": 23879.09,
-          "h": 24124.95,
+          "h": 24159.26,
           "l": 23860.51,
-          "c": 24115.91
+          "c": 24152.98
         }
       ],
       "spark": [
@@ -2043,8 +2043,10 @@
         24012.01,
         24082.16,
         24087.74,
-        24098.1,
-        24115.91
+        24115.91,
+        24118.81,
+        24145.17,
+        24152.98
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2068,13 +2070,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7118.68,
-      "change_pct": 2.07,
+      "point": 7130.42,
+      "change_pct": 2.24,
       "candle": {
         "o": 7055.47,
-        "h": 7119.78,
+        "h": 7130.48,
         "l": 7055.47,
-        "c": 7118.68
+        "c": 7130.42
       },
       "range_240d": {
         "low": 6343.72,
@@ -4096,9 +4098,9 @@
         {
           "date": "2026-12-17",
           "o": 7055.47,
-          "h": 7119.78,
+          "h": 7130.48,
           "l": 7055.47,
-          "c": 7118.68
+          "c": 7130.42
         }
       ],
       "spark": [
@@ -4109,7 +4111,9 @@
         7108.83,
         7109.81,
         7118.46,
-        7118.68
+        7120.69,
+        7129.29,
+        7130.42
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4133,13 +4137,13 @@
     },
     {
       "name": "DOW",
-      "point": 48420.1,
-      "change_pct": 1.05,
+      "point": 48536.0,
+      "change_pct": 1.29,
       "candle": {
         "o": 48230.27,
-        "h": 48456.74,
+        "h": 48536.0,
         "l": 48154.67,
-        "c": 48420.1
+        "c": 48536.0
       },
       "range_240d": {
         "low": 45166.64,
@@ -6161,9 +6165,9 @@
         {
           "date": "2026-12-17",
           "o": 48230.27,
-          "h": 48456.74,
+          "h": 48536.0,
           "l": 48154.67,
-          "c": 48420.1
+          "c": 48536.0
         }
       ],
       "spark": [
@@ -6174,7 +6178,9 @@
         48382.76,
         48373.91,
         48444.35,
-        48420.1
+        48463.35,
+        48528.67,
+        48536.0
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6199,11 +6205,25 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published_ts": 1797520191.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026121774597",
       "published_ts": 1797509050.0,
       "impact_high": true
+    },
+    {
+      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/2026121775347",
+      "published_ts": 1797519346.0,
+      "impact_high": false
     },
     {
       "summary": "금융권 규제와 신용 리스크 이슈가 대형 금융주 심리에 영향을 주는 흐름",
@@ -6224,13 +6244,6 @@
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026121775287",
       "published_ts": 1797518715.0,
-      "impact_high": false
-    },
-    {
-      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_socialeconomyfeed",
-      "published_ts": 1797518040.0,
       "impact_high": false
     },
     {
@@ -6255,21 +6268,14 @@
       "impact_high": false
     },
     {
-      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026121774197",
-      "published_ts": 1797505530.0,
-      "impact_high": false
-    },
-    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612177355i",
-      "published_ts": 1797501583.0,
-      "impact_high": false
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_worldnews",
+      "published_ts": 1797311880.0,
+      "impact_high": true
     }
   ],
-  "_article_sig": "871446644a32ae6446d1616c17b774c0f6937b261ca241ced1c9aa7f83b91466",
+  "_article_sig": "8b93444b9c483e53f1c03d40b0cf57309d7bc0f85dee54ec8b18eff205ff5ba0",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6277,16 +6283,16 @@
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "한경국제",
+          "url": "https://www.hankyung.com/article/2026121775347"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-drop-2752b601?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/2026121774197"
         }
       ]
     },
@@ -6294,12 +6300,12 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
-          "name": "WSJ세계",
-          "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
-        },
-        {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
         },
         {
           "name": "WSJ",
@@ -6311,12 +6317,12 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_socialeconomyfeed"
-        },
-        {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+        },
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ경제",
@@ -6326,18 +6332,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-18T00:00:06.254091+09:00",
+    "as_of_kst": "2026-12-18T00:10:09.458814+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7172.0,
-        "change_pct": 1.98,
+        "point": 7179.5,
+        "change_pct": 2.09,
         "spark": [
           7041.0,
-          7109.75,
-          7119.25,
           7122.75,
           7123.25,
           7120.25,
@@ -6375,21 +6379,23 @@
           7155.5,
           7173.25,
           7174.0,
-          7172.0
+          7181.5,
+          7185.25,
+          7179.5
         ],
         "candle": {
           "o": 7041.0,
-          "h": 7175.75,
+          "h": 7183.75,
           "l": 7029.25,
-          "c": 7172.0
+          "c": 7179.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 12.27,
-          "high_change_pct": -8.92
+          "low_change_pct": 12.39,
+          "high_change_pct": -8.82
         },
         "daily_expanded": [
           {
@@ -8403,10 +8409,10 @@
           {
             "date": "2026-12-17",
             "o": 7041.0,
-            "h": 7175.75,
+            "h": 7183.75,
             "l": 7029.25,
-            "c": 7172.0,
-            "v": 439793
+            "c": 7179.5,
+            "v": 495792
           }
         ],
         "rollover_gaps": [],
@@ -8414,12 +8420,12 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
-              "name": "WSJ세계",
-              "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
-            },
-            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+            },
+            {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
             },
             {
               "name": "WSJ",
@@ -8431,12 +8437,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27246.25,
-        "change_pct": 2.74,
+        "point": 27279.0,
+        "change_pct": 2.86,
         "spark": [
           26588.5,
-          26966.75,
-          27021.75,
           27032.5,
           27030.0,
           27022.5,
@@ -8474,21 +8478,23 @@
           27176.0,
           27258.25,
           27265.25,
-          27246.25
+          27288.75,
+          27313.25,
+          27279.0
         ],
         "candle": {
           "o": 26588.5,
-          "h": 27275.25,
+          "h": 27309.5,
           "l": 26500.5,
-          "c": 27248.75
+          "c": 27279.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.76,
-          "high_change_pct": -13.45
+          "low_change_pct": 17.89,
+          "high_change_pct": -13.35
         },
         "daily_expanded": [
           {
@@ -10502,10 +10508,10 @@
           {
             "date": "2026-12-17",
             "o": 26588.5,
-            "h": 27275.25,
+            "h": 27309.5,
             "l": 26500.5,
-            "c": 27248.75,
-            "v": 216834
+            "c": 27279.0,
+            "v": 238339
           }
         ],
         "rollover_gaps": [
@@ -10532,16 +10538,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "한경국제",
+              "url": "https://www.hankyung.com/article/2026121775347"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-drop-2752b601?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/2026121774197"
             }
           ]
         }
@@ -10549,13 +10555,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48794.0,
-        "change_pct": 0.98,
+        "point": 48824.0,
+        "change_pct": 1.05,
         "spark": [
           48307.0,
-          48515.0,
-          48526.0,
-          48585.0,
           48631.0,
           48619.0,
           48600.0,
@@ -10592,21 +10595,24 @@
           48711.0,
           48717.0,
           48795.0,
-          48794.0
+          48773.0,
+          48838.0,
+          48871.0,
+          48824.0
         ],
         "candle": {
           "o": 48307.0,
-          "h": 48824.0,
+          "h": 48869.0,
           "l": 48283.0,
-          "c": 48801.0
+          "c": 48824.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 7.43,
-          "high_change_pct": -10.45
+          "low_change_pct": 7.49,
+          "high_change_pct": -10.4
         },
         "daily_expanded": [
           {
@@ -12620,10 +12626,10 @@
           {
             "date": "2026-12-17",
             "o": 48307.0,
-            "h": 48824.0,
+            "h": 48869.0,
             "l": 48283.0,
-            "c": 48801.0,
-            "v": 32188
+            "c": 48824.0,
+            "v": 34809
           }
         ],
         "rollover_gaps": [],
@@ -12631,12 +12637,12 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_socialeconomyfeed"
-            },
-            {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+            },
+            {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ경제",
@@ -12647,5 +12653,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-18T00:00:27.075107+09:00"
+  "intraday_refreshed_kst": "2026-12-18T00:10:32.916187+09:00"
 }
