@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed",
+      "published_ts": 1797505140.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews",
@@ -6292,13 +6299,6 @@
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed",
       "published_ts": 1797502800.0,
-      "impact_high": true
-    },
-    {
-      "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0?mod=rss_socialeconomyfeed",
-      "published_ts": 1797432060.0,
       "impact_high": true
     },
     {
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "567a71691c3e93dde2c4c058508cb6f434dc4fcfbc77442c8dff27904639bc08",
+  "_article_sig": "d1af45abc46eec770845edf259acb17503071ee63bf23e9e68cb8bd1110732fb",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "futures": {
-    "as_of_kst": "2026-12-17T19:50:03.991493+09:00",
+    "as_of_kst": "2026-12-17T20:00:04.197985+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7119.5,
-        "change_pct": 1.23,
+        "point": 7122.5,
+        "change_pct": 1.28,
         "spark": [
           7041.0,
-          7082.5,
-          7078.25,
           7079.5,
           7078.25,
           7079.5,
@@ -6396,21 +6394,23 @@
           7117.5,
           7117.0,
           7119.5,
-          7119.5
+          7120.5,
+          7121.25,
+          7122.5
         ],
         "candle": {
           "o": 7041.0,
           "h": 7124.0,
           "l": 7029.25,
-          "c": 7119.5
+          "c": 7121.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 11.45,
-          "high_change_pct": -9.58
+          "low_change_pct": 11.47,
+          "high_change_pct": -9.56
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7041.0,
             "h": 7124.0,
             "l": 7029.25,
-            "c": 7119.5,
-            "v": 171028
+            "c": 7121.25,
+            "v": 173589
           }
         ],
         "rollover_gaps": [],
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27019.0,
-        "change_pct": 1.88,
+        "point": 27032.5,
+        "change_pct": 1.93,
         "spark": [
           26588.5,
-          26847.75,
-          26829.0,
           26835.5,
           26822.75,
           26823.0,
@@ -8495,21 +8493,23 @@
           27007.75,
           27008.75,
           27020.75,
-          27019.0
+          27019.0,
+          27032.5,
+          27032.5
         ],
         "candle": {
           "o": 26588.5,
           "h": 27054.0,
           "l": 26500.5,
-          "c": 27019.25
+          "c": 27032.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.77,
-          "high_change_pct": -14.18
+          "low_change_pct": 16.82,
+          "high_change_pct": -14.14
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 26588.5,
             "h": 27054.0,
             "l": 26500.5,
-            "c": 27019.25,
-            "v": 108597
+            "c": 27032.5,
+            "v": 109627
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10570,13 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48588.0,
-        "change_pct": 0.56,
+        "point": 48594.0,
+        "change_pct": 0.57,
         "spark": [
           48307.0,
-          48455.0,
-          48421.0,
-          48428.0,
           48430.0,
           48442.0,
           48448.0,
@@ -10613,21 +10610,24 @@
           48566.0,
           48579.0,
           48588.0,
-          48588.0
+          48593.0,
+          48593.0,
+          48610.0,
+          48594.0
         ],
         "candle": {
           "o": 48307.0,
           "h": 48628.0,
           "l": 48283.0,
-          "c": 48588.0
+          "c": 48594.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 6.97,
-          "high_change_pct": -10.84
+          "low_change_pct": 6.98,
+          "high_change_pct": -10.83
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 48307.0,
             "h": 48628.0,
             "l": 48283.0,
-            "c": 48588.0,
-            "v": 14513
+            "c": 48594.0,
+            "v": 14677
           }
         ],
         "rollover_gaps": [],
@@ -12653,15 +12653,15 @@
           "sources": [
             {
               "name": "WSJ경제",
+              "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
+            },
+            {
+              "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/german-business-sentiment-edges-up-despite-dimmer-outlook-for-2027-bed162a7?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-17T19:50:23.702362+09:00",
+  "intraday_refreshed_kst": "2026-12-17T20:00:25.573078+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
+        },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12710,15 +12710,15 @@
       "sources": [
         {
           "name": "WSJ경제",
+          "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
+        },
+        {
+          "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/german-business-sentiment-edges-up-despite-dimmer-outlook-for-2027-bed162a7?mod=rss_socialeconomyfeed"
         }
       ]
     }
