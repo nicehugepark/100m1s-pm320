@@ -6274,17 +6274,17 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "published_ts": 1797477357.0,
+      "impact_high": true
+    },
+    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/new-zealand-economy-weaker-than-expected-in-third-quarter-5801d8ce?mod=rss_socialeconomyfeed",
       "published_ts": 1797470340.0,
-      "impact_high": true
-    },
-    {
-      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "published_ts": 1797465661.0,
       "impact_high": true
     },
     {
@@ -6344,22 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "0020d12e3c9460b6e5ce2e241f49339076dba08116c2b6ae8b9411947e9800ac",
+  "_article_sig": "d39d3d5b3a8fe959126868eba0f98c5ade58b18de097b20de08585b4985357bf",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "futures": {
-    "as_of_kst": "2026-12-17T12:20:03.442819+09:00",
+    "as_of_kst": "2026-12-17T12:30:04.783475+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7073.5,
-        "change_pct": 0.58,
+        "point": 7072.75,
+        "change_pct": 0.57,
         "spark": [
           7041.0,
-          7048.75,
-          7044.0,
-          7044.5,
           7038.75,
           7036.75,
           7039.5,
@@ -6396,21 +6393,24 @@
           7075.25,
           7075.75,
           7073.5,
-          7073.5
+          7075.25,
+          7072.5,
+          7073.75,
+          7072.75
         ],
         "candle": {
           "o": 7041.0,
           "h": 7078.25,
           "l": 7029.25,
-          "c": 7073.5
+          "c": 7072.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 10.73,
-          "high_change_pct": -10.17
+          "low_change_pct": 10.71,
+          "high_change_pct": -10.18
         },
         "daily_expanded": [
           {
@@ -8434,8 +8434,8 @@
             "o": 7041.0,
             "h": 7078.25,
             "l": 7029.25,
-            "c": 7073.5,
-            "v": 67309
+            "c": 7072.75,
+            "v": 68170
           }
         ],
         "rollover_gaps": [],
@@ -8460,13 +8460,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26772.5,
-        "change_pct": 0.95,
+        "point": 26762.25,
+        "change_pct": 0.91,
         "spark": [
           26588.5,
-          26599.5,
-          26566.25,
-          26558.75,
           26527.25,
           26525.5,
           26542.5,
@@ -8503,21 +8500,24 @@
           26791.75,
           26790.75,
           26770.5,
-          26772.5
+          26779.75,
+          26761.25,
+          26773.25,
+          26762.25
         ],
         "candle": {
           "o": 26588.5,
           "h": 26826.75,
           "l": 26500.5,
-          "c": 26772.25
+          "c": 26763.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.7,
-          "high_change_pct": -14.96
+          "low_change_pct": 15.66,
+          "high_change_pct": -14.99
         },
         "daily_expanded": [
           {
@@ -10541,8 +10541,8 @@
             "o": 26588.5,
             "h": 26826.75,
             "l": 26500.5,
-            "c": 26772.25,
-            "v": 53208
+            "c": 26763.0,
+            "v": 53982
           }
         ],
         "rollover_gaps": [
@@ -10586,12 +10586,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48467.0,
-        "change_pct": 0.31,
+        "point": 48457.0,
+        "change_pct": 0.29,
         "spark": [
           48307.0,
-          48387.0,
-          48386.0,
           48393.0,
           48379.0,
           48349.0,
@@ -10629,21 +10627,23 @@
           48471.0,
           48465.0,
           48466.0,
-          48467.0
+          48472.0,
+          48456.0,
+          48457.0
         ],
         "candle": {
           "o": 48307.0,
           "h": 48543.0,
           "l": 48283.0,
-          "c": 48466.0
+          "c": 48457.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 6.7,
-          "high_change_pct": -11.06
+          "low_change_pct": 6.68,
+          "high_change_pct": -11.08
         },
         "daily_expanded": [
           {
@@ -12667,8 +12667,8 @@
             "o": 48307.0,
             "h": 48543.0,
             "l": 48283.0,
-            "c": 48466.0,
-            "v": 5276
+            "c": 48457.0,
+            "v": 5338
           }
         ],
         "rollover_gaps": [],
@@ -12676,16 +12676,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/new-zealand-economy-weaker-than-expected-in-third-quarter-5801d8ce?mod=rss_socialeconomyfeed"
             },
             {
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
             }
           ]
         }
@@ -12693,7 +12693,7 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-17T12:20:07.899703+09:00",
+  "intraday_refreshed_kst": "2026-12-17T12:30:25.622254+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
@@ -12733,16 +12733,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+        },
+        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/new-zealand-economy-weaker-than-expected-in-third-quarter-5801d8ce?mod=rss_socialeconomyfeed"
         },
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
         }
       ]
     }
