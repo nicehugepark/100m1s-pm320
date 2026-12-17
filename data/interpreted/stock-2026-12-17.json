@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T09:15:17.020531",
+  "generated_at": "2026-12-17T09:15:38.572530",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -322,8 +322,17 @@
       "low_price": 2285,
       "industry": "1차 철강 제조업",
       "sector": "냉간압조용선재",
-      "themes": [],
-      "theme_paths": [],
+      "themes": [
+        "철강"
+      ],
+      "theme_paths": [
+        {
+          "name": "철강",
+          "path": [
+            "철강"
+          ]
+        }
+      ],
       "pick_count": 1,
       "prev_pick": null,
       "bullish_today": false,
@@ -497,9 +506,9 @@
       },
       "credit_risk": true,
       "credit_reason": "회사한도초과",
-      "togusa_verdict": "weak_bear",
-      "theme_leader": false,
-      "hugepark_grade": "주의"
+      "togusa_verdict": "neutral",
+      "theme_leader": true,
+      "hugepark_grade": "관찰"
     }
   ]
 }
