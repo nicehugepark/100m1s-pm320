@@ -6277,7 +6277,7 @@
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published_ts": 1797515814.0,
+      "published_ts": 1797516542.0,
       "impact_high": true
     },
     {
@@ -6300,6 +6300,13 @@
       "url": "https://www.wsj.com/economy/central-banking/taiwans-central-bank-raises-rates-for-first-time-in-over-two-years-b16d6419?mod=rss_socialeconomyfeed",
       "published_ts": 1797502800.0,
       "impact_high": true
+    },
+    {
+      "summary": "미국 고용 지표가 경기 둔화와 임금 압력 해석을 동시에 키우는 흐름",
+      "source": "WSJ경제",
+      "url": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_socialeconomyfeed",
+      "published_ts": 1797516120.0,
+      "impact_high": false
     },
     {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
@@ -6337,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "ae2f7fad51d72f4d145ac96d6fba996e8c83b733ea5f8342c6774807d7ed0600",
+  "_article_sig": "4fa69cdf02b78d8f65f136f4be77241c3ace303b53206e0568c95cccb3e70632",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "futures": {
-    "as_of_kst": "2026-12-17T23:00:08.909653+09:00",
+    "as_of_kst": "2026-12-17T23:10:09.354968+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7102.5,
-        "change_pct": 0.99,
+        "point": 7114.75,
+        "change_pct": 1.17,
         "spark": [
           7041.0,
-          7120.5,
-          7121.25,
           7122.5,
           7123.25,
           7121.5,
@@ -6389,21 +6394,23 @@
           7106.5,
           7103.5,
           7105.5,
-          7102.5
+          7114.25,
+          7111.0,
+          7114.75
         ],
         "candle": {
           "o": 7041.0,
           "h": 7129.5,
           "l": 7029.25,
-          "c": 7102.25
+          "c": 7114.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 11.18,
-          "high_change_pct": -9.8
+          "low_change_pct": 11.37,
+          "high_change_pct": -9.64
         },
         "daily_expanded": [
           {
@@ -8419,8 +8426,8 @@
             "o": 7041.0,
             "h": 7129.5,
             "l": 7029.25,
-            "c": 7102.25,
-            "v": 246592
+            "c": 7114.75,
+            "v": 254076
           }
         ],
         "rollover_gaps": [],
@@ -8445,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26913.75,
-        "change_pct": 1.48,
+        "point": 26978.5,
+        "change_pct": 1.73,
         "spark": [
           26588.5,
-          27019.0,
-          27032.5,
           27028.75,
           27032.0,
           27023.0,
@@ -8488,21 +8493,23 @@
           26930.5,
           26918.25,
           26937.0,
-          26913.75
+          26975.5,
+          26950.75,
+          26978.5
         ],
         "candle": {
           "o": 26588.5,
           "h": 27064.5,
           "l": 26500.5,
-          "c": 26912.25
+          "c": 26978.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.3,
-          "high_change_pct": -14.52
+          "low_change_pct": 16.59,
+          "high_change_pct": -14.31
         },
         "daily_expanded": [
           {
@@ -10518,8 +10525,8 @@
             "o": 26588.5,
             "h": 27064.5,
             "l": 26500.5,
-            "c": 26912.25,
-            "v": 141339
+            "c": 26978.5,
+            "v": 144457
           }
         ],
         "rollover_gaps": [
@@ -10563,12 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48500.0,
-        "change_pct": 0.37,
+        "point": 48581.0,
+        "change_pct": 0.54,
         "spark": [
           48307.0,
-          48593.0,
-          48593.0,
           48610.0,
           48611.0,
           48590.0,
@@ -10606,21 +10611,23 @@
           48542.0,
           48511.0,
           48530.0,
-          48500.0
+          48583.0,
+          48540.0,
+          48581.0
         ],
         "candle": {
           "o": 48307.0,
           "h": 48695.0,
           "l": 48283.0,
-          "c": 48502.0
+          "c": 48581.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 6.78,
-          "high_change_pct": -11.0
+          "low_change_pct": 6.95,
+          "high_change_pct": -10.85
         },
         "daily_expanded": [
           {
@@ -12636,8 +12643,8 @@
             "o": 48307.0,
             "h": 48695.0,
             "l": 48283.0,
-            "c": 48502.0,
-            "v": 20132
+            "c": 48581.0,
+            "v": 20441
           }
         ],
         "rollover_gaps": [],
@@ -12662,7 +12669,7 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-17T23:03:07.190589+09:00",
+  "intraday_refreshed_kst": "2026-12-17T23:10:36.498742+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
