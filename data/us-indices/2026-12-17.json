@@ -6302,6 +6302,20 @@
       "impact_high": true
     },
     {
+      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
+      "published_ts": 1797506160.0,
+      "impact_high": false
+    },
+    {
+      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/2026121774197",
+      "published_ts": 1797505530.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026121774067",
@@ -6309,24 +6323,10 @@
       "impact_high": false
     },
     {
-      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-      "published_ts": 1797503400.0,
-      "impact_high": false
-    },
-    {
       "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/202612177355i",
       "published_ts": 1797501583.0,
-      "impact_high": false
-    },
-    {
-      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
-      "published_ts": 1797500890.0,
       "impact_high": false
     },
     {
@@ -6344,20 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "5833b1f34108874317bfb8fa103961cac0cca982739b6f17412b04fcd247f330",
+  "_article_sig": "5806b9e1d0dd9317870f2eab687d8d4922ef74cfe09750820072da16a6a9da3d",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "futures": {
-    "as_of_kst": "2026-12-17T20:10:06.519706+09:00",
+    "as_of_kst": "2026-12-17T20:20:04.226407+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7123.5,
-        "change_pct": 1.29,
+        "point": 7117.25,
+        "change_pct": 1.2,
         "spark": [
           7041.0,
-          7079.25,
           7082.0,
           7081.5,
           7083.75,
@@ -6396,21 +6395,22 @@
           7122.5,
           7123.25,
           7121.5,
-          7123.5
+          7122.25,
+          7117.25
         ],
         "candle": {
           "o": 7041.0,
           "h": 7124.5,
           "l": 7029.25,
-          "c": 7123.5
+          "c": 7122.75
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 11.51,
-          "high_change_pct": -9.53
+          "low_change_pct": 11.5,
+          "high_change_pct": -9.54
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7041.0,
             "h": 7124.5,
             "l": 7029.25,
-            "c": 7123.5,
-            "v": 175854
+            "c": 7122.75,
+            "v": 178176
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
             }
           ]
         }
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27030.25,
-        "change_pct": 1.92,
+        "point": 27008.5,
+        "change_pct": 1.84,
         "spark": [
           26588.5,
-          26823.0,
-          26811.0,
           26828.5,
           26823.75,
           26832.5,
@@ -8495,21 +8493,23 @@
           27032.5,
           27028.75,
           27032.0,
-          27030.25
+          27023.0,
+          27026.0,
+          27008.5
         ],
         "candle": {
           "o": 26588.5,
           "h": 27054.0,
           "l": 26500.5,
-          "c": 27034.75
+          "c": 27029.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.83,
-          "high_change_pct": -14.13
+          "low_change_pct": 16.81,
+          "high_change_pct": -14.15
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 26588.5,
             "h": 27054.0,
             "l": 26500.5,
-            "c": 27034.75,
-            "v": 110684
+            "c": 27029.25,
+            "v": 111548
           }
         ],
         "rollover_gaps": [
@@ -10553,16 +10553,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "한경국제",
+              "url": "https://www.hankyung.com/article/2026121774197"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
             }
           ]
         }
@@ -10570,11 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48612.0,
-        "change_pct": 0.61,
+        "point": 48552.0,
+        "change_pct": 0.48,
         "spark": [
           48307.0,
-          48448.0,
           48458.0,
           48454.0,
           48475.0,
@@ -10613,21 +10612,22 @@
           48610.0,
           48611.0,
           48590.0,
-          48612.0
+          48596.0,
+          48552.0
         ],
         "candle": {
           "o": 48307.0,
           "h": 48628.0,
           "l": 48283.0,
-          "c": 48612.0
+          "c": 48599.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 7.02,
-          "high_change_pct": -10.79
+          "low_change_pct": 6.99,
+          "high_change_pct": -10.82
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 48307.0,
             "h": 48628.0,
             "l": 48283.0,
-            "c": 48612.0,
-            "v": 14776
+            "c": 48599.0,
+            "v": 14896
           }
         ],
         "rollover_gaps": [],
@@ -12669,11 +12669,15 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-17T20:10:31.671520+09:00",
+  "intraday_refreshed_kst": "2026-12-17T20:20:26.410707+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "한경국제",
+          "url": "https://www.hankyung.com/article/2026121774197"
+        },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/the-perils-of-pressuring-the-fed-38e06178?mod=rss_socialeconomyfeed"
@@ -12681,10 +12685,6 @@
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
         }
       ]
     },
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_worldnews"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
         }
       ]
     },
