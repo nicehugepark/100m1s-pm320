@@ -6211,7 +6211,6 @@
       ],
       "spark": [
         47767.64,
-        47915.76,
         47913.32,
         47893.62,
         47887.0,
@@ -6250,7 +6249,8 @@
         47950.28,
         47901.31,
         47963.51,
-        47899.12
+        47899.12,
+        47916.42
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6273,6 +6273,13 @@
     }
   ],
   "news_chips": [
+    {
+      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published_ts": 1797465661.0,
+      "impact_high": true
+    },
     {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
@@ -6316,13 +6323,6 @@
       "impact_high": false
     },
     {
-      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
-      "published_ts": 1797455580.0,
-      "impact_high": false
-    },
-    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "285aa42c71d1e38acb9743db924c59c80d5ff6c9fb07228c81cd9a8567a50dff",
+  "_article_sig": "2f6293148b4621b4e20c973090ddffe2535993027cbf3902ff9b42727718461d",
   "built_at_kst": "2026-12-17T07:00:29.949212+09:00",
   "futures": {
-    "as_of_kst": "2026-12-17T09:20:06.691532+09:00",
+    "as_of_kst": "2026-12-17T09:30:12.101248+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7044.5,
-        "change_pct": 0.17,
+        "point": 7036.0,
+        "change_pct": 0.05,
         "spark": [
           7041.0,
-          7051.25,
-          7047.25,
           7048.75,
           7053.0,
           7050.5,
@@ -6395,22 +6393,24 @@
           7048.75,
           7044.0,
           7044.5,
-          7043.75,
-          7044.5
+          7038.75,
+          7036.75,
+          7039.0,
+          7036.0
         ],
         "candle": {
           "o": 7041.0,
           "h": 7056.5,
-          "l": 7039.75,
-          "c": 7044.5
+          "l": 7035.5,
+          "c": 7036.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 10.27,
-          "high_change_pct": -10.53
+          "low_change_pct": 10.15,
+          "high_change_pct": -10.64
         },
         "daily_expanded": [
           {
@@ -8425,9 +8425,9 @@
             "date": "2026-12-16",
             "o": 7041.0,
             "h": 7056.5,
-            "l": 7039.75,
-            "c": 7044.5,
-            "v": 16327
+            "l": 7035.5,
+            "c": 7036.5,
+            "v": 18971
           }
         ],
         "rollover_gaps": [],
@@ -8435,16 +8435,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main"
             }
           ]
         }
@@ -8452,13 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 26557.0,
-        "change_pct": 0.14,
+        "point": 26524.5,
+        "change_pct": 0.02,
         "spark": [
           26588.5,
-          26579.5,
-          26593.5,
-          26568.0,
           26586.25,
           26610.5,
           26610.75,
@@ -8495,21 +8492,24 @@
           26599.5,
           26566.25,
           26558.75,
-          26557.0
+          26527.25,
+          26525.5,
+          26540.25,
+          26524.5
         ],
         "candle": {
           "o": 26588.5,
           "h": 26652.0,
-          "l": 26541.0,
-          "c": 26559.75
+          "l": 26520.25,
+          "c": 26524.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 14.78,
-          "high_change_pct": -15.64
+          "low_change_pct": 14.63,
+          "high_change_pct": -15.75
         },
         "daily_expanded": [
           {
@@ -10524,9 +10524,9 @@
             "date": "2026-12-16",
             "o": 26588.5,
             "h": 26652.0,
-            "l": 26541.0,
-            "c": 26559.75,
-            "v": 12032
+            "l": 26520.25,
+            "c": 26524.5,
+            "v": 13739
           }
         ],
         "rollover_gaps": [
@@ -10570,13 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 48398.0,
-        "change_pct": 0.16,
+        "point": 48341.0,
+        "change_pct": 0.05,
         "spark": [
           48307.0,
-          48432.0,
-          48444.0,
-          48423.0,
           48431.0,
           48448.0,
           48436.0,
@@ -10613,21 +10610,24 @@
           48387.0,
           48386.0,
           48393.0,
-          48398.0
+          48379.0,
+          48349.0,
+          48351.0,
+          48341.0
         ],
         "candle": {
           "o": 48307.0,
           "h": 48412.0,
           "l": 48307.0,
-          "c": 48392.0
+          "c": 48341.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 6.53,
-          "high_change_pct": -11.2
+          "low_change_pct": 6.42,
+          "high_change_pct": -11.29
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 48307.0,
             "h": 48412.0,
             "l": 48307.0,
-            "c": 48392.0,
-            "v": 1227
+            "c": 48341.0,
+            "v": 1385
           }
         ],
         "rollover_gaps": [],
@@ -12652,16 +12652,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/global/europe-falters-as-asia-prospers-business-surveys-show-b7bf1176?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -12669,7 +12669,7 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-17T09:20:10.788924+09:00",
+  "intraday_refreshed_kst": "2026-12-17T09:32:18.324104+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
@@ -12692,16 +12692,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=rss_worldnews"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/feds-bowman-i-am-more-focused-on-upside-risks-to-inflation-4ae085d0?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main"
         }
       ]
     },
@@ -12709,16 +12709,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        },
+        {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/global/europe-falters-as-asia-prospers-business-surveys-show-b7bf1176?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=rss_socialeconomyfeed"
         }
       ]
     }
