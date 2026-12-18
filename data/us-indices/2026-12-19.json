@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24756.64,
-      "change_pct": 1.38,
+      "point": 24774.13,
+      "change_pct": 1.45,
       "candle": {
         "o": 24403.21,
         "h": 24831.62,
         "l": 24312.74,
-        "c": 24756.64
+        "c": 24774.13
       },
       "range_240d": {
         "low": 20794.64,
@@ -2033,13 +2033,11 @@
           "o": 24403.21,
           "h": 24831.62,
           "l": 24312.74,
-          "c": 24756.64
+          "c": 24774.13
         }
       ],
       "spark": [
         24403.21,
-        24439.07,
-        24432.29,
         24449.19,
         24468.57,
         24496.47,
@@ -2077,7 +2075,9 @@
         24742.87,
         24761.8,
         24756.13,
-        24756.64
+        24757.21,
+        24773.16,
+        24774.13
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2101,13 +2101,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7290.97,
-      "change_pct": 1.31,
+      "point": 7293.45,
+      "change_pct": 1.35,
       "candle": {
         "o": 7199.26,
         "h": 7317.13,
         "l": 7181.06,
-        "c": 7290.97
+        "c": 7293.45
       },
       "range_240d": {
         "low": 6343.72,
@@ -4131,13 +4131,11 @@
           "o": 7199.26,
           "h": 7317.13,
           "l": 7181.06,
-          "c": 7290.97
+          "c": 7293.45
         }
       ],
       "spark": [
         7199.26,
-        7214.45,
-        7212.36,
         7220.45,
         7223.78,
         7229.71,
@@ -4175,7 +4173,9 @@
         7289.86,
         7293.89,
         7291.0,
-        7290.97
+        7289.56,
+        7293.3,
+        7293.45
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4199,13 +4199,13 @@
     },
     {
       "name": "DOW",
-      "point": 49625.27,
-      "change_pct": 1.33,
+      "point": 49619.14,
+      "change_pct": 1.32,
       "candle": {
         "o": 49158.93,
         "h": 49850.11,
         "l": 49019.63,
-        "c": 49625.27
+        "c": 49619.14
       },
       "range_240d": {
         "low": 45166.64,
@@ -6229,13 +6229,11 @@
           "o": 49158.93,
           "h": 49850.11,
           "l": 49019.63,
-          "c": 49625.27
+          "c": 49619.14
         }
       ],
       "spark": [
         49158.93,
-        49208.77,
-        49223.21,
         49329.83,
         49334.96,
         49389.97,
@@ -6273,7 +6271,9 @@
         49649.95,
         49673.56,
         49624.46,
-        49625.27
+        49599.02,
+        49610.66,
+        49619.14
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6298,17 +6298,17 @@
   ],
   "news_chips": [
     {
+      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews",
+      "published_ts": 1797617820.0,
+      "impact_high": true
+    },
+    {
       "summary": "연준과 금리 경로 관련 발언이 미국 증시의 정책 민감도를 키우는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed",
       "published_ts": 1797610920.0,
-      "impact_high": true
-    },
-    {
-      "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
-      "published_ts": 1797559680.0,
       "impact_high": true
     },
     {
@@ -6368,7 +6368,7 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "7a8ad23425e6ff0c027fcbac19b996822ab223b3e7df2959f5be64b6672f2a8e",
+  "_article_sig": "0cc562a1a5e48823b97146f83723400c57e99dd201d9abbcb974679a92ba763b",
   "built_at_kst": "2026-12-18T07:00:28.922380+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6376,16 +6376,16 @@
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -6393,16 +6393,16 @@
       "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
       "sources": [
         {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
+        },
+        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
         }
       ]
     },
@@ -6425,18 +6425,16 @@
     }
   },
   "futures": {
-    "as_of_kst": "2026-12-19T03:10:07.345199+09:00",
+    "as_of_kst": "2026-12-19T03:20:05.845016+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7358.25,
-        "change_pct": 1.34,
+        "point": 7357.0,
+        "change_pct": 1.33,
         "spark": [
           7251.25,
-          7282.75,
-          7277.75,
           7276.75,
           7285.25,
           7288.25,
@@ -6474,21 +6472,23 @@
           7353.75,
           7355.5,
           7359.5,
-          7358.25
+          7357.25,
+          7354.5,
+          7357.0
         ],
         "candle": {
           "o": 7251.25,
           "h": 7383.75,
           "l": 7218.5,
-          "c": 7358.75
+          "c": 7357.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.19,
-          "high_change_pct": -6.54
+          "low_change_pct": 15.16,
+          "high_change_pct": -6.57
         },
         "daily_expanded": [
           {
@@ -8504,8 +8504,8 @@
             "o": 7251.25,
             "h": 7383.75,
             "l": 7218.5,
-            "c": 7358.75,
-            "v": 1149032
+            "c": 7357.0,
+            "v": 1170376
           }
         ],
         "rollover_gaps": [],
@@ -8513,16 +8513,16 @@
           "summary": "연준·물가·지정학 뉴스가 S&P500 선물의 방향성 판단 변수로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
             }
           ]
         }
@@ -8530,12 +8530,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 28002.5,
-        "change_pct": 1.21,
+        "point": 28006.25,
+        "change_pct": 1.22,
         "spark": [
           27539.5,
-          27684.5,
-          27640.25,
           27620.75,
           27622.5,
           27656.25,
@@ -8573,21 +8571,23 @@
           27976.5,
           27985.5,
           28006.25,
-          28002.5
+          28005.5,
+          28004.25,
+          28006.25
         ],
         "candle": {
           "o": 27539.5,
           "h": 28092.75,
           "l": 27371.0,
-          "c": 27997.5
+          "c": 28006.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 20.99,
-          "high_change_pct": -11.07
+          "low_change_pct": 21.03,
+          "high_change_pct": -11.04
         },
         "daily_expanded": [
           {
@@ -10603,8 +10603,8 @@
             "o": 27539.5,
             "h": 28092.75,
             "l": 27371.0,
-            "c": 27997.5,
-            "v": 469524
+            "c": 28006.25,
+            "v": 477357
           }
         ],
         "rollover_gaps": [
@@ -10631,16 +10631,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10648,12 +10648,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50058.0,
-        "change_pct": 1.4,
+        "point": 50022.0,
+        "change_pct": 1.33,
         "spark": [
           49406.0,
-          49623.0,
-          49595.0,
           49620.0,
           49722.0,
           49727.0,
@@ -10691,21 +10689,23 @@
           50030.0,
           50044.0,
           50066.0,
-          50058.0
+          50022.0,
+          49994.0,
+          50022.0
         ],
         "candle": {
           "o": 49406.0,
           "h": 50245.0,
           "l": 49224.0,
-          "c": 50058.0
+          "c": 50022.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.2,
-          "high_change_pct": -8.14
+          "low_change_pct": 10.12,
+          "high_change_pct": -8.21
         },
         "daily_expanded": [
           {
@@ -12721,8 +12721,8 @@
             "o": 49406.0,
             "h": 50245.0,
             "l": 49224.0,
-            "c": 50058.0,
-            "v": 65503
+            "c": 50022.0,
+            "v": 66391
           }
         ],
         "rollover_gaps": [],
@@ -12746,5 +12746,5 @@
       }
     ]
   },
-  "intraday_refreshed_kst": "2026-12-19T03:10:11.244466+09:00"
+  "intraday_refreshed_kst": "2026-12-19T03:20:29.738076+09:00"
 }
