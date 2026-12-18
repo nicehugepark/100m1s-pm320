@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T10:15:44.737409",
+  "generated_at": "2026-12-18T10:25:19.504596",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "136540",
       "name": "윈스테크넷",
       "rank": 1,
-      "trade_amount": 104158000000,
-      "change_pct": 4.94,
-      "close_price": 25500,
+      "trade_amount": 108599000000,
+      "change_pct": 3.09,
+      "close_price": 25050,
       "open_price": 23500,
       "high_price": 27550,
       "low_price": 23350,
@@ -58,16 +58,16 @@
       ],
       "fallback": true,
       "index_change_pct": 1.19,
-      "index_multiple_current": 4.15,
+      "index_multiple_current": 2.6,
       "index_multiple_eligible": true,
       "range_240d": {
         "high": 27550,
         "high_date": "2026-12-18",
-        "high_pct": -7.44,
+        "high_pct": -9.07,
         "low": 9870,
         "low_date": "2026-07-29",
-        "low_pct": 158.36,
-        "current": 25500
+        "low_pct": 153.8,
+        "current": 25050
       },
       "daily_20": [
         {
@@ -208,7 +208,7 @@
           "o": 23500,
           "h": 27550,
           "l": 23350,
-          "c": 25500
+          "c": 25050
         }
       ],
       "intraday": {
@@ -230,7 +230,9 @@
           25500,
           25850,
           25600,
-          25550
+          25750,
+          25000,
+          25050
         ]
       },
       "credit_risk": true,
@@ -243,12 +245,12 @@
       "code": "115440",
       "name": "우리넷",
       "rank": 2,
-      "trade_amount": 53006000000,
-      "change_pct": null,
-      "close_price": null,
-      "open_price": null,
-      "high_price": null,
-      "low_price": null,
+      "trade_amount": 55654000000,
+      "change_pct": 12.14,
+      "close_price": 12930,
+      "open_price": 11810,
+      "high_price": 14250,
+      "low_price": 11100,
       "industry": "통신 및 방송 장비 제조업",
       "sector": "광전송장비(MSPP), 교환장비(AGW)",
       "themes": [
@@ -276,9 +278,12 @@
         "change_pct": 16.77,
         "trade_amount": 49911000000
       },
-      "bullish_today": false,
-      "bullish_streak": 0,
-      "bullish_dates": [],
+      "bullish_today": true,
+      "bullish_streak": 1,
+      "bullish_dates": [
+        "2026-12-03",
+        "2026-12-18"
+      ],
       "news": [
         {
           "title": "우리넷, 대구시 자가통신망에 국산 차세대 광전송장비 구축 완료",
@@ -315,23 +320,18 @@
       ],
       "fallback": true,
       "index_change_pct": 1.19,
+      "index_multiple_current": 10.2,
+      "index_multiple_eligible": true,
       "range_240d": {
         "high": 21350,
         "high_date": "2026-04-14",
-        "high_pct": -46.09,
+        "high_pct": -39.44,
         "low": 5290,
         "low_date": "2026-07-30",
-        "low_pct": 117.58,
-        "current": 11510
+        "low_pct": 144.42,
+        "current": 12930
       },
       "daily_20": [
-        {
-          "date": "2026-11-20",
-          "o": 6650,
-          "h": 6830,
-          "l": 6390,
-          "c": 6400
-        },
         {
           "date": "2026-11-23",
           "o": 6210,
@@ -454,29 +454,84 @@
         {
           "date": "2026-12-16",
           "o": 11440,
-          "h": 11600,
+          "h": 12290,
           "l": 11230,
-          "c": 11510
+          "c": 11540
+        },
+        {
+          "date": "2026-12-17",
+          "o": 11580,
+          "h": 12080,
+          "l": 11100,
+          "c": 11530
         },
         {
           "date": "2026-12-18",
           "o": 11810,
           "h": 14250,
           "l": 11100,
-          "c": 13010
+          "c": 12930
         }
       ],
+      "intraday": {
+        "step_min": 5,
+        "open": 11810,
+        "base": 11810,
+        "prices": [
+          11810,
+          12850,
+          12970,
+          12430,
+          12590,
+          12690,
+          12820,
+          12750,
+          13190,
+          13610,
+          14180,
+          13580,
+          13350,
+          13220,
+          13010,
+          12890,
+          12900
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰"
     },
     {
+      "code": "032190",
+      "name": "다우데이타",
+      "rank": 3,
+      "trade_amount": 46948000000,
+      "change_pct": null,
+      "close_price": null,
+      "open_price": null,
+      "high_price": null,
+      "low_price": null,
+      "industry": null,
+      "sector": null,
+      "themes": [],
+      "theme_paths": [],
+      "pick_count": 1,
+      "prev_pick": null,
+      "bullish_today": false,
+      "bullish_streak": 0,
+      "bullish_dates": [],
+      "news": [],
+      "fallback": true,
+      "credit_risk": true,
+      "credit_reason": "신용거래 제한 종목"
+    },
+    {
       "code": "498150",
       "name": "엠비디",
-      "rank": 3,
-      "trade_amount": 7111000000,
+      "rank": 4,
+      "trade_amount": 7147000000,
       "change_pct": 30.54,
       "close_price": 4745,
       "open_price": 3730,
@@ -704,6 +759,8 @@
           4500,
           4745,
           4745,
+          4745,
+          4745,
           4745
         ]
       },
@@ -718,7 +775,7 @@
     {
       "code": "461030",
       "name": "아이엠비디엑스",
-      "rank": 4,
+      "rank": 5,
       "trade_amount": 1176000000,
       "change_pct": 26.56,
       "close_price": 2740,
@@ -903,6 +960,8 @@
           2445,
           2535,
           2690,
+          2740,
+          2740,
           2740,
           2740,
           2740,
