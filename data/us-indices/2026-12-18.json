@@ -6295,17 +6295,17 @@
       "impact_high": true
     },
     {
+      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
+      "published_ts": 1797602400.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026121897947",
       "published_ts": 1797600109.0,
-      "impact_high": false
-    },
-    {
-      "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
-      "published_ts": 1797594180.0,
       "impact_high": false
     },
     {
@@ -6344,21 +6344,19 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "186a8fcf005c3c62b7f15e0801bd4c58e0f43786a9ba70497551826eff99667a",
+  "_article_sig": "6c218df8a43c447d23b14d4c488132d97f1934759250afdfc413c1c5d39c2e9d",
   "built_at_kst": "2026-12-18T07:00:28.922380+09:00",
   "futures": {
-    "as_of_kst": "2026-12-18T23:00:08.730656+09:00",
+    "as_of_kst": "2026-12-18T23:10:11.990838+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7239.25,
-        "change_pct": -0.3,
+        "point": 7250.0,
+        "change_pct": -0.15,
         "spark": [
           7251.25,
-          7245.0,
-          7243.5,
           7241.0,
           7241.5,
           7243.0,
@@ -6396,21 +6394,23 @@
           7239.75,
           7239.5,
           7244.0,
-          7239.25
+          7250.0,
+          7248.25,
+          7250.0
         ],
         "candle": {
           "o": 7251.25,
           "h": 7256.75,
           "l": 7218.5,
-          "c": 7239.25
+          "c": 7249.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 13.32,
-          "high_change_pct": -8.06
+          "low_change_pct": 13.48,
+          "high_change_pct": -7.93
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7251.25,
             "h": 7256.75,
             "l": 7218.5,
-            "c": 7239.25,
-            "v": 202432
+            "c": 7249.5,
+            "v": 211332
           }
         ],
         "rollover_gaps": [],
@@ -8436,15 +8436,15 @@
           "sources": [
             {
               "name": "WSJ",
+              "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
               "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
             }
           ]
         }
@@ -8452,11 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27482.0,
-        "change_pct": -0.67,
+        "point": 27531.25,
+        "change_pct": -0.49,
         "spark": [
           27539.5,
-          27542.75,
           27529.5,
           27515.25,
           27523.25,
@@ -8495,21 +8494,22 @@
           27497.25,
           27480.0,
           27497.5,
-          27482.0
+          27531.25,
+          27531.25
         ],
         "candle": {
           "o": 27539.5,
           "h": 27608.75,
           "l": 27371.0,
-          "c": 27479.75
+          "c": 27524.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 18.76,
-          "high_change_pct": -12.72
+          "low_change_pct": 18.95,
+          "high_change_pct": -12.57
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27539.5,
             "h": 27608.75,
             "l": 27371.0,
-            "c": 27479.75,
-            "v": 127810
+            "c": 27524.25,
+            "v": 130654
           }
         ],
         "rollover_gaps": [
@@ -10570,13 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 49365.0,
-        "change_pct": -0.0,
+        "point": 49391.0,
+        "change_pct": 0.05,
         "spark": [
           49406.0,
-          49372.0,
-          49381.0,
-          49376.0,
           49364.0,
           49355.0,
           49363.0,
@@ -10613,21 +10610,24 @@
           49319.0,
           49324.0,
           49341.0,
-          49365.0
+          49365.0,
+          49399.0,
+          49365.0,
+          49391.0
         ],
         "candle": {
           "o": 49406.0,
           "h": 49443.0,
           "l": 49224.0,
-          "c": 49338.0
+          "c": 49391.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 8.62,
-          "high_change_pct": -9.46
+          "low_change_pct": 8.73,
+          "high_change_pct": -9.36
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 49406.0,
             "h": 49443.0,
             "l": 49224.0,
-            "c": 49338.0,
-            "v": 17145
+            "c": 49391.0,
+            "v": 17362
           }
         ],
         "rollover_gaps": [],
@@ -12652,16 +12652,16 @@
           "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
           "sources": [
             {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
+            },
+            {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/consumers/u-k-consumer-confidence-stalls-amid-holiday-season-8c897e00?mod=rss_socialeconomyfeed"
             },
             {
               "name": "WSJ경제",
               "url": "https://www.wsj.com/economy/german-consumer-confidence-falls-to-eight-month-low-on-high-prices-20db8921?mod=rss_socialeconomyfeed"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
             }
           ]
         }
@@ -12669,7 +12669,7 @@
     ]
   },
   "regular_open": false,
-  "intraday_refreshed_kst": "2026-12-18T23:00:13.247414+09:00",
+  "intraday_refreshed_kst": "2026-12-18T23:12:12.305498+09:00",
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
@@ -12693,15 +12693,15 @@
       "sources": [
         {
           "name": "WSJ",
+          "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ",
           "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
         }
       ]
     },
@@ -12709,16 +12709,16 @@
       "summary": "금융·산업재·에너지 관련 매크로 뉴스가 다우 선물의 경기민감 흐름에 영향을 주는 흐름",
       "sources": [
         {
+          "name": "WSJ",
+          "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main"
+        },
+        {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/consumers/u-k-consumer-confidence-stalls-amid-holiday-season-8c897e00?mod=rss_socialeconomyfeed"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/german-consumer-confidence-falls-to-eight-month-low-on-high-prices-20db8921?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
         }
       ]
     }
