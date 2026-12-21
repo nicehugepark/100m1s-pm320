@@ -1,5 +1,5 @@
 {
-  "trade_date_local": "2026-12-18",
+  "trade_date_local": "2026-12-21",
   "indices": [
     {
       "name": "NASDAQ",
@@ -2089,7 +2089,7 @@
           }
         ]
       },
-      "session_open": false
+      "session_open": true
     },
     {
       "name": "S&P500",
@@ -4179,17 +4179,17 @@
           }
         ]
       },
-      "session_open": false
+      "session_open": true
     },
     {
       "name": "DOW",
-      "point": 49574.63,
-      "change_pct": 1.23,
+      "point": 49729.37,
+      "change_pct": 0.31,
       "candle": {
-        "o": 49158.93,
-        "h": 49850.11,
-        "l": 49019.63,
-        "c": 49574.63
+        "o": 49729.37,
+        "h": 49729.37,
+        "l": 49729.37,
+        "c": 49729.37
       },
       "range_240d": {
         "low": 45166.64,
@@ -6207,50 +6207,18 @@
           "l": 49019.63,
           "c": 49574.63,
           "v": 1240573574
+        },
+        {
+          "date": "2026-12-21",
+          "o": 49729.37,
+          "h": 49729.37,
+          "l": 49729.37,
+          "c": 49729.37
         }
       ],
       "spark": [
-        49158.93,
-        49662.71,
-        49635.35,
-        49649.95,
-        49673.56,
-        49624.46,
-        49599.02,
-        49618.43,
-        49588.67,
-        49622.26,
-        49625.17,
-        49589.81,
-        49613.34,
-        49619.47,
-        49625.34,
-        49659.67,
-        49641.49,
-        49632.94,
-        49612.12,
-        49609.62,
-        49593.3,
-        49609.94,
-        49614.74,
-        49645.95,
-        49670.01,
-        49663.07,
-        49682.71,
-        49698.14,
-        49685.64,
-        49686.04,
-        49667.85,
-        49634.63,
-        49638.52,
-        49646.62,
-        49659.14,
-        49666.61,
-        49657.75,
-        49609.4,
-        49643.88,
-        49595.67,
-        49574.63
+        49729.37,
+        49729.37
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6269,7 +6237,8 @@
           }
         ]
       },
-      "session_open": false
+      "session_open": true,
+      "trade_date_local": "2026-12-21"
     }
   ],
   "news_chips": [
@@ -6281,10 +6250,17 @@
       "impact_high": true
     },
     {
+      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews",
+      "published_ts": 1797863040.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026122139357",
-      "published_ts": 1797856457.0,
+      "url": "https://www.hankyung.com/article/2026122139677",
+      "published_ts": 1797859762.0,
       "impact_high": false
     },
     {
@@ -6299,13 +6275,6 @@
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
       "published_ts": 1797853260.0,
-      "impact_high": false
-    },
-    {
-      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/health/pharma/americas-drugmakers-cant-quit-china-98509730?mod=rss_markets_main",
-      "published_ts": 1797849000.0,
       "impact_high": false
     },
     {
@@ -6337,13 +6306,17 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "6e38fd120c15c5217e5eccc02442b51540d3d8a7c273925181ab612777e70224",
+  "_article_sig": "c26c2f0ed5b8b11e23b46d6c2c38170d7979fdc3474c27f5d37e073e1a810f8b",
   "built_at_kst": "2026-12-19T07:01:59.267520+09:00",
-  "regular_open": false,
+  "regular_open": true,
   "_futures_news": {
     "NASDAQ": {
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
+        {
+          "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews"
+        },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
@@ -6351,10 +6324,6 @@
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main"
         }
       ]
     },
@@ -6393,20 +6362,18 @@
       ]
     }
   },
-  "intraday_refreshed_kst": "2026-12-21T23:20:15.616449+09:00",
+  "intraday_refreshed_kst": "2026-12-21T23:30:27.485225+09:00",
   "futures": {
-    "as_of_kst": "2026-12-21T23:20:10.874678+09:00",
+    "as_of_kst": "2026-12-21T23:30:04.370360+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7411.25,
-        "change_pct": 0.53,
+        "point": 7417.0,
+        "change_pct": 0.61,
         "spark": [
           7380.0,
-          7403.0,
-          7404.75,
           7402.0,
           7403.0,
           7404.5,
@@ -6444,21 +6411,23 @@
           7410.25,
           7411.0,
           7409.75,
-          7411.25
+          7417.0,
+          7413.75,
+          7417.0
         ],
         "candle": {
           "o": 7380.0,
           "h": 7418.0,
           "l": 7354.5,
-          "c": 7411.25
+          "c": 7417.0
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 16.01,
-          "high_change_pct": -5.88
+          "low_change_pct": 16.1,
+          "high_change_pct": -5.8
         },
         "daily_expanded": [
           {
@@ -8466,8 +8435,8 @@
             "o": 7380.0,
             "h": 7418.0,
             "l": 7354.5,
-            "c": 7411.25,
-            "v": 214125
+            "c": 7417.0,
+            "v": 225461
           }
         ],
         "rollover_gaps": [],
@@ -8492,12 +8461,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 28242.0,
-        "change_pct": 0.44,
+        "point": 28263.25,
+        "change_pct": 0.52,
         "spark": [
           28126.0,
-          28275.75,
-          28290.0,
           28267.0,
           28267.25,
           28279.25,
@@ -8535,21 +8502,23 @@
           28232.75,
           28242.25,
           28223.75,
-          28242.0
+          28261.75,
+          28259.25,
+          28263.25
         ],
         "candle": {
           "o": 28126.0,
           "h": 28342.25,
           "l": 27988.75,
-          "c": 28242.0
+          "c": 28263.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 22.05,
-          "high_change_pct": -10.3
+          "low_change_pct": 22.14,
+          "high_change_pct": -10.23
         },
         "daily_expanded": [
           {
@@ -10557,8 +10526,8 @@
             "o": 28126.0,
             "h": 28342.25,
             "l": 27988.75,
-            "c": 28242.0,
-            "v": 123960
+            "c": 28263.25,
+            "v": 126612
           }
         ],
         "rollover_gaps": [
@@ -10585,16 +10554,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "WSJ세계",
+              "url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9?mod=rss_worldnews"
+            },
+            {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ",
-              "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main"
             }
           ]
         }
@@ -10602,11 +10571,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50199.0,
-        "change_pct": 0.39,
+        "point": 50225.0,
+        "change_pct": 0.44,
         "spark": [
           50071.0,
-          50100.0,
           50106.0,
           50102.0,
           50111.0,
@@ -10645,21 +10613,22 @@
           50203.0,
           50197.0,
           50186.0,
-          50199.0
+          50225.0,
+          50225.0
         ],
         "candle": {
           "o": 50071.0,
           "h": 50283.0,
           "l": 49897.0,
-          "c": 50199.0
+          "c": 50225.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.51,
-          "high_change_pct": -7.88
+          "low_change_pct": 10.57,
+          "high_change_pct": -7.83
         },
         "daily_expanded": [
           {
@@ -12667,8 +12636,8 @@
             "o": 50071.0,
             "h": 50283.0,
             "l": 49897.0,
-            "c": 50199.0,
-            "v": 17639
+            "c": 50225.0,
+            "v": 17987
           }
         ],
         "rollover_gaps": [],
