@@ -6276,6 +6276,13 @@
     {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
+      "url": "https://www.hankyung.com/article/2026122134167",
+      "published_ts": 1797839394.0,
+      "impact_high": false
+    },
+    {
+      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
+      "source": "한경국제",
       "url": "https://www.hankyung.com/article/202612213229H",
       "published_ts": 1797836679.0,
       "impact_high": false
@@ -6316,13 +6323,6 @@
       "impact_high": false
     },
     {
-      "summary": "관세와 통상 정책 불확실성이 글로벌 공급망과 경기민감주 부담으로 이어지는 흐름",
-      "source": "WSJ경제",
-      "url": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_socialeconomyfeed",
-      "published_ts": 1797620520.0,
-      "impact_high": false
-    },
-    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ경제",
       "url": "https://www.wsj.com/economy/canada-retail-sales-ease-again-after-1-drop-in-october-d4c0883e?mod=rss_socialeconomyfeed",
@@ -6344,7 +6344,7 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "66abca2184446e5187c38727fc51cf9a75bbb8dbe7e4e193134715be3a3c96eb",
+  "_article_sig": "d3a07f8ff6dbf1b243dd8b1f7d343b381c6199d5af50d495aa32c7a8b4065cdf",
   "built_at_kst": "2026-12-19T07:01:59.267520+09:00",
   "regular_open": false,
   "_futures_news": {
@@ -6400,16 +6400,16 @@
       ]
     }
   },
-  "intraday_refreshed_kst": "2026-12-21T17:10:10.003926+09:00",
+  "intraday_refreshed_kst": "2026-12-21T17:20:24.543604+09:00",
   "futures": {
-    "as_of_kst": "2026-12-21T17:10:04.464522+09:00",
+    "as_of_kst": "2026-12-21T17:20:04.683147+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7394.5,
-        "change_pct": 0.31,
+        "point": 7398.25,
+        "change_pct": 0.36,
         "spark": [
           7380.0,
           7382.75,
@@ -6449,21 +6449,22 @@
           7396.25,
           7394.75,
           7396.75,
-          7394.5
+          7398.25,
+          7398.25
         ],
         "candle": {
           "o": 7380.0,
           "h": 7402.5,
           "l": 7354.5,
-          "c": 7394.5
+          "c": 7398.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.75,
-          "high_change_pct": -6.09
+          "low_change_pct": 15.81,
+          "high_change_pct": -6.04
         },
         "daily_expanded": [
           {
@@ -8471,8 +8472,8 @@
             "o": 7380.0,
             "h": 7402.5,
             "l": 7354.5,
-            "c": 7394.5,
-            "v": 101717
+            "c": 7398.5,
+            "v": 105264
           }
         ],
         "rollover_gaps": [],
@@ -8497,8 +8498,8 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 28283.0,
-        "change_pct": 0.59,
+        "point": 28302.0,
+        "change_pct": 0.65,
         "spark": [
           28126.0,
           28252.25,
@@ -8537,21 +8538,23 @@
           28292.5,
           28290.5,
           28282.5,
-          28283.0
+          28315.0,
+          28312.5,
+          28302.0
         ],
         "candle": {
           "o": 28126.0,
-          "h": 28320.0,
+          "h": 28326.25,
           "l": 27988.75,
-          "c": 28288.0
+          "c": 28312.5
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 22.25,
-          "high_change_pct": -10.15
+          "low_change_pct": 22.35,
+          "high_change_pct": -10.07
         },
         "daily_expanded": [
           {
@@ -10557,10 +10560,10 @@
           {
             "date": "2026-12-21",
             "o": 28126.0,
-            "h": 28320.0,
+            "h": 28326.25,
             "l": 27988.75,
-            "c": 28288.0,
-            "v": 79795
+            "c": 28312.5,
+            "v": 81605
           }
         ],
         "rollover_gaps": [
@@ -10604,8 +10607,8 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50008.0,
-        "change_pct": 0.01,
+        "point": 49983.0,
+        "change_pct": -0.04,
         "spark": [
           50071.0,
           49918.0,
@@ -10645,21 +10648,22 @@
           50027.0,
           50013.0,
           50005.0,
-          50008.0
+          50001.0,
+          49983.0
         ],
         "candle": {
           "o": 50071.0,
           "h": 50103.0,
           "l": 49897.0,
-          "c": 50008.0
+          "c": 50002.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.09,
-          "high_change_pct": -8.23
+          "low_change_pct": 10.08,
+          "high_change_pct": -8.24
         },
         "daily_expanded": [
           {
@@ -12667,8 +12671,8 @@
             "o": 50071.0,
             "h": 50103.0,
             "l": 49897.0,
-            "c": 50008.0,
-            "v": 10280
+            "c": 50002.0,
+            "v": 10593
           }
         ],
         "rollover_gaps": [],
