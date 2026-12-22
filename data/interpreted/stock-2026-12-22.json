@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T09:57:09.810408",
+  "generated_at": "2026-12-22T10:05:54.433149",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,11 +14,11 @@
       "code": "054920",
       "name": "한컴위드",
       "rank": 1,
-      "trade_amount": 123200000000,
-      "change_pct": 16.46,
-      "close_price": 7570,
+      "trade_amount": 134084000000,
+      "change_pct": 20.77,
+      "close_price": 7850,
       "open_price": 6600,
-      "high_price": 7570,
+      "high_price": 8220,
       "low_price": 6270,
       "industry": "소프트웨어 개발 및 공급업",
       "sector": "전자상거래 보안 솔루션",
@@ -114,17 +114,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -1.38,
-      "index_multiple_current": -11.93,
+      "index_change_pct": -1.55,
+      "index_multiple_current": -13.4,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 8980,
         "high_date": "2026-05-07",
-        "high_pct": -15.7,
+        "high_pct": -12.58,
         "low": 2795,
         "low_date": "2026-07-21",
-        "low_pct": 170.84,
-        "current": 7570
+        "low_pct": 180.86,
+        "current": 7850
       },
       "daily_20": [
         {
@@ -263,13 +263,31 @@
         {
           "date": "2026-12-22",
           "o": 6600,
-          "h": 7570,
+          "h": 8220,
           "l": 6270,
-          "c": 7570
+          "c": 7850
         }
       ],
-      "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "intraday": {
+        "step_min": 5,
+        "open": 6600,
+        "base": 6600,
+        "prices": [
+          6600,
+          6900,
+          6890,
+          7320,
+          7250,
+          7750,
+          7810,
+          8000,
+          7860,
+          8110,
+          8120,
+          7820,
+          7840
+        ]
+      },
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰",
@@ -280,9 +298,9 @@
       "code": "211270",
       "name": "AP위성",
       "rank": 2,
-      "trade_amount": 61733000000,
-      "change_pct": 14.65,
-      "close_price": 12050,
+      "trade_amount": 72754000000,
+      "change_pct": 19.12,
+      "close_price": 12520,
       "open_price": 10780,
       "high_price": 12890,
       "low_price": 10670,
@@ -308,19 +326,36 @@
         "2026-12-09",
         "2026-12-22"
       ],
-      "news": [],
-      "fallback": true,
-      "index_change_pct": -1.38,
-      "index_multiple_current": -10.62,
+      "news": [
+        {
+          "title": "우주항공업 글로벌 투자 확대에 관련주 줄강세…AP위성, 14%대↑",
+          "url": "https://www.mk.co.kr/news/stock/12240011",
+          "source": "매경",
+          "published_at": "2026-12-22T00:48:35",
+          "causal_chain": "",
+          "macro_event": null,
+          "newzy_freshness": null,
+          "newzy_persistence": null,
+          "newzy_magnitude": null,
+          "newzy_virality": null,
+          "newzy_tradability": null,
+          "newzy_score": null,
+          "newzy_verdict": null,
+          "article_type": null
+        }
+      ],
+      "fallback": false,
+      "index_change_pct": -1.55,
+      "index_multiple_current": -12.34,
       "index_multiple_eligible": false,
       "range_240d": {
         "high": 22400,
         "high_date": "2026-02-03",
-        "high_pct": -46.21,
+        "high_pct": -44.11,
         "low": 5720,
         "low_date": "2026-07-30",
-        "low_pct": 110.66,
-        "current": 12050
+        "low_pct": 118.88,
+        "current": 12520
       },
       "daily_20": [
         {
@@ -461,7 +496,7 @@
           "o": 10780,
           "h": 12890,
           "l": 10670,
-          "c": 12050
+          "c": 12520
         }
       ],
       "intraday": {
@@ -479,7 +514,9 @@
           12270,
           12140,
           11930,
-          11970
+          12090,
+          12400,
+          12330
         ]
       },
       "togusa_verdict": "neutral",
