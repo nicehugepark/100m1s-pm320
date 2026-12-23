@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T09:25:39.990453",
+  "generated_at": "2026-12-23T09:35:22.502020",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -14,9 +14,9 @@
       "code": "211270",
       "name": "AP위성",
       "rank": 1,
-      "trade_amount": 89902000000,
-      "change_pct": 10.86,
-      "close_price": 15000,
+      "trade_amount": 96157000000,
+      "change_pct": 3.1,
+      "close_price": 13950,
       "open_price": 13890,
       "high_price": 15970,
       "low_price": 13780,
@@ -81,17 +81,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -0.39,
-      "index_multiple_current": -27.85,
-      "index_multiple_eligible": false,
+      "index_change_pct": 0.09,
+      "index_multiple_current": 34.44,
+      "index_multiple_eligible": true,
       "range_240d": {
         "high": 22400,
         "high_date": "2026-02-03",
-        "high_pct": -33.04,
+        "high_pct": -37.72,
         "low": 5720,
         "low_date": "2026-07-30",
-        "low_pct": 162.24,
-        "current": 15000
+        "low_pct": 143.88,
+        "current": 13950
       },
       "daily_20": [
         {
@@ -232,11 +232,23 @@
           "o": 13890,
           "h": 15970,
           "l": 13780,
-          "c": 15000
+          "c": 13950
         }
       ],
-      "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "intraday": {
+        "step_min": 5,
+        "open": 13890,
+        "base": 13890,
+        "prices": [
+          13890,
+          15550,
+          14590,
+          14300,
+          14200,
+          13980,
+          13930
+        ]
+      },
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰",
@@ -247,14 +259,14 @@
       "code": "199480",
       "name": "뱅크웨어글로벌",
       "rank": 2,
-      "trade_amount": 1105000000,
+      "trade_amount": 1144000000,
       "change_pct": 30.3,
       "close_price": 4150,
       "open_price": 3450,
       "high_price": 4150,
       "low_price": 3380,
-      "industry": null,
-      "sector": null,
+      "industry": "소프트웨어 개발 및 공급업",
+      "sector": "국내외 은행 및 금융기업 대상 코어뱅킹 소프트웨어",
       "themes": [],
       "theme_paths": [],
       "pick_count": 1,
@@ -266,6 +278,9 @@
       ],
       "news": [],
       "fallback": true,
+      "index_change_pct": 0.09,
+      "index_multiple_current": 336.67,
+      "index_multiple_eligible": true,
       "range_240d": {
         "high": 7670,
         "high_date": "2026-01-27",
@@ -417,8 +432,22 @@
           "c": 4150
         }
       ],
+      "intraday": {
+        "step_min": 5,
+        "open": 3450,
+        "base": 3450,
+        "prices": [
+          3450,
+          4150,
+          4150,
+          4150,
+          4150,
+          4150,
+          4150
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "weak_bear",
       "theme_leader": false,
       "hugepark_grade": "주의"
