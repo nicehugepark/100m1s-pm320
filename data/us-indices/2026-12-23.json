@@ -6274,11 +6274,25 @@
   ],
   "news_chips": [
     {
+      "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main",
+      "published_ts": 1798025760.0,
+      "impact_high": true
+    },
+    {
       "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
       "published_ts": 1798019576.0,
       "impact_high": true
+    },
+    {
+      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
+      "source": "WSJ",
+      "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
+      "published_ts": 1798025460.0,
+      "impact_high": false
     },
     {
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
@@ -6302,24 +6316,10 @@
       "impact_high": false
     },
     {
-      "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/2026122389997",
-      "published_ts": 1798020324.0,
-      "impact_high": false
-    },
-    {
       "summary": "금융권 규제와 신용 리스크 이슈가 대형 금융주 심리에 영향을 주는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026122388281",
       "published_ts": 1798016660.0,
-      "impact_high": false
-    },
-    {
-      "summary": "반도체 수요와 공급망 뉴스가 기술주 투자심리의 핵심 변수로 작용하는 흐름",
-      "source": "한경국제",
-      "url": "https://www.hankyung.com/article/202612238074i",
-      "published_ts": 1798006343.0,
       "impact_high": false
     },
     {
@@ -6344,20 +6344,19 @@
       "impact_high": true
     }
   ],
-  "_article_sig": "5edf7f7de8e1e40fe33fed44c731cbff92ed524aa739869feb338a27f45acb4c",
+  "_article_sig": "cf427074150b93c8f664d9e913d8e21e6ec83899d1abcaa80999ac4515f75edb",
   "built_at_kst": "2026-12-23T07:01:38.055705+09:00",
   "futures": {
-    "as_of_kst": "2026-12-23T20:30:12.084738+09:00",
+    "as_of_kst": "2026-12-23T20:40:05.843557+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7394.0,
-        "change_pct": 0.14,
+        "point": 7393.0,
+        "change_pct": 0.13,
         "spark": [
           7391.0,
-          7388.0,
           7384.0,
           7384.25,
           7385.75,
@@ -6396,21 +6395,22 @@
           7396.0,
           7394.25,
           7393.0,
-          7394.0
+          7391.25,
+          7393.0
         ],
         "candle": {
           "o": 7391.0,
           "h": 7398.75,
           "l": 7353.75,
-          "c": 7394.0
+          "c": 7391.25
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 15.74,
-          "high_change_pct": -6.1
+          "low_change_pct": 15.7,
+          "high_change_pct": -6.13
         },
         "daily_expanded": [
           {
@@ -8426,8 +8426,8 @@
             "o": 7391.0,
             "h": 7398.75,
             "l": 7353.75,
-            "c": 7394.0,
-            "v": 94874
+            "c": 7391.25,
+            "v": 95722
           }
         ],
         "rollover_gaps": [],
@@ -8452,12 +8452,10 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 27821.0,
-        "change_pct": 0.02,
+        "point": 27813.25,
+        "change_pct": -0.0,
         "spark": [
           27880.5,
-          27838.0,
-          27807.5,
           27807.5,
           27810.0,
           27820.75,
@@ -8495,21 +8493,23 @@
           27838.0,
           27822.25,
           27819.25,
-          27821.0
+          27811.75,
+          27814.5,
+          27813.25
         ],
         "candle": {
           "o": 27880.5,
           "h": 27936.25,
           "l": 27585.0,
-          "c": 27821.0
+          "c": 27813.25
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 20.23,
-          "high_change_pct": -11.63
+          "low_change_pct": 20.2,
+          "high_change_pct": -11.66
         },
         "daily_expanded": [
           {
@@ -10525,8 +10525,8 @@
             "o": 27880.5,
             "h": 27936.25,
             "l": 27585.0,
-            "c": 27821.0,
-            "v": 92754
+            "c": 27813.25,
+            "v": 93311
           }
         ],
         "rollover_gaps": [
@@ -10554,15 +10554,15 @@
           "sources": [
             {
               "name": "WSJ",
+              "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main"
+            },
+            {
+              "name": "WSJ",
               "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main"
             },
             {
               "name": "WSJ",
               "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main"
-            },
-            {
-              "name": "WSJ경제",
-              "url": "https://www.wsj.com/economy/central-banking/bank-of-thailand-keeps-policy-rate-unchanged-6267f0c5?mod=rss_socialeconomyfeed"
             }
           ]
         }
@@ -10570,11 +10570,10 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50353.0,
-        "change_pct": 0.36,
+        "point": 50335.0,
+        "change_pct": 0.32,
         "spark": [
           50207.0,
-          50228.0,
           50208.0,
           50216.0,
           50216.0,
@@ -10613,21 +10612,22 @@
           50362.0,
           50353.0,
           50342.0,
-          50353.0
+          50335.0,
+          50335.0
         ],
         "candle": {
           "o": 50207.0,
           "h": 50369.0,
           "l": 50117.0,
-          "c": 50353.0
+          "c": 50335.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 10.85,
-          "high_change_pct": -7.6
+          "low_change_pct": 10.81,
+          "high_change_pct": -7.63
         },
         "daily_expanded": [
           {
@@ -12643,8 +12643,8 @@
             "o": 50207.0,
             "h": 50369.0,
             "l": 50117.0,
-            "c": 50353.0,
-            "v": 10003
+            "c": 50335.0,
+            "v": 10090
           }
         ],
         "rollover_gaps": [],
@@ -12675,15 +12675,15 @@
       "sources": [
         {
           "name": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main"
+        },
+        {
+          "name": "WSJ",
           "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main"
         },
         {
           "name": "WSJ",
           "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main"
-        },
-        {
-          "name": "WSJ경제",
-          "url": "https://www.wsj.com/economy/central-banking/bank-of-thailand-keeps-policy-rate-unchanged-6267f0c5?mod=rss_socialeconomyfeed"
         }
       ]
     },
@@ -12722,5 +12722,5 @@
       ]
     }
   },
-  "intraday_refreshed_kst": "2026-12-23T20:30:16.467974+09:00"
+  "intraday_refreshed_kst": "2026-12-23T20:40:31.604995+09:00"
 }
