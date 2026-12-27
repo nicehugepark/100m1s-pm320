@@ -6274,6 +6274,13 @@
   ],
   "news_chips": [
     {
+      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
+      "source": "한경국제",
+      "url": "https://www.hankyung.com/article/202612284718i",
+      "published_ts": 1798413654.0,
+      "impact_high": true
+    },
+    {
       "summary": "지정학 리스크와 에너지 가격 변동이 위험자산 심리에 부담으로 작용하는 흐름",
       "source": "WSJ세계",
       "url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews",
@@ -6309,13 +6316,6 @@
       "impact_high": false
     },
     {
-      "summary": "AI 인프라 투자 이슈가 기술주와 전력 인프라 섹터의 차별화 요인으로 부각되는 흐름",
-      "source": "WSJ",
-      "url": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
-      "published_ts": 1798390140.0,
-      "impact_high": false
-    },
-    {
       "summary": "미국 주요 지수 변동성이 확대되며 섹터별 차별화가 커지는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
@@ -6344,7 +6344,7 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "b89ed74d99cf9619eb5d39f43c69475e4592a25f9d6d3e72d272f9fabffef740",
+  "_article_sig": "f9e49680f66eb8220a6707a0fe752c7a35914f6c38dada9aa9a22df2966d26c4",
   "built_at_kst": "2026-12-26T07:02:16.499788+09:00",
   "regular_open": false,
   "_futures_news": {
@@ -6352,16 +6352,16 @@
       "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
       "sources": [
         {
+          "name": "한경국제",
+          "url": "https://www.hankyung.com/article/202612284718i"
+        },
+        {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews"
         },
         {
           "name": "WSJ세계",
           "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews"
-        },
-        {
-          "name": "한경국제",
-          "url": "https://www.hankyung.com/article/2026122845357"
         }
       ]
     },
@@ -6400,36 +6400,38 @@
       ]
     }
   },
-  "intraday_refreshed_kst": "2026-12-28T08:23:31.057188+09:00",
+  "intraday_refreshed_kst": "2026-12-28T08:30:33.576608+09:00",
   "futures": {
-    "as_of_kst": "2026-12-28T08:20:08.625413+09:00",
+    "as_of_kst": "2026-12-28T08:30:05.783661+09:00",
     "session_open": true,
     "futures": [
       {
         "name": "S&P500 선물",
         "label_note": "S&P500 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 7480.0,
-        "change_pct": -0.19,
+        "point": 7475.5,
+        "change_pct": -0.25,
         "spark": [
           7488.5,
           7481.75,
           7479.75,
           7475.25,
-          7480.0
+          7476.25,
+          7474.75,
+          7475.5
         ],
         "candle": {
           "o": 7488.5,
           "h": 7498.0,
-          "l": 7478.75,
-          "c": 7480.0
+          "l": 7473.0,
+          "c": 7475.5
         },
         "range_240d": {
           "low": 6388.25,
           "high": 7874.0,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 17.09,
-          "high_change_pct": -5.0
+          "low_change_pct": 17.02,
+          "high_change_pct": -5.06
         },
         "daily_expanded": [
           {
@@ -8436,9 +8438,9 @@
             "date": "2026-12-27",
             "o": 7488.5,
             "h": 7498.0,
-            "l": 7478.75,
-            "c": 7480.0,
-            "v": 4013
+            "l": 7473.0,
+            "c": 7475.5,
+            "v": 6261
           }
         ],
         "rollover_gaps": [],
@@ -8463,28 +8465,30 @@
       {
         "name": "나스닥100 선물",
         "label_note": "나스닥100 E-mini 선물 (나스닥종합과 다른 100종목 기준)",
-        "point": 28182.5,
-        "change_pct": -0.32,
+        "point": 28154.0,
+        "change_pct": -0.42,
         "spark": [
           28230.0,
           28187.25,
           28183.5,
           28145.0,
-          28182.5
+          28155.75,
+          28160.75,
+          28154.0
         ],
         "candle": {
           "o": 28230.0,
           "h": 28283.0,
-          "l": 28172.25,
-          "c": 28186.25
+          "l": 28118.0,
+          "c": 28154.0
         },
         "range_240d": {
           "low": 23139.75,
           "high": 31483.25,
           "low_date": "2026-03-30",
           "high_date": "2026-10-06",
-          "low_change_pct": 21.81,
-          "high_change_pct": -10.47
+          "low_change_pct": 21.67,
+          "high_change_pct": -10.57
         },
         "daily_expanded": [
           {
@@ -10491,9 +10495,9 @@
             "date": "2026-12-27",
             "o": 28230.0,
             "h": 28283.0,
-            "l": 28172.25,
-            "c": 28186.25,
-            "v": 2616
+            "l": 28118.0,
+            "c": 28154.0,
+            "v": 4979
           }
         ],
         "rollover_gaps": [
@@ -10520,16 +10524,16 @@
           "summary": "AI·반도체와 금리 민감 뉴스가 나스닥100 선물의 변동성 요인으로 부각되는 흐름",
           "sources": [
             {
+              "name": "한경국제",
+              "url": "https://www.hankyung.com/article/202612284718i"
+            },
+            {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea?mod=rss_worldnews"
             },
             {
               "name": "WSJ세계",
               "url": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews"
-            },
-            {
-              "name": "한경국제",
-              "url": "https://www.hankyung.com/article/2026122845357"
             }
           ]
         }
@@ -10537,28 +10541,29 @@
       {
         "name": "다우 선물",
         "label_note": "다우 E-mini 선물 (현물 지수와 별개 기초자산)",
-        "point": 50821.0,
-        "change_pct": -0.12,
+        "point": 50816.0,
+        "change_pct": -0.13,
         "spark": [
           50852.0,
           50841.0,
           50820.0,
           50808.0,
-          50821.0
+          50816.0,
+          50816.0
         ],
         "candle": {
           "o": 50852.0,
           "h": 50889.0,
-          "l": 50808.0,
-          "c": 50821.0
+          "l": 50797.0,
+          "c": 50816.0
         },
         "range_240d": {
           "low": 45424.0,
           "high": 54494.0,
           "low_date": "2026-03-27",
           "high_date": "2026-08-05",
-          "low_change_pct": 11.88,
-          "high_change_pct": -6.74
+          "low_change_pct": 11.87,
+          "high_change_pct": -6.75
         },
         "daily_expanded": [
           {
@@ -12565,9 +12570,9 @@
             "date": "2026-12-27",
             "o": 50852.0,
             "h": 50889.0,
-            "l": 50808.0,
-            "c": 50821.0,
-            "v": 303
+            "l": 50797.0,
+            "c": 50816.0,
+            "v": 550
           }
         ],
         "rollover_gaps": [],
