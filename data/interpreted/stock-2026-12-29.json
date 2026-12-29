@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:25:57.806294",
+  "generated_at": "2026-12-29T09:29:29.926804",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -227,9 +227,9 @@
       },
       "credit_risk": true,
       "credit_reason": "회사한도초과",
-      "togusa_verdict": "weak_bear",
+      "togusa_verdict": "neutral",
       "theme_leader": false,
-      "hugepark_grade": "주의"
+      "hugepark_grade": "관찰"
     },
     {
       "code": "064400",
@@ -282,7 +282,7 @@
           "url": "https://www.fnnews.com/news/202612091056565517",
           "source": "파이낸셜뉴스",
           "published_at": "2026-12-10T11:20:05.515458",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -448,7 +448,12 @@
           "l": 105600,
           "c": 106700
         }
-      ]
+      ],
+      "togusa_verdict": "neutral",
+      "theme_leader": true,
+      "hugepark_grade": "관찰",
+      "causal_chain": "",
+      "parent_theme": ""
     },
     {
       "code": "290560",
@@ -738,8 +743,17 @@
       "low_price": 514,
       "industry": "부동산 임대 및 공급업",
       "sector": "프랑스 파리 소재 크리스탈파크, 프랑스 아마존 라스트마일 물류센터, 인천 항동 스마트물류센터",
-      "themes": [],
-      "theme_paths": [],
+      "themes": [
+        "저PBR"
+      ],
+      "theme_paths": [
+        {
+          "name": "저PBR",
+          "path": [
+            "저PBR"
+          ]
+        }
+      ],
       "pick_count": 1,
       "prev_pick": {
         "date": "2026-07-10",
@@ -922,9 +936,9 @@
       },
       "credit_risk": true,
       "credit_reason": "회사한도초과",
-      "togusa_verdict": "weak_bear",
-      "theme_leader": false,
-      "hugepark_grade": "주의"
+      "togusa_verdict": "neutral",
+      "theme_leader": true,
+      "hugepark_grade": "관찰"
     }
   ]
 }
