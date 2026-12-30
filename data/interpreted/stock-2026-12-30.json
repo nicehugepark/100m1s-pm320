@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T09:08:45.027323",
+  "generated_at": "2026-12-30T09:15:38.957715",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -13,12 +13,12 @@
     {
       "code": "263860",
       "name": "지니언스",
-      "rank": 2,
-      "trade_amount": 56594000000,
-      "change_pct": 18.84,
-      "close_price": 92100,
+      "rank": 1,
+      "trade_amount": 113111000000,
+      "change_pct": 27.35,
+      "close_price": 98700,
       "open_price": 83900,
-      "high_price": 92200,
+      "high_price": 100000,
       "low_price": 83500,
       "industry": "소프트웨어 개발 및 공급업",
       "sector": "네트워크 접근 제어 솔루션(NAC), 단말기반 지능형 위협 탐지 대응 솔루션(EDR)",
@@ -40,14 +40,15 @@
         "change_pct": -0.13,
         "trade_amount": 110835000000
       },
-      "bullish_today": false,
-      "bullish_streak": 0,
+      "bullish_today": true,
+      "bullish_streak": 1,
       "bullish_dates": [
         "2026-11-25",
         "2026-11-30",
         "2026-12-07",
         "2026-12-10",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-30"
       ],
       "news": [
         {
@@ -132,17 +133,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -0.22,
-      "index_multiple_current": -85.64,
-      "index_multiple_eligible": false,
+      "index_change_pct": 0.4,
+      "index_multiple_current": 68.38,
+      "index_multiple_eligible": true,
       "range_240d": {
-        "high": 92200,
+        "high": 100000,
         "high_date": "2026-12-30",
-        "high_pct": -0.11,
+        "high_pct": -1.3,
         "low": 11000,
         "low_date": "2026-07-29",
-        "low_pct": 737.27,
-        "current": 92100
+        "low_pct": 797.27,
+        "current": 98700
       },
       "daily_20": [
         {
@@ -281,13 +282,23 @@
         {
           "date": "2026-12-30",
           "o": 83900,
-          "h": 92200,
+          "h": 100000,
           "l": 83500,
-          "c": 92100
+          "c": 98700
         }
       ],
+      "intraday": {
+        "step_min": 5,
+        "open": 83900,
+        "base": 83900,
+        "prices": [
+          83900,
+          98100,
+          98100
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "투자경고",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰",
@@ -298,12 +309,12 @@
       "code": "290560",
       "name": "파라택시스이더리움",
       "rank": 3,
-      "trade_amount": 2276000000,
-      "change_pct": null,
-      "close_price": null,
-      "open_price": null,
-      "high_price": null,
-      "low_price": null,
+      "trade_amount": 2468000000,
+      "change_pct": 29.85,
+      "close_price": 3785,
+      "open_price": 3265,
+      "high_price": 3785,
+      "low_price": 3265,
       "industry": "소프트웨어 개발 및 공급업",
       "sector": "DB보안솔루션 등",
       "themes": [
@@ -324,9 +335,14 @@
         "change_pct": 29.84,
         "trade_amount": 3214000000
       },
-      "bullish_today": false,
-      "bullish_streak": 0,
-      "bullish_dates": [],
+      "bullish_today": true,
+      "bullish_streak": 3,
+      "bullish_dates": [
+        "2026-11-19",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
       "news": [
         {
           "title": "[급등락주 짚어보기] 보안주 강세에 파라택시스이더리움 이틀째 ‘上’…제논·서진시스템도 급등",
@@ -410,15 +426,17 @@
         }
       ],
       "fallback": true,
-      "index_change_pct": -0.22,
+      "index_change_pct": 0.4,
+      "index_multiple_current": 74.62,
+      "index_multiple_eligible": true,
       "range_240d": {
         "high": 4532,
         "high_date": "2026-04-16",
-        "high_pct": -35.68,
+        "high_pct": -16.48,
         "low": 1486,
         "low_date": "2026-11-25",
-        "low_pct": 96.16,
-        "current": 2915
+        "low_pct": 154.71,
+        "current": 3785
       },
       "daily_20": [
         {
@@ -562,8 +580,45 @@
           "c": 3785
         }
       ],
+      "status_badges": [
+        {
+          "label": "투자주의 근접",
+          "severity": "caution",
+          "source": "predicted",
+          "thresholds": [
+            {
+              "desc": "5일 전(2026-12-22) 대비 +60%↑",
+              "base_price": 1890,
+              "threshold": 3024,
+              "current": 3785,
+              "triggered": true
+            }
+          ],
+          "regulation": "KRX 시장경보 가격 조건 충족 (거래량 미검증, 자체 추정)",
+          "period_start": "2026-12-31",
+          "period_end": "2027-01-01",
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "view_date": "2026-12-30",
+          "next_trading_day": "2026-12-31",
+          "next_trading_day_for_predicted": "2027-01-04",
+          "next_trading_day_source": "fallback_homepage",
+          "single_price": false,
+          "effect_badges": []
+        }
+      ],
+      "intraday": {
+        "step_min": 5,
+        "open": 3265,
+        "base": 3265,
+        "prices": [
+          3265,
+          3785,
+          3785
+        ]
+      },
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목",
+      "credit_reason": "회사한도초과",
       "togusa_verdict": "neutral",
       "theme_leader": true,
       "hugepark_grade": "관찰"
