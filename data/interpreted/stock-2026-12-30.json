@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T10:15:32.708016",
+  "generated_at": "2026-12-30T10:16:25.458141",
   "data_source": "kiwoom",
   "macro_events": [],
   "narratives": [],
@@ -829,8 +829,17 @@
       "low_price": 33300,
       "industry": "일차전지 및 이차전지 제조업",
       "sector": "배터리 양극재용 핵심소재 하이니켈 전구체",
-      "themes": [],
-      "theme_paths": [],
+      "themes": [
+        "2차전지"
+      ],
+      "theme_paths": [
+        {
+          "name": "2차전지",
+          "path": [
+            "2차전지"
+          ]
+        }
+      ],
       "pick_count": 1,
       "prev_pick": null,
       "bullish_today": true,
@@ -1033,9 +1042,9 @@
           39200
         ]
       },
-      "togusa_verdict": "weak_bear",
-      "theme_leader": false,
-      "hugepark_grade": "주의"
+      "togusa_verdict": "neutral",
+      "theme_leader": true,
+      "hugepark_grade": "관찰"
     },
     {
       "code": "322000",
@@ -1345,7 +1354,7 @@
           "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03844166645683440",
           "source": "이데일리",
           "published_at": "2026-12-29T05:24:46",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -1361,7 +1370,7 @@
           "url": "https://www.mk.co.kr/news/stock/12242331",
           "source": "매경",
           "published_at": "2026-12-24T06:35:30",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -1377,7 +1386,7 @@
           "url": "https://www.etoday.co.kr/news/view/2664686",
           "source": "이투데이",
           "published_at": "2026-12-23T06:35:00",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -1393,7 +1402,7 @@
           "url": "https://view.asiae.co.kr/article/2026122315050953830",
           "source": "아시아경제",
           "published_at": "2026-12-23T06:05:10",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -1409,7 +1418,7 @@
           "url": "https://www.etoday.co.kr/news/view/2644316",
           "source": "이투데이",
           "published_at": "2026-11-04T23:06:00",
-          "causal_chain": null,
+          "causal_chain": "",
           "macro_event": null,
           "newzy_freshness": null,
           "newzy_persistence": null,
@@ -1575,7 +1584,12 @@
         }
       ],
       "credit_risk": true,
-      "credit_reason": "신용거래 제한 종목"
+      "credit_reason": "신용거래 제한 종목",
+      "togusa_verdict": "neutral",
+      "theme_leader": false,
+      "hugepark_grade": "관찰",
+      "causal_chain": "",
+      "parent_theme": ""
     },
     {
       "code": "338220",
