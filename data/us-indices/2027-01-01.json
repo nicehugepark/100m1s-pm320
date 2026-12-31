@@ -3,13 +3,13 @@
   "indices": [
     {
       "name": "NASDAQ",
-      "point": 24388.44,
-      "change_pct": -1.38,
+      "point": 24390.9,
+      "change_pct": -1.37,
       "candle": {
         "o": 24701.25,
         "h": 24701.25,
         "l": 24283.2,
-        "c": 24388.44
+        "c": 24390.9
       },
       "range_240d": {
         "low": 20794.64,
@@ -2033,13 +2033,11 @@
           "o": 24701.25,
           "h": 24701.25,
           "l": 24283.2,
-          "c": 24388.44
+          "c": 24390.9
         }
       ],
       "spark": [
         24701.25,
-        24409.91,
-        24401.41,
         24399.35,
         24384.77,
         24355.35,
@@ -2077,7 +2075,9 @@
         24398.77,
         24379.63,
         24388.44,
-        24388.44
+        24395.07,
+        24391.12,
+        24390.9
       ],
       "news": {
         "summary": "AI·반도체와 금리 민감 뉴스가 나스닥의 섹터 차별화 요인으로 부각되는 흐름",
@@ -2101,13 +2101,13 @@
     },
     {
       "name": "S&P500",
-      "point": 7242.74,
-      "change_pct": -1.21,
+      "point": 7241.91,
+      "change_pct": -1.22,
       "candle": {
         "o": 7314.37,
         "h": 7322.6,
         "l": 7217.92,
-        "c": 7242.74
+        "c": 7241.91
       },
       "range_240d": {
         "low": 6343.72,
@@ -4131,13 +4131,11 @@
           "o": 7314.37,
           "h": 7322.6,
           "l": 7217.92,
-          "c": 7242.74
+          "c": 7241.91
         }
       ],
       "spark": [
         7314.37,
-        7254.73,
-        7251.02,
         7251.19,
         7247.43,
         7239.53,
@@ -4175,7 +4173,9 @@
         7244.54,
         7239.5,
         7242.74,
-        7242.74
+        7243.19,
+        7242.97,
+        7241.91
       ],
       "news": {
         "summary": "연준·물가·지정학 뉴스가 미국 증시 전반의 매크로 부담으로 작용하는 흐름",
@@ -4199,13 +4199,13 @@
     },
     {
       "name": "DOW",
-      "point": 49405.29,
+      "point": 49404.28,
       "change_pct": -1.12,
       "candle": {
         "o": 49843.87,
         "h": 49843.87,
         "l": 49236.86,
-        "c": 49405.29
+        "c": 49404.28
       },
       "range_240d": {
         "low": 45166.64,
@@ -6228,13 +6228,11 @@
           "o": 49843.87,
           "h": 49843.87,
           "l": 49236.86,
-          "c": 49405.29
+          "c": 49404.28
         }
       ],
       "spark": [
         49843.87,
-        49485.06,
-        49467.78,
         49465.47,
         49435.01,
         49389.18,
@@ -6272,7 +6270,9 @@
         49403.62,
         49383.65,
         49404.28,
-        49405.29
+        49401.63,
+        49410.46,
+        49404.28
       ],
       "news": {
         "summary": "금융·산업재·에너지 관련 뉴스가 다우의 경기민감 흐름에 영향을 주는 흐름",
@@ -6304,6 +6304,13 @@
       "impact_high": true
     },
     {
+      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
+      "source": "WSJ세계",
+      "url": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews",
+      "published_ts": 1798745100.0,
+      "impact_high": false
+    },
+    {
       "summary": "미국 증시 주요 뉴스가 매크로와 섹터별 투자심리 변화로 연결되는 흐름",
       "source": "한경국제",
       "url": "https://www.hankyung.com/article/2026123143411",
@@ -6332,13 +6339,6 @@
       "impact_high": false
     },
     {
-      "summary": "미국 물가 지표가 금리 경계감과 섹터별 밸류에이션 부담을 동시에 자극하는 흐름",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "published_ts": 1798684973.0,
-      "impact_high": false
-    },
-    {
       "summary": "금융권 규제와 신용 리스크 이슈가 대형 금융주 심리에 영향을 주는 흐름",
       "source": "WSJ",
       "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main",
@@ -6353,7 +6353,7 @@
       "impact_high": false
     }
   ],
-  "_article_sig": "445f6178ce6f96dd46d02fd21d21617252f98d40926c10a1323321dd49a5a5bf",
+  "_article_sig": "3abfb8653694dece23e69fb859a9363a32e4b58cdf3b7fe74ab1f97844eccbbd",
   "built_at_kst": "2026-12-31T07:00:40.083256+09:00",
   "regular_open": true,
   "_futures_news": {
@@ -6379,15 +6379,15 @@
       "sources": [
         {
           "name": "WSJ세계",
+          "url": "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91?mod=rss_worldnews"
+        },
+        {
+          "name": "WSJ세계",
           "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
         },
         {
           "name": "WSJ경제",
           "url": "https://www.wsj.com/economy/central-banking/week-ahead-for-fx-bonds-u-s-jobs-data-in-focus-in-first-trading-week-of-2027-a07f1880?mod=rss_socialeconomyfeed"
-        },
-        {
-          "name": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main"
         }
       ]
     },
@@ -6409,5 +6409,5 @@
       ]
     }
   },
-  "intraday_refreshed_kst": "2027-01-01T04:20:05.612425+09:00"
+  "intraday_refreshed_kst": "2027-01-01T04:31:20.935033+09:00"
 }
